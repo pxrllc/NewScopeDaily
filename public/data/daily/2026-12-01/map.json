@@ -1,42 +1,62 @@
 {
   "US": {
-    "count": 6,
-    "hasCritical": false,
+    "count": 8,
+    "hasCritical": true,
     "topArticle": {
-      "id": "1acd0778b4109dfdc0d5949eba6dd756",
-      "title": "Brazil requests dispute panel regarding additional duties imposed by the United States",
-      "url": "https://www.wto.org/english/news_e/news26_e/dsb_24nov26_563_e.htm",
-      "published_at": "2026-11-24T00:00:00.000Z",
-      "description": "At a meeting of the Dispute Settlement Body (DSB) on 24 November, members considered a request from Brazil for the establishment of a dispute panel to review additional US duties on products originating in Brazil as a result of two investigations by the United States under Section 301 of the US Trade Act of 1974.",
-      "source": "WTO – Latest News",
-      "sourceUrl": "http://www.wto.org/library/rss/latest_news_e.xml",
-      "region": "International Organizations",
+      "id": "0e1ddc3c34c64b2a7aae1d62fcf59253",
+      "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+      "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-01T02:05:08.000Z",
+      "description": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
+      "source": "BBC – World News",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "region": "International & World",
       "country": "US",
-      "category": "Economy",
-      "categoryJa": "経済",
+      "category": "Disaster",
+      "categoryJa": "災害",
       "importanceScore": 85,
-      "titleJa": "ブラジル、米国による追加関税を巡り紛争解決パネルを要求",
-      "summary": "ブラジルは、米国が1974年通商法第301条に基づきブラジル製品に課した追加関税を審査するため、紛争解決パネルの設置を要求した。"
+      "titleJa": "ロサンゼルス、「生命を脅かす」嵐と鉄砲水に備える",
+      "summary": "カリフォルニア州が地震と高潮に見舞われた後、ロサンゼルスは強力な冬の嵐と鉄砲水に備え、警戒を強めています。"
     }
   },
   "ES": {
-    "count": 10,
+    "count": 6,
     "hasCritical": true,
     "topArticle": {
-      "id": "017fc18552103dffbc4c3ce031e82f59",
-      "title": "Did Palestine just lose its staunchest supporter in Europe?",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-palestine-just-lose-its-staunchest-supporter-in-europe?traffic_source=rss",
-      "published_at": "2026-11-30T22:22:05.000Z",
-      "description": "Spain’s Pedro Sanchez has been defeated in Sunday’s election and the People’s Party and far-right Vox won a majority.",
-      "source": "Al Jazeera – All",
-      "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
-      "region": "Middle East",
+      "id": "f6a5c019bb3d0ee99875d81ba7b58cab",
+      "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
+      "url": "https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T05:46:03.000Z",
+      "description": "Young West African migrants are taking a deadly gamble on the Atlantic crossing which can take up to two weeks.",
+      "source": "BBC – Africa",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+      "region": "Africa",
       "country": "ES",
-      "category": "Politics",
-      "categoryJa": "政治",
-      "importanceScore": 85,
-      "titleJa": "パレスチナはヨーロッパで最も強力な支持者を失ったのか？",
-      "summary": "スペインのペドロ・サンチェスが日曜日の選挙で敗北し、国民党と極右のVoxが過半数を獲得した。"
+      "category": "Disaster",
+      "categoryJa": "災害",
+      "importanceScore": 80,
+      "titleJa": "「私は戻らない – 命を落としかけた」：カナリア諸島を横断する死の道の生存者が語る",
+      "summary": "西アフリカの若い移民たちが、2週間かかることもある大西洋横断という命がけのギャンブルに挑んでいる。"
+    }
+  },
+  "EU": {
+    "count": 2,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "c5b0c81df6710c6fcc985cce914852ab",
+      "title": "EU launches safeguard investigation into certain composite input materials",
+      "url": "https://www.wto.org/english/news_e/news26_e/safe_eec_23nov26_561_e.htm",
+      "published_at": "2026-11-23T00:00:00.000Z",
+      "description": "On 23 November 2026, the European Union notified the WTO’s Committee on Safeguards that it had initiated, on the same day (23 November 2026), a safeguard investigation into imports of certain composite input materials.",
+      "source": "WTO – Latest News",
+      "sourceUrl": "http://www.wto.org/library/rss/latest_news_e.xml",
+      "region": "International Organizations",
+      "country": "EU",
+      "category": "Economy",
+      "categoryJa": "経済",
+      "importanceScore": 75,
+      "titleJa": "EU、特定複合材のセーフガード調査を開始",
+      "summary": "欧州連合は、特定複合材の輸入に対するセーフガード調査の開始をWTOに通報した。"
     }
   },
   "PH": {
@@ -54,54 +74,54 @@
       "country": "PH",
       "category": "Politics",
       "categoryJa": "政治",
-      "importanceScore": 88,
+      "importanceScore": 85,
       "titleJa": "ロドリゴ・ドゥテルテの歴史的なICC裁判について知っておくべきこと",
-      "summary": "フィリピンのロドリゴ・ドゥテルテ前大統領が国際刑事裁判所で人道に対する罪で裁判にかけられています。"
+      "summary": "フィリピンのロドリゴ・ドゥテルテ元大統領が、国際刑事裁判所で人道に対する罪で裁かれています。その背景と影響について解説します。"
     }
   },
   "EE": {
     "count": 3,
     "hasCritical": false,
     "topArticle": {
-      "id": "08882f3c07ce7b0f1368407350c96d7f",
-      "title": "Estonia shuts its border with Russia",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-sv-estonia-russia-border-closures?traffic_source=rss",
-      "published_at": "2026-12-01T02:23:35.000Z",
-      "description": "Estonia has closed all five border crossings with Russia, cutting off one of the few remaining land routes for Russians",
-      "source": "Al Jazeera – All",
-      "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
-      "region": "Middle East",
+      "id": "b6143bc61efdc78595f57590814c6ae4",
+      "title": "Estonia shuts border with Russia over alleged Russian sabotage plot",
+      "url": "https://www.dw.com/en/estonia-shuts-border-with-russia-over-alleged-russian-sabotage-plot/a-80102441?maca=en-rss-en-top-1022-rdf",
+      "published_at": "2026-11-30T20:54:00.000Z",
+      "description": "Estonia said the border would be closed for 6 months and could be reopened if Russia ends its \"aggressive acts\" against European countries.",
+      "source": "DW – Top Stories",
+      "sourceUrl": "https://rss.dw.com/rdf/rss-en-top",
+      "region": "International & World",
       "country": "EE",
       "category": "Politics",
       "categoryJa": "政治",
-      "importanceScore": 85,
-      "titleJa": "エストニアがロシアとの国境を閉鎖",
-      "summary": "エストニアがロシアとの国境検問所5カ所すべてを閉鎖し、ロシア人にとって数少ない陸路を断ち切った。"
+      "importanceScore": 80,
+      "titleJa": "エストニア、ロシアによる破壊工作疑惑で国境を閉鎖",
+      "summary": "エストニアはロシアによる破壊工作疑惑を理由にロシアとの国境を6ヶ月間閉鎖し、ロシアの「攻撃的行為」停止を条件に再開する構えだ。"
     }
   },
   "IL": {
-    "count": 3,
-    "hasCritical": false,
+    "count": 4,
+    "hasCritical": true,
     "topArticle": {
-      "id": "723c3010def5bee245da419894aa0901",
-      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-30T18:41:40.000Z",
-      "description": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
-      "source": "BBC – World News",
-      "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "region": "International & World",
+      "id": "ad57e0d0b5bf572e71b1f328c36c167a",
+      "title": "First Palestinian to face death penalty under new law",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/first-palestinian-to-face-death-penalty-under-new-law?traffic_source=rss",
+      "published_at": "2026-12-01T02:09:22.000Z",
+      "description": "Israel is seeking the death penalty for Palestinian Qadri Samara, accused of killing an Israeli settler.",
+      "source": "Al Jazeera – All",
+      "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
+      "region": "Middle East",
       "country": "IL",
-      "category": "Politics",
-      "categoryJa": "政治",
-      "importanceScore": 75,
-      "titleJa": "新イスラエル政府は再出発の機会、UNRWA事務局長がBBCに語る",
-      "summary": "UNRWA事務局長は、新イスラエル政府がガザにおける安定化の機会をもたらすと述べました。"
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 85,
+      "titleJa": "新法により初のパレスチナ人が死刑に直面",
+      "summary": "イスラエルは、イスラエル人入植者を殺害したとして告発されたパレスチナ人、カドリ・サマラに対し死刑を求めています。"
     }
   },
   "AU": {
     "count": 3,
-    "hasCritical": true,
+    "hasCritical": false,
     "topArticle": {
       "id": "e296f77f782f7a0d6c910336296de194",
       "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
@@ -115,32 +135,32 @@
       "category": "Society",
       "categoryJa": "社会",
       "importanceScore": 80,
-      "titleJa": "ボンダイビーチ銃乱射事件の英雄がオーストラリアで最高の勇敢賞を受賞",
-      "summary": "シドニーのボンダイビーチ銃乱射事件で犯人の一人を取り押さえた英雄が、最高の勇敢賞を受賞しました。"
+      "titleJa": "ボンダイビーチ銃撃事件の英雄がオーストラリアで最高の勇敢な栄誉を授与される",
+      "summary": "ボンダイビーチ銃撃事件で銃撃犯を取り押さえた英雄が、オーストラリアで最高の勇敢な栄誉を受けました。"
     }
   },
-  "FR": {
+  "UZ": {
     "count": 1,
     "hasCritical": false,
     "topArticle": {
-      "id": "68f9219bdaaae200aebc9dc1c034661b",
-      "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
-      "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-30T15:42:06.000Z",
-      "description": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
-      "source": "BBC – World News",
-      "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "id": "7cc75fa3891bbb909818cea0b35c3c83",
+      "title": "Chess: World championship challenger Sindarov wins back-to-back games, takes pole position versus Gukesh",
+      "url": "https://www.dw.com/en/chess-world-championship-challenger-sindarov-wins-back-to-back-games-takes-pole-position-versus-gukesh/a-80100989?maca=en-rss-en-top-1022-rdf",
+      "published_at": "2026-11-30T18:29:00.000Z",
+      "description": "Uzbekistan's Javokhir Sindarov has struck a pair of hammer blows on consecutive days in his bid to win chess' top title. Back-to-back wins against defending champ Gukesh Dommaraju could prove an insurmountable advantage.",
+      "source": "DW – Top Stories",
+      "sourceUrl": "https://rss.dw.com/rdf/rss-en-top",
       "region": "International & World",
-      "country": "FR",
-      "category": "Politics",
-      "categoryJa": "政治",
-      "importanceScore": 70,
-      "titleJa": "サルコジ元大統領のリビア選挙資金調達事件の上訴を却下",
-      "summary": "サルコジ元仏大統領のリビアからの選挙資金調達に関する上訴が却下されました。"
+      "country": "UZ",
+      "category": "Sports",
+      "categoryJa": "スポーツ",
+      "importanceScore": 75,
+      "titleJa": "チェス：世界選手権挑戦者シンダロフが連勝、グケシュ戦で優位に立つ",
+      "summary": "ウズベキスタンのジャヴォヒル・シンダロフがチェスの世界タイトル獲得に向け連勝し、ディフェンディングチャンピオンのグケシュ・ドンマルジュに決定的な優位を築いた。"
     }
   },
   "DE": {
-    "count": 6,
+    "count": 5,
     "hasCritical": false,
     "topArticle": {
       "id": "5d273553598bd7a15c744df6f0f03bc1",
@@ -154,29 +174,29 @@
       "country": "DE",
       "category": "Politics",
       "categoryJa": "政治",
-      "importanceScore": 75,
-      "titleJa": "棄権と再編：BSWとFDPが極右AfDに対する「防火壁」を放棄する理由",
-      "summary": "BSWとFDPという2つの小政党が極右のドイツのための選択肢（AfD）との協力を検討する決定を下しました。"
+      "importanceScore": 80,
+      "titleJa": "棄権と再編：BSWとFDPが極右AfDに対する「防火壁」を解除する理由",
+      "summary": "ドイツの2つの小政党、BSWとFDPが極右政党AfDとの協力を検討する方針を示し、ドイツ政治に変化をもたらす可能性が議論されている。"
     }
   },
-  "BD": {
-    "count": 1,
+  "CA": {
+    "count": 2,
     "hasCritical": false,
     "topArticle": {
-      "id": "58c4ebfbe464c3747c7418af374b2c13",
-      "title": "Will exiled Sheikh Hasina return to Bangladesh in December?",
-      "url": "https://www.dw.com/en/will-exiled-sheikh-hasina-return-to-bangladesh-in-december/a-80098599?maca=en-rss-en-top-1022-rdf",
-      "published_at": "2026-11-30T15:17:00.000Z",
-      "description": "Hasina has said she plans to return to Bangladesh, despite being sentenced to death and Dhaka insisting that the ousted prime minister be extradited to face justice. Political violence has spiked amid the standoff.",
-      "source": "DW – Top Stories",
-      "sourceUrl": "https://rss.dw.com/rdf/rss-en-top",
+      "id": "739f51425afb26f9c58d5e86fca95101",
+      "title": "Canadian government says it was targeted by 'AI-enabled' cyberattack",
+      "url": "https://www.euronews.com/2026/12/01/canadian-government-says-it-was-targeted-by-ai-enabled-cyberattack",
+      "published_at": "2026-12-01T04:02:49.000Z",
+      "description": "The disclosures follow an AI-assisted attack on the European Commission, highlighting a growing threat to public institutions as attackers use the technology to find and exploit security weaknesses faster.",
+      "source": "Euronews – World",
+      "sourceUrl": "https://www.euronews.com/rss",
       "region": "International & World",
-      "country": "BD",
-      "category": "Politics",
-      "categoryJa": "政治",
-      "importanceScore": 85,
-      "titleJa": "亡命中のシェイク・ハシナは12月にバングラデシュに戻るのか？",
-      "summary": "ハシナはバングラデシュへの帰国を計画しているが、死刑判決を受け、引き渡しが求められています。"
+      "country": "CA",
+      "category": "Science",
+      "categoryJa": "科学",
+      "importanceScore": 75,
+      "titleJa": "カナダ政府、「AIを利用した」サイバー攻撃の標的になったと発表",
+      "summary": "カナダ政府は「AIを利用した」サイバー攻撃の標的になったと発表。欧州委員会への同様の攻撃に続き、公共機関への脅威が浮き彫りに。"
     }
   },
   "CO": {
@@ -194,29 +214,9 @@
       "country": "CO",
       "category": "Disaster",
       "categoryJa": "災害",
-      "importanceScore": 85,
-      "titleJa": "コロンビアでガスボンベ積載船が爆発、6人不明、15人負傷",
-      "summary": "コロンビアでガスボンベを積んだ船が爆発し、大規模な火災と黒煙が発生。6人が行方不明、15人が負傷した。"
-    }
-  },
-  "EU": {
-    "count": 3,
-    "hasCritical": false,
-    "topArticle": {
-      "id": "3aef175299895ef7338b1767dadec243",
-      "title": "How likely is it that Russia has a nuclear satellite, and can Europe defend against it?",
-      "url": "https://www.euronews.com/2026/11/30/how-likely-is-it-that-russia-has-a-nuclear-satellite-and-can-europe-defend-against-it",
-      "published_at": "2026-11-30T17:35:36.000Z",
-      "description": "With Europe's security in the balance, does Russia really have nuclear satellite capabilities and how prepared is Europe to defend against threats coming from space?",
-      "source": "Euronews – World",
-      "sourceUrl": "https://www.euronews.com/rss",
-      "region": "International & World",
-      "country": "EU",
-      "category": "Science",
-      "categoryJa": "科学",
-      "importanceScore": 85,
-      "titleJa": "ロシアが核衛星を保有する可能性は？ヨーロッパは防御できるのか？",
-      "summary": "ロシアが核衛星を持つ可能性と、ヨーロッパが宇宙からの脅威にどこまで対応できるのかについて分析。"
+      "importanceScore": 80,
+      "titleJa": "コロンビアでガスボンベ運搬船が爆発、6人不明、15人負傷",
+      "summary": "コロンビアでガスボンベを積んだ船が爆発し、6人が行方不明、15人が負傷した。ソーシャルメディアには大きな火災の映像が拡散している。"
     }
   },
   "GR": {
@@ -235,8 +235,8 @@
       "category": "Politics",
       "categoryJa": "政治",
       "importanceScore": 75,
-      "titleJa": "クレタ島が移民急増に直面、ギリシャは亡命申請停止を検討",
-      "summary": "クレタ島への移民到着が急増し、ギリシャ政府は亡命申請の一時停止を含む厳格な措置を検討している。"
+      "titleJa": "クレタ島で移民の流入が急増、ギリシャは亡命申請の一時停止を検討",
+      "summary": "クレタ島で移民が急増し、ギリシャ政府は亡命申請の一時停止を含む厳格な措置を検討している。"
     }
   },
   "VE": {
@@ -254,9 +254,9 @@
       "country": "VE",
       "category": "Politics",
       "categoryJa": "政治",
-      "importanceScore": 90,
-      "titleJa": "ベネズエラ、野党指導者マリア・コリーナ・マチャドを帰国歓迎",
-      "summary": "ベネズエラの野党指導者マリア・コリーナ・マチャドが帰国し、大規模な歓迎を受け、国の政治的未来に期待と疑問を投げかけた。"
+      "importanceScore": 95,
+      "titleJa": "ベネズエラが野党指導者マリア・コリーナ・マチャドを歓迎",
+      "summary": "ベネズエラの野党指導者マリア・コリーナ・マチャドが帰国し、政治的未来への期待と疑問を呼ぶ大規模な祝賀会が開催された。"
     }
   },
   "PL": {
@@ -274,49 +274,69 @@
       "country": "PL",
       "category": "Politics",
       "categoryJa": "政治",
-      "importanceScore": 80,
-      "titleJa": "ポーランドのナブロツキ大統領、人工妊娠中絶自由化法案に拒否権",
-      "summary": "ポーランドのナブロツキ大統領が人工妊娠中絶の自由化法案に拒否権を発動。親EU派のトゥスク首相と対立。"
-    }
-  },
-  "IT": {
-    "count": 2,
-    "hasCritical": false,
-    "topArticle": {
-      "id": "fd533523305e33eae86668a60a26b8ba",
-      "title": "Meloni and Merz meet in Rome to discuss Ukraine and closer defence ties",
-      "url": "https://www.euronews.com/2026/11/30/meloni-and-merz-meet-in-rome-to-discuss-ukraine-and-closer-defence-ties",
-      "published_at": "2026-11-30T18:29:18.000Z",
-      "description": "The German chancellor also met with Pope Leo XIV on Monday. He said he spoke with the Chicago-born pontiff about \"peace, the war in Ukraine and the state of our democracies.\"",
-      "source": "Euronews – World",
-      "sourceUrl": "https://www.euronews.com/rss",
-      "region": "International & World",
-      "country": "IT",
-      "category": "Politics",
-      "categoryJa": "政治",
       "importanceScore": 70,
-      "titleJa": "メローニ首相とメルツ議長がローマでウクライナと防衛協力について会談",
-      "summary": "メローニ首相とメルツ議長がローマで会談し、ウクライナ情勢と防衛関係の緊密化について協議した。"
+      "titleJa": "ポーランドのナブロツキ大統領、中絶合法化法案に拒否権を行使",
+      "summary": "ポーランドのナブロツキ大統領は、親欧州派のトゥスク首相と中絶問題などで対立し、中絶合法化法案に拒否権を行使した。"
     }
   },
-  "PS": {
-    "count": 3,
+  "SY": {
+    "count": 1,
     "hasCritical": true,
     "topArticle": {
-      "id": "ad57e0d0b5bf572e71b1f328c36c167a",
-      "title": "First Palestinian to face death penalty under new law",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/first-palestinian-to-face-death-penalty-under-new-law?traffic_source=rss",
-      "published_at": "2026-12-01T02:09:22.000Z",
-      "description": "Israel is seeking the death penalty for Palestinian Qadri Samara, accused of killing an Israeli settler.",
+      "id": "67228f28a67813eb9843687ad987dedf",
+      "title": "Former Syrian general arrested for ties to 2013 chemical attack",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon?traffic_source=rss",
+      "published_at": "2026-12-01T04:51:49.000Z",
+      "description": "Bassam al-Hassan, a former Syrian major general wanted by France has been arrested.",
       "source": "Al Jazeera – All",
       "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
       "region": "Middle East",
-      "country": "PS",
+      "country": "SY",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 85,
+      "titleJa": "2013年化学兵器攻撃への関与で元シリア将軍が逮捕",
+      "summary": "2013年の化学兵器攻撃に関与したとして、フランスが指名手配していた元シリア将軍バッサム・アル・ハッサンが逮捕されました。"
+    }
+  },
+  "FR": {
+    "count": 2,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "68f9219bdaaae200aebc9dc1c034661b",
+      "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T15:42:06.000Z",
+      "description": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
+      "source": "BBC – Europe",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+      "region": "Europe",
+      "country": "FR",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 80,
+      "titleJa": "サルコジ元大統領のリビア選挙資金調達事件控訴、裁判所が却下",
+      "summary": "サルコジ元仏大統領のリビア選挙資金調達事件に関する控訴が却下された。同氏は選挙運動のためにリビアから資金を得ようとしたとして有罪判決を受けていた。"
+    }
+  },
+  "YE": {
+    "count": 1,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "d9b5039d86eeede3dd5ca89590c404bc",
+      "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+      "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+      "published_at": "2026-12-01T03:47:08.000Z",
+      "description": "Drone attack on Khamis Mushait comes as displaced families in Yemen's Taiz face worsening food shortages.",
+      "source": "Al Jazeera – All",
+      "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
+      "region": "Middle East",
+      "country": "YE",
       "category": "Conflict",
       "categoryJa": "紛争",
       "importanceScore": 90,
-      "titleJa": "新法により初のパレスチナ人が死刑に直面",
-      "summary": "イスラエルは、イスラエル人入植者を殺害したとして告発されたパレスチナ人カドリ・サマラに対し、死刑を求めている。"
+      "titleJa": "フーシ派がサウジのガソリンスタンドを攻撃、イエメンでの戦闘で37万人避難",
+      "summary": "フーシ派がサウジのガソリンスタンドを攻撃。イエメンでは戦闘により37万人が避難し、食糧不足が深刻化しています。"
     }
   },
   "CL": {
@@ -334,9 +354,9 @@
       "country": "CL",
       "category": "Politics",
       "categoryJa": "政治",
-      "importanceScore": 75,
-      "titleJa": "チリの議員が法務大臣に対する弾劾決議案を否決",
-      "summary": "フェルナンド・ラバト大臣は、児童性的虐待の減刑を禁じる2022年の法律に違反したとして告発されていた。"
+      "importanceScore": 65,
+      "titleJa": "チリ議会議員、司法大臣の弾劾案を否決",
+      "summary": "フェルナンド・ラバット大臣は、児童性的虐待の減刑を禁じる2022年の法律に違反したと非難されていました。"
     }
   },
   "NG": {
@@ -354,69 +374,9 @@
       "country": "NG",
       "category": "Society",
       "categoryJa": "社会",
-      "importanceScore": 85,
-      "titleJa": "貧困ゆえに投獄され、遅い裁判所に忘れ去られ、オンラインの見知らぬ人々に救われたナイジェリアの人々",
-      "summary": "ナイジェリア矯正局によると、拘留されている人々のほとんどは裁判を待っている状態であり、有罪判決を受けていません。"
-    }
-  },
-  "IR": {
-    "count": 2,
-    "hasCritical": true,
-    "topArticle": {
-      "id": "bbfb4df8d1f93bd0aec985c006e648c9",
-      "title": "Iran war live: Iran vows new naval steps to counter US blockade ‘soon’",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
-      "published_at": "2026-12-01T00:00:00.000Z",
-      "description": "Iranian Navy Commander Shahram Irani says Tehran will \"soon\" take new actions at sea to counter the US naval blockade.",
-      "source": "Al Jazeera – All",
-      "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
-      "region": "Middle East",
-      "country": "IR",
-      "category": "Conflict",
-      "categoryJa": "紛争",
-      "importanceScore": 95,
-      "titleJa": "イラン戦争ライブ：イラン、米国の封鎖に対抗する新たな海軍措置を「まもなく」誓う",
-      "summary": "イラン海軍司令官シャラム・イラニは、イランが米国の海軍封鎖に対抗するため「まもなく」海上での新たな行動を起こすと述べた。"
-    }
-  },
-  "QA": {
-    "count": 1,
-    "hasCritical": false,
-    "topArticle": {
-      "id": "cee4b7e517794214c4515b114b96a1c0",
-      "title": "See how World Cup stadium was transformed into a new venue",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/see-how-world-cup-stadium-was-transformed-into-a-new-venue?traffic_source=rss",
-      "published_at": "2026-11-30T22:21:39.000Z",
-      "description": "Doha’s Al Janoub Stadium is set to make sporting history",
-      "source": "Al Jazeera – All",
-      "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
-      "region": "Middle East",
-      "country": "QA",
-      "category": "Sports",
-      "categoryJa": "スポーツ",
-      "importanceScore": 65,
-      "titleJa": "ワールドカップスタジアムが新しい会場に変貌する様子を見る",
-      "summary": "ドーハのアル・ジャヌーブ・スタジアムがスポーツの歴史を作る準備が整った。"
-    }
-  },
-  "CN": {
-    "count": 3,
-    "hasCritical": false,
-    "topArticle": {
-      "id": "f4c9d683748a72edbab8a4eba13429e0",
-      "title": "US warns of ‘significant deterioration in China’s investment climate’",
-      "url": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss",
-      "published_at": "2026-11-30T22:10:16.000Z",
-      "description": "US government advisory warns of growing risks for businesses operating in China, citing recent decrees issued by Beijing",
-      "source": "Al Jazeera – All",
-      "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
-      "region": "Middle East",
-      "country": "CN",
-      "category": "Economy",
-      "categoryJa": "経済",
-      "importanceScore": 88,
-      "titleJa": "米国、中国の「投資環境の大幅な悪化」を警告",
-      "summary": "米国政府の勧告は、北京が発行した最近の法令を引用し、中国で事業を行う企業にとってのリスクの高まりを警告している。"
+      "importanceScore": 80,
+      "titleJa": "ナイジェリアで貧しさゆえに投獄され、遅い裁判所に忘れ去られ、見知らぬ人々に救われる",
+      "summary": "ナイジェリアの矯正局によると、収監されている人々の大半はまだ裁判待ちで、有罪判決を受けていない。"
     }
   },
   "SA": {
@@ -434,9 +394,9 @@
       "country": "SA",
       "category": "Conflict",
       "categoryJa": "紛争",
-      "importanceScore": 80,
-      "titleJa": "フーシ派、サウジのガス施設とジェッダ港を標的にしたと発表",
-      "summary": "フーシ派がサウジのガス施設とジェッダ港を攻撃したと発表。サウジ主導連合もイエメンの港を標的にした。"
+      "importanceScore": 75,
+      "titleJa": "フーシ派、サウジのガス施設とジェッダ港を標的としたと発表",
+      "summary": "フーシ派はサウジのガス施設とジェッダ港を標的としたと発表。サウジ主導連合もフーシ派支配下の港を攻撃。"
     }
   },
   "KW": {
@@ -463,20 +423,60 @@
     "count": 2,
     "hasCritical": true,
     "topArticle": {
-      "id": "5c096ce5b72be74859e47533c5a35f4f",
-      "title": "Thirty-one killed in massive fire as fuel tanker crashes on Cairo highway",
-      "url": "https://www.bbc.co.uk/news/articles/cqy7rn30v314o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-25T22:18:06.000Z",
-      "description": "Another 21 are injured after the tanker reportedly overturns on a busy ring road in the Egyptian capital.",
+      "id": "788ec0afc2239299869902c10ad670df",
+      "title": "Egyptian authorities arrest motorist over tanker crash that killed 31",
+      "url": "https://www.bbc.co.uk/news/articles/c3gre90l0g45o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-26T12:16:06.000Z",
+      "description": "Officials say the man confessed to travelling at speed and clipping the fuel truck as he was overtaking traffic.",
       "source": "BBC – Middle East",
       "sourceUrl": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
       "region": "Middle East",
       "country": "EG",
       "category": "Disaster",
       "categoryJa": "災害",
-      "importanceScore": 95,
-      "titleJa": "カイロの高速道路で燃料タンカー衝突、大規模火災で31人死亡",
-      "summary": "エジプトの首都カイロで燃料タンカーが横転し、大規模な火災が発生。31人が死亡し、21人が負傷した。"
+      "importanceScore": 85,
+      "titleJa": "エジプト当局、31人死亡のタンカー衝突事故で運転手を逮捕",
+      "summary": "エジプトでタンカー衝突事故により31人が死亡。当局は高速運転と接触を認めた運転手を逮捕した。"
+    }
+  },
+  "PS": {
+    "count": 2,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "343453e23d60db13e93559448f562809",
+      "title": "Hamas political official and wife among eight Palestinians killed in Israeli strikes on Gaza",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg2n4mzl1jo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-26T10:14:08.000Z",
+      "description": "The killings are the latest from a series of near daily attacks by Israel against what it says are Hamas targets.",
+      "source": "BBC – Middle East",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
+      "region": "Middle East",
+      "country": "PS",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 90,
+      "titleJa": "ガザへのイスラエル空爆で、ハマス政治幹部とその妻を含むパレスチナ人8人が死亡",
+      "summary": "ガザへのイスラエル空爆でハマス政治幹部と妻を含む8人が死亡。イスラエルはハマス標的への攻撃を継続。"
+    }
+  },
+  "IR": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "3f3a2e2404579657d07cd41a6384d071",
+      "title": "Desperate appeals from women on death row in Iran after protests",
+      "url": "https://www.bbc.co.uk/news/articles/cm8x0ve4yd7wo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-26T06:01:58.000Z",
+      "description": "Female protesters and dissidents are being sentenced to death in numbers not seen for decades, a rights group says.",
+      "source": "BBC – Middle East",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
+      "region": "Middle East",
+      "country": "IR",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 70,
+      "titleJa": "イランの抗議活動後、死刑囚の女性たちからの必死の訴え",
+      "summary": "イランで女性の抗議者や反体制派が数十年来の多数で死刑を宣告され、権利団体が懸念を表明。"
     }
   },
   "BF": {
@@ -496,7 +496,7 @@
       "categoryJa": "社会",
       "importanceScore": 65,
       "titleJa": "「人々はすでにエルドラドのように見せかけた」：コンテンツクリエーターがブルキナファソを訪れる理由",
-      "summary": "旅行警告にもかかわらず、世界中のコンテンツクリエーターがブルキナファソに惹かれている現状を解説。"
+      "summary": "旅行警告にもかかわらず、世界中のコンテンツクリエーターがブルキナファソに惹きつけられている。"
     }
   },
   "SN": {
@@ -515,8 +515,8 @@
       "category": "Politics",
       "categoryJa": "政治",
       "importanceScore": 75,
-      "titleJa": "セネガルでは司法改革が裁判所では進むが、最高レベルでは停滞",
-      "summary": "セネガルでは、バスィール・ディオマイ・ファイが大統領に就任してから2年半が経過しましたが、司法改革は政府の最高レベルで停滞しています。"
+      "titleJa": "セネガルで司法改革は裁判所で進むも、政府トップでは停滞",
+      "summary": "セネガルでは、バスィール・ジオマイエ・ファイ大統領の就任から2年半が経過したが、司法改革は政府最高レベルで停滞している。"
     }
   },
   "ZA": {
@@ -534,9 +534,9 @@
       "country": "ZA",
       "category": "Society",
       "categoryJa": "社会",
-      "importanceScore": 75,
-      "titleJa": "元英国人教師イアン・ウェアーズ、南アフリカで性的暴行の罪で判決",
-      "summary": "元英国人教師が南アフリカで性的暴行により有罪判決を受け、英国への引き渡しを待っている。"
+      "importanceScore": 85,
+      "titleJa": "元英国教師イアン・ウェアズ、南アフリカで性犯罪により有罪判決",
+      "summary": "87歳のイアン・ウェアズは、エディンバラ・アカデミーでの虐待容疑で英国への引き渡しを待っている。"
     }
   },
   "KE": {
@@ -554,14 +554,14 @@
       "country": "KE",
       "category": "Politics",
       "categoryJa": "政治",
-      "importanceScore": 68,
-      "titleJa": "ケニアの新進政治家は人気を大統領選出馬に繋げられるか？",
-      "summary": "44歳のケニア人政治家が若者から人気を集め、大統領選への出馬が注目されている。"
+      "importanceScore": 60,
+      "titleJa": "ケニアの新星政治家は人気を大統領選に繋げられるか？",
+      "summary": "44歳の政治家は、ウィリアム・ルト大統領への激しい批判で若者の支持を集めている。"
     }
   },
   "SO": {
     "count": 1,
-    "hasCritical": false,
+    "hasCritical": true,
     "topArticle": {
       "id": "29e6720cf87aa7f4a2cb134caace3355",
       "title": "As foreign troops withdraw from Somalia, could al-Shabab take over?",
@@ -572,11 +572,11 @@
       "sourceUrl": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
       "region": "Africa",
       "country": "SO",
-      "category": "Politics",
-      "categoryJa": "政治",
-      "importanceScore": 85,
-      "titleJa": "ソマリアから外国軍が撤退する中、アル・シャバブが権力を掌握する可能性はあるか？",
-      "summary": "外国軍の撤退によりソマリアの存続が危ぶまれ、アル・シャバブの台頭が懸念されている。"
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 80,
+      "titleJa": "外国軍がソマリアから撤退する中、アル・シャバブが権力を掌握する可能性はあるか？",
+      "summary": "ソマリアはその存続を外国からの資金援助と軍事支援に大きく依存している。"
     }
   },
   "TZ": {
@@ -594,9 +594,9 @@
       "country": "TZ",
       "category": "Politics",
       "categoryJa": "政治",
-      "importanceScore": 80,
+      "importanceScore": 70,
       "titleJa": "タンザニアで声なき人々の代弁者は誰か？",
-      "summary": "タンザニアでは表現の自由が保障されているにもかかわらず、政府を批判する人々は逮捕、脅迫、そして場合によっては誘拐の標的となっています。"
+      "summary": "タンザニアでは表現の自由が法で保障されているものの、政府を批判する人々は逮捕、脅迫、そして誘拐の危険に直面している。"
     }
   },
   "NE": {
@@ -615,8 +615,8 @@
       "category": "Society",
       "categoryJa": "社会",
       "importanceScore": 70,
-      "titleJa": "ニジェールの女性たちは法廷に到達する前に権利を失う",
-      "summary": "ニジェールの女性たちは、法廷にたどり着くずっと前から、家族や地域社会だけでなく、土地、相続、子の監護権をめぐる紛争解決においても障壁に直面しています。"
+      "titleJa": "ニジェールの女性たちは法廷にたどり着く前に権利を失う",
+      "summary": "ニジェールでは、女性たちは法廷に至る前に家族や地域社会、そして土地、相続、子の監護権などの紛争解決において障壁に直面する。"
     }
   },
   "CM": {
@@ -634,9 +634,9 @@
       "country": "CM",
       "category": "Conflict",
       "categoryJa": "紛争",
-      "importanceScore": 90,
+      "importanceScore": 85,
       "titleJa": "10年間の紛争を経てカメルーンで避難生活を送る子供たち",
-      "summary": "カメルーンのアンバゾニア紛争で避難した子供たちは、学校と市場での取引を両立させ、家族を支えながら教育や人間関係、夢が中断される生活を送っています。"
+      "summary": "カメルーンのブエアでは、紛争で避難した子供たちが、家族を支えるため学校と市場での取引を両立させているが、教育や人間関係が阻害されている。"
     }
   },
   "MZ": {
@@ -654,9 +654,9 @@
       "country": "MZ",
       "category": "Politics",
       "categoryJa": "政治",
-      "importanceScore": 70,
-      "titleJa": "モザンビークの通信ネットワークへのアクセスを阻止する可能性のある政令に市民社会が疑問",
-      "summary": "モザンビークの通信政令は、政治的緊張時に表現の自由や情報アクセスなどの基本的権利を制限する可能性について深刻な懸念を引き起こしています。"
+      "importanceScore": 75,
+      "titleJa": "市民社会、モザンビークの電気通信網アクセスを阻止しうる法令に疑問を呈する",
+      "summary": "モザンビークの電気通信法令は、政治的緊張時に表現の自由や情報アクセスといった基本的権利を制限する可能性について深刻な懸念を引き起こしている。"
     }
   },
   "MG": {
@@ -675,8 +675,28 @@
       "category": "Environment",
       "categoryJa": "環境",
       "importanceScore": 80,
-      "titleJa": "マダガスカル、海洋保護区の保護により生物多様性を支援することを目指す",
-      "summary": "生物多様性に関するCOP17で、マダガスカルは30x30グローバル目標と自然遺産保護へのコミットメントを再確認しました。"
+      "titleJa": "マダガスカル、海洋保護区の保護により生物多様性支援を目指す",
+      "summary": "COP17でマダガスカルは30x30世界目標と自然遺産保護へのコミットメントを再確認した。"
+    }
+  },
+  "UA": {
+    "count": 2,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "fe3c098e3351068ecae8ab02e5227d2e",
+      "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
+      "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-27T18:00:40.000Z",
+      "description": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
+      "source": "BBC – Europe",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+      "region": "Europe",
+      "country": "UA",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 85,
+      "titleJa": "ゼレンスキー大統領、BBCインタビューでトランプ・プーチン友好関係を「奇妙」と批判",
+      "summary": "ウクライナのゼレンスキー大統領がトランプとプーチンの友好関係を批判。米国がロシアへの圧力を強めていないことに不満を表明。"
     }
   },
   "CH": {
@@ -694,9 +714,9 @@
       "country": "CH",
       "category": "Politics",
       "categoryJa": "政治",
-      "importanceScore": 75,
-      "titleJa": "スイス、厳格な武器輸出規制緩和を可決",
-      "summary": "スイスが武器輸出規制を緩和し、紛争中の西側36カ国への売却を許可。反対派は中立を危惧している。"
+      "importanceScore": 78,
+      "titleJa": "スイス、厳格な武器輸出規則の緩和を国民投票で承認",
+      "summary": "スイスが武器輸出規則の緩和を承認。戦争中の西側36カ国への武器販売が可能になるが、中立性が脅かされるとの懸念も。"
     }
   },
   "BE": {
@@ -712,11 +732,11 @@
       "sourceUrl": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
       "region": "Europe",
       "country": "BE",
-      "category": "Science",
-      "categoryJa": "科学",
-      "importanceScore": 65,
+      "category": "Environment",
+      "categoryJa": "環境",
+      "importanceScore": 70,
       "titleJa": "Google、ベルギーのAIデータセンターの「違法建設」を中止",
-      "summary": "GoogleがベルギーでのAIデータセンター建設を中断。環境懸念からデータセンターに対する世界的反発が高まっている。"
+      "summary": "GoogleがベルギーでのAIデータセンター建設を中止。データセンターに対する環境懸念から世界的な反発が強まっている。"
     }
   },
   "TR": {
@@ -734,33 +754,13 @@
       "country": "TR",
       "category": "Politics",
       "categoryJa": "政治",
-      "importanceScore": 70,
-      "titleJa": "トルコ当局が親野党テレビ局を「破壊」と所有者がBBCに語る",
-      "summary": "トルコのHalk TVが先月強制捜査を受け、所有者は当局による「破壊」だと主張。政府批判メディアへの弾圧が続く。"
-    }
-  },
-  "UA": {
-    "count": 1,
-    "hasCritical": true,
-    "topArticle": {
-      "id": "fe3c098e3351068ecae8ab02e5227d2e",
-      "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-      "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-27T18:00:40.000Z",
-      "description": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
-      "source": "BBC – Europe",
-      "sourceUrl": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
-      "region": "Europe",
-      "country": "UA",
-      "category": "Conflict",
-      "categoryJa": "紛争",
-      "importanceScore": 90,
-      "titleJa": "ゼレンスキー大統領、BBCインタビューで「奇妙な」トランプ・プーチン友情を批判",
-      "summary": "ウクライナのゼレンスキー大統領がトランプ氏とプーチン氏の友情に不満を表明。米国がロシアへの圧力を強化していないと批判。"
+      "importanceScore": 75,
+      "titleJa": "トルコ当局が反体制派テレビ局を「破壊」と所有者がBBCに語る",
+      "summary": "トルコの反体制派テレビ局の所有者が、当局による破壊行為をBBCに語った。先月、同テレビ局の本部が襲撃された。"
     }
   },
   "BR": {
-    "count": 5,
+    "count": 6,
     "hasCritical": false,
     "topArticle": {
       "id": "9a6ae371596e3909ac0264789d451e65",
@@ -774,9 +774,9 @@
       "country": "BR",
       "category": "Politics",
       "categoryJa": "政治",
-      "importanceScore": 95,
-      "titleJa": "街頭とソーシャルメディア軍がルラをブラジルでの歴史的な勝利に導いた方法",
-      "summary": "ルラがブラジル大統領選でフラビオ・ボルソナーロを破り、4度目の大統領に就任する歴史的な勝利を収めた。"
+      "importanceScore": 92,
+      "titleJa": "いかにして街頭とソーシャルメディア軍がルーラをブラジルの歴史的勝利に導いたか",
+      "summary": "ルーラは、劣勢から逆転し4期目の大統領に就任。街頭とSNSの戦略が勝利に貢献した。"
     }
   },
   "GT": {
@@ -794,9 +794,9 @@
       "country": "GT",
       "category": "Politics",
       "categoryJa": "政治",
-      "importanceScore": 85,
+      "importanceScore": 80,
       "titleJa": "グアテマラ、治安上の懸念から警察官144人を解雇",
-      "summary": "グアテマラは、元反汚職検察官殺害を受け警察組織を再編。治安懸念から144人の警察官を解雇した。"
+      "summary": "グアテマラは、元反汚職検察官殺害事件を受け、治安上の懸念から警察官144人を解雇し、組織再編を進めている。"
     }
   },
   "AR": {
@@ -814,9 +814,9 @@
       "country": "AR",
       "category": "Politics",
       "categoryJa": "政治",
-      "importanceScore": 80,
-      "titleJa": "アルゼンチンのフォークランド諸島での石油掘削阻止の試みが却下",
-      "summary": "英国とイスラエル企業の合弁事業による石油・ガス探査が開始予定。アルゼンチンは主権を主張し阻止を試みたが却下された。"
+      "importanceScore": 85,
+      "titleJa": "アルゼンチンのフォークランド諸島沖石油掘削阻止の試みが却下される",
+      "summary": "英国とイスラエル企業の合弁事業による石油・ガス探査が始まる予定だったが、アルゼンチンが主権を主張し阻止しようとしたものの却下された。"
     }
   },
   "CR": {
@@ -834,13 +834,13 @@
       "country": "CR",
       "category": "Politics",
       "categoryJa": "政治",
-      "importanceScore": 75,
+      "importanceScore": 70,
       "titleJa": "コスタリカ、国連特別報告官の入国を拒否",
-      "summary": "ガザでのイスラエルの行動を公然と批判するフランチェスカ・アルバネーゼ氏が名誉博士号を授与される予定だったが、空港で入国を拒否された。"
+      "summary": "ガザにおけるイスラエルの行為を公然と批判していたフランチェスカ・アルバネーゼ氏が名誉博士号を受ける予定だったが、空港で入国を阻止された。"
     }
   },
   "PE": {
-    "count": 2,
+    "count": 1,
     "hasCritical": true,
     "topArticle": {
       "id": "a45bd669c1eaa7d11737239d59f8e0c3",
@@ -854,29 +854,49 @@
       "country": "PE",
       "category": "Disaster",
       "categoryJa": "災害",
-      "importanceScore": 88,
+      "importanceScore": 80,
       "titleJa": "ペルー軍ヘリコプター墜落で8人死亡",
-      "summary": "麻薬密売で知られる遠隔地での救助任務中にヘリコプターが墜落し、パイロットのみが生存。8人が死亡した。"
+      "summary": "麻薬密売で知られる遠隔地での救助任務中にヘリコプターが墜落し、パイロットのみが生存した。8人が死亡。"
+    }
+  },
+  "SD": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "941d70513cb101f95441e250a840307b",
+      "title": "Vinícius Jr sends message to Sudan boy who received prosthetic legs after BBC report sparks appeal",
+      "url": "https://www.bbc.co.uk/news/articles/cqm26mmpp2p1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-11T00:19:42.000Z",
+      "description": "Double amputee Zaher told the BBC last year about his favourite footballer and a dream of being able to walk again.",
+      "source": "BBC – Latin America & Caribbean",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
+      "region": "Latin America",
+      "country": "SD",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 65,
+      "titleJa": "ヴィニシウス・ジュニア、BBCの報道で義足を手に入れたスーダンの少年にメッセージを送る",
+      "summary": "両足切断の少年ザヘルは昨年BBCに、お気に入りのサッカー選手と再び歩けるようになる夢について語った。ヴィニシウス・ジュニアが励ましのメッセージを送った。"
     }
   },
   "GB": {
-    "count": 2,
+    "count": 1,
     "hasCritical": false,
     "topArticle": {
-      "id": "774ee2588ccf9e5740cd1d289ce71f76",
-      "title": "King relishes 'politically charged' deployments, Palace aide says",
-      "url": "https://www.bbc.co.uk/news/articles/c8n5vvr906dvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-05T22:04:44.000Z",
-      "description": "The monarch faced questions on the UK's involvement in the slave trade during his Caribbean tour.",
+      "id": "ad6ad07f475bab49ba5efea98dae3250",
+      "title": "How Windrush children helped shape Wolverhampton",
+      "url": "https://www.bbc.co.uk/news/articles/cmgr88dplyk8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-07T07:28:50.000Z",
+      "description": "Pasvill Lummer says children growing up in the 60s had a very different experience to their parents.",
       "source": "BBC – Latin America & Caribbean",
       "sourceUrl": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
       "region": "Latin America",
       "country": "GB",
-      "category": "Politics",
-      "categoryJa": "政治",
-      "importanceScore": 65,
-      "titleJa": "国王、'政治色の濃い'任務を喜ぶと宮殿側近が語る",
-      "summary": "国王はカリブ海歴訪中に、英国の奴隷貿易への関与について質問に直面した。宮殿側近は国王が政治的な任務を楽しんでいると述べた。"
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 50,
+      "titleJa": "ウィンドラッシュの子どもたちがウォルバーハンプトンをいかに形作ったか",
+      "summary": "パスヴィル・ルマーは、60年代に育った子どもたちが両親とは全く異なる経験をしたと語る。ウィンドラッシュ世代の子どもたちがウォルバーハンプトンに与えた影響を考察。"
     }
   },
   "EC": {
@@ -894,9 +914,9 @@
       "country": "EC",
       "category": "Politics",
       "categoryJa": "政治",
-      "importanceScore": 75,
-      "titleJa": "エクアドル青年が新自由主義モデルと国家暴力に反対して団結",
-      "summary": "エクアドルの学生たちが、ノボア大統領の一時的雇用計画に反対し、恒久的な解決策を求め街頭デモを行った。"
+      "importanceScore": 80,
+      "titleJa": "エクアドル青年が新自由主義モデルと国家暴力に団結して反対",
+      "summary": "エクアドルの学生がノボア大統領の一時的雇用計画に抗議し、医療・教育・治安の恒久的解決を要求。"
     }
   },
   "DO": {
@@ -912,11 +932,31 @@
       "sourceUrl": "https://globalvoices.org/-/world/americas/feed/",
       "region": "Latin America",
       "country": "DO",
-      "category": "Science",
-      "categoryJa": "科学",
-      "importanceScore": 60,
-      "titleJa": "ビーチを越えて：ドミニカ共和国と深海採掘を巡る世界的な議論",
-      "summary": "ドミニカ共和国は、深海採掘の規制枠組みの進展と科学の発展を望んでいる。"
+      "category": "Environment",
+      "categoryJa": "環境",
+      "importanceScore": 70,
+      "titleJa": "ビーチを越えて：ドミニカ共和国と深海採掘を巡る世界的議論",
+      "summary": "ドミニカ共和国は、国連海洋法条約が義務付けた深海採掘の規制枠組みの構築を国際海底機構に求めている。"
+    }
+  },
+  "CN": {
+    "count": 2,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "159fdbb6a984554619b172d9becc63d6",
+      "title": "US issues rare warning over risks of doing business in China",
+      "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-01T01:55:03.000Z",
+      "description": "The move comes despite Donald Trump touting his strong ties with his Chinese counterpart Xi Jinping.",
+      "source": "BBC – Asia",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
+      "region": "Asia",
+      "country": "CN",
+      "category": "Economy",
+      "categoryJa": "経済",
+      "importanceScore": 75,
+      "titleJa": "米国、中国での事業展開リスクについて異例の警告を発する",
+      "summary": "米国は、中国での事業展開におけるリスクについて異例の警告を発しました。これは米中関係の緊張を示唆しています。"
     }
   },
   "HK": {
@@ -934,9 +974,9 @@
       "country": "HK",
       "category": "Disaster",
       "categoryJa": "災害",
-      "importanceScore": 75,
-      "titleJa": "香港の倉庫火災が調査と検査の引き金に",
-      "summary": "香港の倉庫で火災が発生し、調査と検査が開始されました。昨年多数の死者を出した火災から数日後の出来事です。"
+      "importanceScore": 70,
+      "titleJa": "香港の倉庫火災、調査と点検を誘発",
+      "summary": "香港の倉庫で火災が発生し、調査と建物点検が開始されました。これは過去の痛ましい火災を想起させます。"
     }
   },
   "TW": {
@@ -954,9 +994,9 @@
       "country": "TW",
       "category": "Politics",
       "categoryJa": "政治",
-      "importanceScore": 85,
-      "titleJa": "台湾の野党が北京批判派を退け、台北市長の座を維持",
-      "summary": "台湾の野党が台北市長の座を維持。与党は他の地域で勝利しましたが、北京との関係が注目されます。"
+      "importanceScore": 75,
+      "titleJa": "台湾野党、北京批判派を退け台北市長の座を維持",
+      "summary": "台湾の野党が台北市長の座を維持しました。しかし、与党は他の地域で勝利し、政治情勢は複雑です。"
     }
   },
   "MM": {
@@ -975,8 +1015,8 @@
       "category": "Conflict",
       "categoryJa": "紛争",
       "importanceScore": 90,
-      "titleJa": "ミャンマー軍の攻撃により結婚式場と学校で数十人が死亡",
-      "summary": "ミャンマーの軍事政権による空爆で、結婚式場と学校が襲撃され、数十人の市民が死亡しました。"
+      "titleJa": "ミャンマー軍の結婚式場と学校への攻撃で数十人が死亡",
+      "summary": "ミャンマー軍の空爆により、結婚式場や学校が標的となり、数十人の民間人が死亡しました。紛争が激化しています。"
     }
   },
   "IN": {
@@ -994,9 +1034,9 @@
       "country": "IN",
       "category": "Society",
       "categoryJa": "社会",
-      "importanceScore": 75,
-      "titleJa": "なぜボトル入り飲料水の不安がインドの安全な飲料水確保の困難を露呈したのか",
-      "summary": "インド最大の飲料水ブランドが規制当局の指摘に反論。安全な飲料水確保が課題として浮上しています。"
+      "importanceScore": 70,
+      "titleJa": "ボトル入り飲料水の騒動がインドの安全な飲料水確保の困難を露呈",
+      "summary": "インドで有名なボトル入り飲料水ブランドの安全性に関する騒動が、同国の安全な飲料水確保の問題を浮き彫りにしました。"
     }
   },
   "KP": {
@@ -1015,8 +1055,8 @@
       "category": "Economy",
       "categoryJa": "経済",
       "importanceScore": 65,
-      "titleJa": "北朝鮮のバーベキューレストランは新しい富の兆候か - しかし、その資金源は？",
-      "summary": "北朝鮮に高価なバーベキューレストランが続々オープン。新たな消費層の出現と資金源が議論されています。"
+      "titleJa": "北朝鮮のバーベキューレストランは新しい富の兆し、しかし資金源は？",
+      "summary": "北朝鮮に高級バーベキューレストランが次々と開店。これは新たな富裕層の出現を示唆していますが、その資金源は不明です。"
     }
   },
   "KZ": {
@@ -1035,8 +1075,8 @@
       "category": "Economy",
       "categoryJa": "経済",
       "importanceScore": 80,
-      "titleJa": "サービス国内規制規律がカザフスタンで発効",
-      "summary": "カザフスタンは、サービス国内規制規律が発効し、サービス貿易に関する一般協定に組み込まれたことをWTOメンバーに通知した。"
+      "titleJa": "サービス国内規制規律、カザフスタンで発効",
+      "summary": "カザフスタンでサービス国内規制規律が発効し、世界の貿易コストを1270億ドル削減する可能性を秘めている。"
     }
   }
 }
