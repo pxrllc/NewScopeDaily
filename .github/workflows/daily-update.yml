@@ -7,7 +7,17 @@ on:
     # every delayed start (~03:00-09:00 JST) on the same JST date and avoids
     # skipped/duplicated days (seen 2026-10 with the old 10:00 UTC cron).
     - cron: '0 15 * * *'
-  workflow_dispatch: # Allow manual trigger
+    # Backups at 09:00 / 10:00 JST in case the midnight run is delayed or never
+    # starts. Every scheduled run skips itself if today's (JST) data already
+    # exists, so only one of them actually calls Gemini.
+    - cron: '0 0 * * *'
+    - cron: '0 1 * * *'
+  workflow_dispatch: # Allow manual trigger (always runs)
+
+# Never run two batches at once; a later run waits and then sees the data.
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -19,15 +29,29 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Skip if today's data already exists
+        id: check
+        run: |
+          DATE=$(TZ=Asia/Tokyo date +%F)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ -f "public/data/daily/$DATE/feed.json" ]; then
+            echo "Data for $DATE already exists; skipping."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Setup Node.js
+        if: steps.check.outputs.skip != 'true'
         uses: actions/setup-node@v4
         with:
           node-version: '20'
 
       - name: Install Dependencies
+        if: steps.check.outputs.skip != 'true'
         run: npm ci
 
       - name: Run Batch Process
+        if: steps.check.outputs.skip != 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GEMINI || secrets.GEMINI_KEY || secrets.GOOGLE_API_KEY }}
         run: |
@@ -35,6 +59,7 @@ jobs:
           npm run batch
 
       - name: Deploy to GitHub Pages
+        if: steps.check.outputs.skip != 'true'
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
@@ -45,6 +70,7 @@ jobs:
           commit_message: 'Update news feed [skip ci]'
 
       - name: Commit Logs
+        if: steps.check.outputs.skip != 'true'
         run: |
           git config --local user.name "github-actions[bot]"
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
