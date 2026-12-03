@@ -89,8 +89,8 @@ GitHub Actions では `secrets.GEMINI_API_KEY` を使用。
 
 ## GitHub Actions ワークフロー
 
-- スケジュール: `0 15 * * *` (UTC) = JST 0時。GitHub の遅延で開始が JST 0時をまたぐと日付が欠ける／重複するため、この時刻にしている
-- 予備の実行: JST 9時 (`0 0 * * *`)・10時 (`0 1 * * *`)。予定実行はその日（JST）の `feed.json` が既にあれば処理をスキップするので、Gemini の処理は1日1回だけ。手動実行（workflow_dispatch）は常に処理する
+- スケジュール: `17 15 * * *` (UTC) = JST 0:17。GitHub は毎時0分（特に UTC 0:00）の予定実行を大きく遅らせたり落としたりするため、分を半端にしている。GitHub の遅延で開始が JST 0時をまたぐと日付が欠ける／重複するため、この時刻にしている
+- 予備の実行: JST 9:23 (`23 0 * * *`)・10:41 (`41 1 * * *`)。予定実行はその日（JST）の `feed.json` が既にあれば処理をスキップするので、Gemini の処理は1日1回だけ。手動実行（workflow_dispatch）は常に処理する
 - `npm run batch` 実行後、`peaceiris/actions-gh-pages@v3` でデプロイ
 - ログと生成データを `main` ブランチにコミット（`[skip ci]` 付き）
 - `permissions: contents: write` が必要

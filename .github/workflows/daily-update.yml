@@ -2,16 +2,18 @@ name: Daily News Update
 
 on:
   schedule:
-    # 15:00 UTC = 00:00 JST. GitHub often delays scheduled runs by 3-9h; the
+    # 15:17 UTC = 00:17 JST. Minutes are deliberately off the hour: GitHub
+    # drops/delays scheduled runs most at :00 (esp. 00:00 UTC), seen 2026-12.
+    # GitHub often delays scheduled runs by 3-9h; the
     # batch uses the JST date at start time, so starting at JST midnight keeps
     # every delayed start (~03:00-09:00 JST) on the same JST date and avoids
     # skipped/duplicated days (seen 2026-10 with the old 10:00 UTC cron).
-    - cron: '0 15 * * *'
-    # Backups at 09:00 / 10:00 JST in case the midnight run is delayed or never
+    - cron: '17 15 * * *'
+    # Backups at 09:23 / 10:41 JST in case the midnight run is delayed or never
     # starts. Every scheduled run skips itself if today's (JST) data already
     # exists, so only one of them actually calls Gemini.
-    - cron: '0 0 * * *'
-    - cron: '0 1 * * *'
+    - cron: '23 0 * * *'
+    - cron: '41 1 * * *'
   workflow_dispatch: # Allow manual trigger (always runs)
 
 # Never run two batches at once; a later run waits and then sees the data.
