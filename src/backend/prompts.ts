@@ -64,25 +64,25 @@ Requirements:
 3. Add a "その他の主なニュース" section at the bottom with about 10 other stories, one line each in Japanese, each with its link.
 4. **IMPORTANT**: For perspective links, you MUST use the provided Link URL exactly.
 5. Write ALL headings and text in Japanese (source names and original article titles stay as given).
-6. Follow the format below exactly, including the markdown. Bold is written as **text** with no spaces inside the asterisks.
+6. In the format below, <...> marks a placeholder: replace it including the angle brackets. Follow the format exactly, including the markdown. Bold is written as **text** with no spaces inside the asterisks.
 
 Format:
 # ${heading}
 
 ## トップトピック
 
-### 1. [トピックの見出し]
+### 1. <トピックの見出し>
 **概要:**
-[概要 3-4文]
+<概要 3-4文>
 
 **各国の視点:**
-- **[Source Name]**: "[Original Title](URL)" - [その媒体の切り口 1-2文]
+- **<媒体名>**: "[<記事の原題>](<URL>)" - <その媒体の切り口 1-2文>
 
 (### 2. ～ ### 5. も同じ形式)
 
 ---
 
 ## その他の主なニュース
-- **[Source Name]**: "[Original Title](URL)" - [1文の説明]
+- **<媒体名>**: "[<記事の原題>](<URL>)" - <1文の説明>
 `;
 }
