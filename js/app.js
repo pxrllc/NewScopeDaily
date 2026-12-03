@@ -273,13 +273,15 @@ function renderFeedList() {
     }
 
     // Sort by Date (newest first)
-    const sorted = [...filteredData].sort((a, b) => new Date(b.pubDate) - new Date(a.pubDate));
+    const sorted = [...filteredData].sort((a, b) => new Date(b.published_at || b.pubDate) - new Date(a.published_at || a.pubDate));
 
     sorted.slice(0, 50).forEach(item => {
         const li = document.createElement('li');
         li.className = 'feed-item';
 
-        const dateObj = new Date(item.pubDate);
+        // Feed schema uses published_at/url (since 2026-02); pubDate/link are the old names.
+        const dateObj = new Date(item.published_at || item.pubDate);
+        const itemUrl = item.url || item.link;
         const dateStr = dateObj.toLocaleDateString('ja-JP', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' });
 
         const titleHtml = item.titleJa
@@ -293,7 +295,7 @@ function renderFeedList() {
                 <span class="country badge">${item.country || 'Global'}</span>
                 ${item.category ? `<span class="category badge">${categoryMap[item.category] || item.category}</span>` : ''}
             </div>
-            <a href="${item.link}" target="_blank" class="title-link">
+            <a href="${itemUrl}" target="_blank" class="title-link">
                 ${titleHtml}
             </a>
             ${(item.summary || item.description) ? `
@@ -301,7 +303,7 @@ function renderFeedList() {
                 <summary>概要を表示</summary>
                 <div class="description-content">
                     <p>${item.summary || item.description}</p>
-                    <a href="${item.link}" target="_blank" class="read-more">もっと読む &rarr;</a>
+                    <a href="${itemUrl}" target="_blank" class="read-more">もっと読む &rarr;</a>
                 </div>
             </details>` : ''}
         `;

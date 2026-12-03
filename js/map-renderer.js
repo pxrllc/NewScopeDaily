@@ -32,11 +32,11 @@ window.initMap = async (dataPath) => {
         attributionControl: true
     });
 
-    // Dark tiles (CartoDB Dark Matter) - Free & Nice
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_nolabels/{z}/{x}/{y}{r}.png', {
-        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
-        subdomains: 'abcd',
-        maxZoom: 19
+    // Dark base tiles (Esri World Dark Gray Base). CARTO basemaps started
+    // requiring an API key (2026-12: tiles showed "API KEY REQUIRED").
+    L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
+        attribution: 'Tiles &copy; <a href="https://www.esri.com/">Esri</a> &mdash; Esri, DeLorme, NAVTEQ',
+        maxZoom: 16
     }).addTo(map);
 
     // Add Zoom Control
@@ -128,7 +128,7 @@ window.initMap = async (dataPath) => {
                         <span style="color:#aaa; font-size:0.9em">${stat.count} Articles</span>
                         <hr style="border:0; border-top:1px solid #444; margin:8px 0;">
                         <span style="font-size:0.8em; color: #3b82f6; text-transform:uppercase; letter-spacing:0.5px">Top Story:</span><br>
-                        <a href="${stat.topArticle.link}" target="_blank" style="color:#e0e6ed; text-decoration:none; display:block; margin-top:4px; font-weight:600; line-height:1.4">${stat.topArticle.title}</a>
+                        <a href="${stat.topArticle.url || stat.topArticle.link}" target="_blank" style="color:#e0e6ed; text-decoration:none; display:block; margin-top:4px; font-weight:600; line-height:1.4">${stat.topArticle.title}</a>
                         <span style="display:block; margin-top:4px; color:#666; font-size:0.75em">${stat.topArticle.source}</span>
                     </div>
                 `);
