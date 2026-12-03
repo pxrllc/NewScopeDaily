@@ -114,7 +114,9 @@ export class GeminiClient {
         try {
             await this.delay(5000);
             const md = await this.generateWithRetry(prompt, true);
-            return linkifySummary(md, articles);
+            // Gemini occasionally garbles the fixed labels (e.g. "各国的視点", 2026-12-03).
+            const fixedLabels = md.replace(/^\*\*各国.?視点[:：]\*\*/gm, '**各国の視点:**');
+            return linkifySummary(fixedLabels, articles);
         } catch (error) {
             console.error('Error generating summary:', error);
             return "# Error generating summary";
