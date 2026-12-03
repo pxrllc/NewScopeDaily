@@ -1,6 +1,6 @@
 {
   "UA": {
-    "count": 7,
+    "count": 8,
     "hasCritical": true,
     "topArticle": {
       "id": "1715932f6f1042bac117b13d6a7c332b",
@@ -15,8 +15,8 @@
       "category": "Conflict",
       "categoryJa": "紛争",
       "importanceScore": 90,
-      "titleJa": "ウクライナ各地へのロシアの攻撃で25人死亡、キーウのドイツ大使館も被害",
-      "summary": "ウクライナ全土へのロシア軍によるドローン攻撃などで25人が死亡し、キーウのドイツ大使館も被害を受けた。ゼレンスキー大統領はロシアのテロ行為と非難。"
+      "titleJa": "ウクライナ各地へのロシアの攻撃で25人死亡、キエフのドイツ大使館も被害",
+      "summary": "ウクライナ各地でロシアのドローン攻撃により25人が死亡し、キエフのドイツ大使館も被害を受けた。ゼレンスキー大統領はこれを非難している。"
     }
   },
   "ZA": {
@@ -35,28 +35,28 @@
       "category": "Society",
       "categoryJa": "社会",
       "importanceScore": 65,
-      "titleJa": "南ア警察、ケープタウンで122人の遺体発見を受け葬儀社の詐欺捜査を開始",
-      "summary": "ケープタウンの施設から122人の遺体が発見され、警察が葬儀社の不正捜査を開始した。一部は数年前に火葬されたはずの遺体だったという。"
+      "titleJa": "南ア警察、ケープタウンで122体の遺体発見を受け葬儀社の詐欺捜査を開始",
+      "summary": "ケープタウンの葬儀施設から122体の遺体が発見された。一部は数年前に火葬されたはずの遺体で、警察が詐欺容疑で捜査している。"
     }
   },
   "US": {
-    "count": 12,
+    "count": 10,
     "hasCritical": false,
     "topArticle": {
-      "id": "598faaeb60b571a46a7858f151a2b9a7",
-      "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
-      "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-02T23:01:50.000Z",
-      "description": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
-      "source": "BBC – World News",
-      "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "id": "b3cf0f9221cf3f618ca2a2184162aa0f",
+      "title": "US Congress seeks further 'Epstein files' release",
+      "url": "https://www.dw.com/en/us-congress-seeks-further-epstein-files-release/a-80122636?maca=en-rss-en-top-1022-rdf",
+      "published_at": "2026-12-02T19:43:00.000Z",
+      "description": "The latest push that could lead to the release of further Epstein files sailed through Congress with almost no resistance from either party. That puts it on the desk of President Donald Trump, who features in the files.",
+      "source": "DW – Top Stories",
+      "sourceUrl": "https://rss.dw.com/rdf/rss-en-top",
       "region": "International & World",
       "country": "US",
       "category": "Politics",
       "categoryJa": "政治",
-      "importanceScore": 80,
-      "titleJa": "米最高裁、多数の銃乱射で使用されたアサルト銃の禁止めぐり意見割れる",
-      "summary": "米最高裁判所の9人の判事は、多くの乱射事件で使用されたAR-15型などのアサルトライフルに対する禁止措置が憲法違反かどうかの審理を行っている。"
+      "importanceScore": 85,
+      "titleJa": "米議会、エプスタイン関連文書のさらなる公開を要請",
+      "summary": "米議会でエプスタイン関連文書の追加公開を求める動きが圧倒的な賛成で可決され、トランプ大統領の机上に送られることになった。"
     }
   },
   "MR": {
@@ -75,8 +75,8 @@
       "category": "Disaster",
       "categoryJa": "災害",
       "importanceScore": 80,
-      "titleJa": "モーリタニア沖でボート事故、数百人行方不明の恐れに混乱広がる",
-      "summary": "セネガルの漁村を出発し約300人を乗せていたとみられるボートが、モーリタニア沖で事故に遭い、数百人が行方不明となっていると報じられ混乱が生じている。"
+      "titleJa": "モーリタニア沖でボート事故、数百人行方不明の恐れに混乱",
+      "summary": "セネガルを出発した約300人を乗せたボートがモーリタニア沖で事故に遭い、数百人が行方不明となっていると報じられている。"
     }
   },
   "CL": {
@@ -95,8 +95,8 @@
       "category": "Society",
       "categoryJa": "社会",
       "importanceScore": 60,
-      "titleJa": "チリ、古代遺跡を冒涜した疑いでフランス人アスリート14人を逮捕",
-      "summary": "チリのアタカマ砂漠にある保護区で、古代の地上絵「アタカマの巨人」を冒涜したとしてフランス人のアスリート14人が逮捕された。"
+      "titleJa": "チリ、古代遺跡を損壊した疑いでフランス人アスリート14人を逮捕",
+      "summary": "チリのアタカマ砂漠にある保護区の古代地上絵「アタカマの巨人」を損壊した疑いで、フランス人のアスリート14人が逮捕された。"
     }
   },
   "KP": {
@@ -115,8 +115,8 @@
       "category": "Politics",
       "categoryJa": "政治",
       "importanceScore": 75,
-      "titleJa": "金正恩氏の中国訪問は米朝会談の布石となるか？",
-      "summary": "金正恩朝鮮労働党委員長の中国訪問が、今後の米朝関係や首脳会談の実現にどのような意味を持つのか専門家が解説する。"
+      "titleJa": "金正恩氏の中国訪問はトランプ氏との会談につながるか",
+      "summary": "金氏の訪中が米朝関係にどのような意味を持つのか、中国特派員が解説します。"
     }
   },
   "PY": {
@@ -135,8 +135,8 @@
       "category": "Economy",
       "categoryJa": "経済",
       "importanceScore": 70,
-      "titleJa": "パラグアイの元大統領夫人、銀行破綻に絡む資金洗浄の罪で起訴",
-      "summary": "ウエノ銀行の破綻を引き起こした金融危機の共犯として、収監中のペニャ前大統領の妻レティシア・オカンポス元ファーストレディが資金洗浄で起訴された。"
+      "titleJa": "パラグアイの元大統領夫人、ウエノ銀行破綻をめぐり資金洗浄で起訴",
+      "summary": "金融危機を引き起こしたウエノ銀行の破綻をめぐり、収監中のペーニャ前大統領の妻レティシア・オカンポス氏が資金洗浄の共犯として起訴された。"
     }
   },
   "IL": {
@@ -156,7 +156,7 @@
       "categoryJa": "政治",
       "importanceScore": 75,
       "titleJa": "イスラエルのベネット前首相、アラブ系政党に依存する政権を拒否",
-      "summary": "イスラエルのナフタリ・ベネット前首相がアラブ系政党に依存する少数派政権を拒否した。これにより、ネタニヤフ首相を退陣させるガディ・アイゼンコット氏の道筋が複雑化している。"
+      "summary": "イスラエルのナフタリ・ベネット前首相がアラブ系政党の支援に依存する少数派政権を拒否し、ネタニヤフ首相退陣を目指すガディ・アイゼンコト氏の動きに影響を与えている。"
     }
   },
   "FR": {
@@ -174,9 +174,9 @@
       "country": "FR",
       "category": "Conflict",
       "categoryJa": "紛争",
-      "importanceScore": 70,
-      "titleJa": "シリアの将官・アサド顧問、戦争犯罪容疑でフランスに引き渡し",
-      "summary": "シリアの元アサド大統領の側近であるバッサム・ハッサン将官が、レバノンでの逮捕を経てフランスに移送された。2013年のサリンガス攻撃への共謀罪がかけられている。"
+      "importanceScore": 80,
+      "titleJa": "シリア軍の将官およびアサド氏の顧問、戦争犯罪容疑でフランスに引渡し",
+      "summary": "2013年のサリンガス攻撃への関与などの容疑で、レバノンで拘束されていたシリアのバッサム・ハッサン将官がフランスに引き渡され、身柄を拘束された。"
     }
   },
   "DE": {
@@ -194,9 +194,9 @@
       "country": "DE",
       "category": "Economy",
       "categoryJa": "経済",
-      "importanceScore": 70,
+      "importanceScore": 75,
       "titleJa": "フォード、ドイツでの長い自動車生産の歴史に幕",
-      "summary": "米自動車大手フォードは、ケルンでの約100年にわたる自動車生産を2028年6月までに終了することを発表した。ドイツ国内での生産から完全撤退する。"
+      "summary": "米自動車大手フォードは、約100年間にわたりケルンで続けてきた自動車生産を2028年6月までに終了することを明らかにし、一時代の終わりを迎える。"
     }
   },
   "CN": {
@@ -215,8 +215,8 @@
       "category": "Science",
       "categoryJa": "科学",
       "importanceScore": 70,
-      "titleJa": "宇宙ミッションから帰還したパキスタンの宇宙飛行士、中国語で感謝を表明",
-      "summary": "ムハンマド・ジシャン・アリ氏は、中国の有人宇宙ミッションに参加した初の外国人宇宙飛行士となり、帰還後に中国語で感謝を述べた。"
+      "titleJa": "パキスタンの宇宙飛行士、宇宙ミッション帰還後に中国語で感謝",
+      "summary": "ムハンマド・ジシャン・アリ氏は、中国の有人宇宙飛行ミッションに参加した初の外国人となりました。"
     }
   },
   "IN": {
@@ -234,109 +234,9 @@
       "country": "IN",
       "category": "Politics",
       "categoryJa": "政治",
-      "importanceScore": 70,
-      "titleJa": "モディ首相、インドの政治地図を大幅に塗り替える法案を再提出",
-      "summary": "インド政府は議会の議席数を増やし、選挙区の地図を大幅に書き換えるための修正法案を新たに提出した。"
-    }
-  },
-  "ES": {
-    "count": 5,
-    "hasCritical": true,
-    "topArticle": {
-      "id": "8f75cd2685859f6df2f42f52263002b4",
-      "title": " Spanish frigate joins EU's first boarding of 'shadow fleet' tanker",
-      "url": "https://www.euronews.com/2026/12/02/spanish-frigate-joins-eus-first-boarding-of-shadow-fleet-tanker",
-      "published_at": "2026-12-02T21:49:15.000Z",
-      "description": "The Spanish frigate Santa María and an EU Operation Atalanta team inspected the tanker Soufia 1, suspected of belonging to Russia's shadow fleet used to evade sanctions. The vessel was sailing without a flag.",
-      "source": "Euronews – World",
-      "sourceUrl": "https://www.euronews.com/rss",
-      "region": "International & World",
-      "country": "ES",
-      "category": "Conflict",
-      "categoryJa": "紛争",
       "importanceScore": 75,
-      "titleJa": "スペインのフリゲート艦、EU初の「シャドウフリート」タンカーの臨検に参加",
-      "summary": "スペインの軍艦とEUチームが、対ロシア制裁逃れに利用される疑いのある無国籍タンカー「ソフィア1」を検査した。"
-    }
-  },
-  "EU": {
-    "count": 2,
-    "hasCritical": false,
-    "topArticle": {
-      "id": "a0fab17635c6cf142d1b5d3ca7e71c88",
-      "title": "A first step or a cure-all? How effective will the EU's 'nudification' ban actually be?",
-      "url": "https://www.euronews.com/2026/12/02/a-first-step-or-a-cure-all-how-effective-will-the-eus-nudification-ban-actually-be",
-      "published_at": "2026-12-02T17:35:04.000Z",
-      "description": "AI platforms intended to create intimate images without consent are now banned in the EU. But will it prevent all illegal material from slipping through the cracks?",
-      "source": "Euronews – World",
-      "sourceUrl": "https://www.euronews.com/rss",
-      "region": "International & World",
-      "country": "EU",
-      "category": "Politics",
-      "categoryJa": "政治",
-      "importanceScore": 75,
-      "titleJa": "第一歩か万能薬か？EUの「ヌディフィケーション」禁止令の実効性は",
-      "summary": "EUは合意なしにわいせつ画像を生成するAIプラットフォームを禁止したが、すべての違法素材を防げるかは不透明である。"
-    }
-  },
-  "EE": {
-    "count": 2,
-    "hasCritical": false,
-    "topArticle": {
-      "id": "9505103f4a5821c1693341cbba86615b",
-      "title": "Europe Tonight: World AIDS day, why are we seeing rising infection numbers in Eastern Europe?",
-      "url": "https://www.euronews.com/2026/12/02/europe-tonight-world-aids-day-why-are-we-seeing-rising-infection-numbers-in-eastern-europe",
-      "published_at": "2026-12-02T19:54:11.000Z",
-      "description": "Euronews' new daily evening show welcomed virologist Marc Van Ranst to answer questions such as: Why, if we have the scientific means to end HIV/AIDS, are the numbers still so high?",
-      "source": "Euronews – World",
-      "sourceUrl": "https://www.euronews.com/rss",
-      "region": "International & World",
-      "country": "EE",
-      "category": "Science",
-      "categoryJa": "科学",
-      "importanceScore": 60,
-      "titleJa": "世界エイズデー：なぜ東欧で感染者数が増加しているのか？",
-      "summary": "科学的手段があるにもかかわらずHIV/AIDSの感染者数が高止まりしている理由について、専門家が番組で解説した。"
-    }
-  },
-  "PL": {
-    "count": 1,
-    "hasCritical": true,
-    "topArticle": {
-      "id": "c2c1b5f988810406cbef1b3763d98923",
-      "title": "Rubio supports Polish plan to shoot down Russian missiles over Ukraine",
-      "url": "https://www.euronews.com/2026/12/02/rubio-supports-polish-plan-to-shoot-down-russian-missiles-over-ukraine",
-      "published_at": "2026-12-02T18:20:12.000Z",
-      "description": "US Secretary of State, Marco Rubio said he didn't see a Polish proposal calling for NATO to shoot down Russian missiles and drones before they enter Allied airspace as \"controversial.\" He was in Brussels meeting NATO foreign ministers.",
-      "source": "Euronews – World",
-      "sourceUrl": "https://www.euronews.com/rss",
-      "region": "International & World",
-      "country": "PL",
-      "category": "Conflict",
-      "categoryJa": "紛争",
-      "importanceScore": 85,
-      "titleJa": "ルビオ氏、ウクライナ上空のロシア製ミサイル撃墜に関するポーランドの計画を支持",
-      "summary": "米国のルビオ国務長官は、NATOが同盟空域に入る前にロシアのミサイル等を迎撃する提案に支持を表明した。"
-    }
-  },
-  "IR": {
-    "count": 1,
-    "hasCritical": true,
-    "topArticle": {
-      "id": "96a0885b6add5851b7373ec34f809f35",
-      "title": "Heavy rain turns the sea red on Iran's Hormuz Island",
-      "url": "https://www.euronews.com/video/2026/12/02/heavy-rain-turns-the-sea-red-on-irans-hormuz-island",
-      "published_at": "2026-12-02T17:11:08.000Z",
-      "description": "Rainfall has washed Hormuz Island's colourful soil towards its coastline, turning nearby waters deep red. The striking phenomenon is caused by iron-rich minerals in the island's soil, which are carried into the sea by rainwater.",
-      "source": "Euronews – World",
-      "sourceUrl": "https://www.euronews.com/rss",
-      "region": "International & World",
-      "country": "IR",
-      "category": "Disaster",
-      "categoryJa": "災害",
-      "importanceScore": 55,
-      "titleJa": "大雨によりイランのホルムズ島の海が赤く変色",
-      "summary": "大雨で土壌の鉄分豊富なミネラルが海岸に流れ込み、海水が鮮やかな赤色に染まる現象が発生した。"
+      "titleJa": "モディ首相、インドの政治地図を大幅に塗り替える法案を再浮上",
+      "summary": "政府は議会定数を増やし、インドの選挙区を再編成するための修正法案を提出しました。"
     }
   },
   "MA": {
@@ -354,9 +254,9 @@
       "country": "MA",
       "category": "Sports",
       "categoryJa": "スポーツ",
-      "importanceScore": 50,
+      "importanceScore": 60,
       "titleJa": "モロッコのハキミ選手がアフリカ年間最優秀選手に選出",
-      "summary": "パリ・サンジェルマンのDFアシュラフ・ハキミが、2年連続でアフリカ年間最優秀選手に選ばれた。"
+      "summary": "パリ・サンジェルマンに所属するDFアクラフ・ハキミが、2年連続でアフリカ年間最優秀選手に選ばれた。"
     }
   },
   "SO": {
@@ -374,29 +274,9 @@
       "country": "SO",
       "category": "Disaster",
       "categoryJa": "災害",
-      "importanceScore": 75,
-      "titleJa": "ソマリア、南スーダン、スーダンで飢饉の警告が「赤信号」と国連",
-      "summary": "グテーレス事務総長は、3カ国の数百万人が深刻な飢餓に直面しているとして、緊急の行動を呼びかけた。"
-    }
-  },
-  "SA": {
-    "count": 3,
-    "hasCritical": true,
-    "topArticle": {
-      "id": "de4206500231adb57ce58a5a8ed9288a",
-      "title": "Iran war live: Houthi missile debris hits Riyadh office tower; four injured",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss",
-      "published_at": "2026-12-03T00:00:00.000Z",
-      "description": "Saudi-led coalition says four injured after intercepted Houthi cruise missile debris hits Riyadh office tower.",
-      "source": "Al Jazeera – All",
-      "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
-      "region": "Middle East",
-      "country": "SA",
-      "category": "Conflict",
-      "categoryJa": "紛争",
-      "importanceScore": 85,
-      "titleJa": "イラン戦争速報：フーシ派のミサイル残骸がリヤドのオフィスビル直撃、4人負傷",
-      "summary": "サウジ主導連合軍によると、迎撃されたフーシ派巡航ミサイルの残骸がリヤドのオフィスビルに落下し、4人が負傷した。"
+      "importanceScore": 80,
+      "titleJa": "ソマリアなどで飢饉の警告が「赤信号」、国連が発表",
+      "summary": "グテーレス事務総長が緊急行動を呼びかけ、アフリカ3カ国で数百万人が深刻な飢餓に直面していると警鐘を鳴らした。"
     }
   },
   "LB": {
@@ -415,8 +295,8 @@
       "category": "Conflict",
       "categoryJa": "紛争",
       "importanceScore": 85,
-      "titleJa": "国連、イスラエルとヒズボラがレバノン紛争で戦争犯罪の可能性を指摘",
-      "summary": "国連人権事務所がイスラエルとヒズボラの戦争犯罪の可能性を指摘した。イスラエル側は偏った報告書であると強く反発している。"
+      "titleJa": "国連、レバノン紛争におけるイスラエルとヒズボラの戦争犯罪の可能性を指摘",
+      "summary": "国連人権事務所がレバノン紛争におけるイスラエルとヒズボラの戦争犯罪の可能性を指摘した。イスラエル側は偏向しているとして報告書を拒否している。"
     }
   },
   "PS": {
@@ -435,8 +315,48 @@
       "category": "Conflict",
       "categoryJa": "紛争",
       "importanceScore": 80,
-      "titleJa": "イスラエルの過激派がヨルダン川西岸の教会に放火、米国特使が「卑劣な行為」と非難",
-      "summary": "ヨルダン川西岸で教会2棟が放火され損傷した。「聖戦」の落書きが残され、米国特使をはじめ強い非難の声が上がっている。"
+      "titleJa": "ヨルダン川西岸でイスラエルの過激派が教会に放火、米特使が非難",
+      "summary": "ヨルダン川西岸で教会2カ所が放火され被害を受けた。「聖戦」との落書きが残され、米国特使が卑劣な行為であると強く非難した。"
+    }
+  },
+  "YE": {
+    "count": 1,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "a024f31c90df14386134efa3b45bbcc9",
+      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-29T21:25:49.000Z",
+      "description": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+      "source": "BBC – Middle East",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
+      "region": "Middle East",
+      "country": "YE",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 85,
+      "titleJa": "フーシ派、サウジのガス施設とジッダ港を攻撃したと発表",
+      "summary": "イエメンのフーシ派がサウジアラビアのガス施設とジッダ港を標的にしたと発表。これに対しサウジ主導の有志連合もフーシ派支配下の港を攻撃した。"
+    }
+  },
+  "SA": {
+    "count": 1,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "e66fb7b9596477263e2be6f92091bdf9",
+      "title": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-27T06:04:51.000Z",
+      "description": "Despite the strikes, markets and restaurants in Riyadh remain busy as residents express trust in the government to protect them.",
+      "source": "BBC – Middle East",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
+      "region": "Middle East",
+      "country": "SA",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 75,
+      "titleJa": "サウジアラビア国内、フーシ派の攻撃が王国の安全神話を揺るがす",
+      "summary": "相次ぐ攻撃にもかかわらずリヤドの市場やレストランは賑わいを見せており、住民は政府の保護能力に信頼を寄せている様子がうかがえる。"
     }
   },
   "KW": {
@@ -455,8 +375,8 @@
       "category": "Conflict",
       "categoryJa": "紛争",
       "importanceScore": 80,
-      "titleJa": "クウェートでの攻撃でイタリア人2人が死亡、イランは関与を否定",
-      "summary": "クウェートでの攻撃によりドイツ企業の技術者であるイタリア人2人が死亡。イタリア外務省が発表し、イランは関与を否定した。"
+      "titleJa": "クウェートでの攻撃でイタリア人2人死亡、イランは関与を否定",
+      "summary": "クウェートでの攻撃により、ドイツ企業ラインメタルの技術者であるイタリア人2人が死亡した。外務省が発表し、イランは関与を否定している。"
     }
   },
   "MW": {
@@ -475,8 +395,8 @@
       "category": "Economy",
       "categoryJa": "経済",
       "importanceScore": 65,
-      "titleJa": "マラウイの燃料危機：「仕事に戻るために1週間待たされた」",
-      "summary": "マラウイでは外国為替不足に起因する深刻な燃料不足が十数年も続いており、市民の生活や経済活動に大きな打撃を与えています。"
+      "titleJa": "マラウイの燃料危機：「仕事に戻るために1週間も待たされた」",
+      "summary": "マラウイでは慢性的な外貨不足により、10年以上にわたり燃料不足が繰り返されており、市民生活や経済活動に深刻な影響を与えています。"
     }
   },
   "DZ": {
@@ -495,8 +415,8 @@
       "category": "Society",
       "categoryJa": "社会",
       "importanceScore": 55,
-      "titleJa": "子供の早朝祈祷キャンペーンがアルジェリアで分断を生む理由",
-      "summary": "アルジェリアの一部聖職者が早朝の祈祷に参加する子供たちに賞品を提供しており、社会的な議論と意見の対立を呼んでいます。"
+      "titleJa": "子供の早朝祈祷を奨励するキャンペーン、アルジェリアで意見が分かれる理由",
+      "summary": "アルジェリアで一部の説教師が早朝の礼拝に参加する子供たちに賞品を提供したことが、社会的な議論と対立を呼んでいます。"
     }
   },
   "TZ": {
@@ -515,8 +435,8 @@
       "category": "Conflict",
       "categoryJa": "紛争",
       "importanceScore": 75,
-      "titleJa": "タンザニアでアルビノの少女殺害に関与した父親と聖職者に死刑判決",
-      "summary": "北部カゲラ地域で自宅から誘拐され遺体で発見されたアルビノの少女の殺害事件で、父親と聖職者に死刑が言い渡されました。"
+      "titleJa": "タンザニア、アルビノの少女殺害に関与した父親と聖職者に死刑判決",
+      "summary": "タンザニア北部カゲラ州で、自宅から誘拐され殺害されたアルビノの少女をめぐる事件で、父親と聖職者らに死刑判決が下されました。"
     }
   },
   "GH": {
@@ -535,8 +455,8 @@
       "category": "Society",
       "categoryJa": "社会",
       "importanceScore": 45,
-      "titleJa": "ガーナの新紙幣、誤った姉妹が描かれていたとして修正へ",
-      "summary": "国旗をデザインしたテオドシア・オコフの親族から、新紙幣の肖像が実際には別の母親の画像であるとの指摘がなされ、紙幣が変更されることになりました。"
+      "titleJa": "ガーナの新紙幣、誤った姉妹が描かれていたとの苦情を受け変更へ",
+      "summary": "国旗をデザインしたテオドシア・オコフの親族からの指摘により、新紙幣に印刷された肖像画が別の家族のものであることが判明し、変更されることになりました。"
     }
   },
   "BF": {
@@ -555,8 +475,28 @@
       "category": "Society",
       "categoryJa": "社会",
       "importanceScore": 50,
-      "titleJa": "「黄金郷のようにおもわせた」：コンテンツクリエイターがブルキナファソを訪れる理由",
-      "summary": "渡航警戒が出ているにもかかわらず、世界中から多くのコンテンツクリエイターがブルキナファソを訪れ、その背景に注目が集まっています。"
+      "titleJa": "「黄金郷のように見せかけた」：コンテンツクリエイターがブルキナファソを訪れる理由",
+      "summary": "渡航勧告が出されているにもかかわらず、世界中から多くのコンテンツクリエイターがブルキナファソを訪れ、その背景に関心が集まっています。"
+    }
+  },
+  "ES": {
+    "count": 3,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "433cc8381202b6e2ac893945e6f2ba25",
+      "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
+      "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-01T15:36:57.000Z",
+      "description": "The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox.",
+      "source": "BBC – Europe",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+      "region": "Europe",
+      "country": "ES",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 75,
+      "titleJa": "スペインの勝者、権力に固執せず政権運営を誓う",
+      "summary": "日曜日の選挙で保守派が勝利したものの、反移民政党ボックスの支持なしでは過半数を形成できない状況となっています。"
     }
   },
   "KE": {
@@ -575,8 +515,8 @@
       "category": "Society",
       "categoryJa": "社会",
       "importanceScore": 65,
-      "titleJa": "英国警察に人生を台無しにされた、英夫婦襲撃事件で誤認逮捕されたケニア人男性の訴え",
-      "summary": "2011年にケニアのリゾート地ラムで起きた事件で、英国人警官の誤った証拠によりアリ・コロロ氏が無実の罪を着せられ苦悩を語りました。"
+      "titleJa": "英警察に人生を狂わされた、イギリス人夫婦襲撃で誤認逮捕されたケニア人男性の主張",
+      "summary": "2011年にケニアのラムで起きた事件で、英国人警察官の不確実な証拠によって誤って有罪判決を下された男性が、人生を台無しにされたと訴えています。"
     }
   },
   "NG": {
@@ -594,9 +534,9 @@
       "country": "NG",
       "category": "Society",
       "categoryJa": "社会",
-      "importanceScore": 70,
-      "titleJa": "ナイジェリアで貧しさゆえに投獄され、遅い司法に忘れ去られた人々、オンラインの見知らぬ人々に救われる",
-      "summary": "ナイジェリアでは多くの未決囚が無罪のまま長期間勾留されており、遅々として進まない裁判制度の中で苦境に立たされている。"
+      "importanceScore": 65,
+      "titleJa": "ナイジェリア、貧困ゆえに収監され遅い裁判で忘れ去られた人々を救うネットの善意",
+      "summary": "ナイジェリアでは多くの未決囚が裁判を待つ状態で拘禁されており、罪が確定していない人々が厳しい状況に置かれている。"
     }
   },
   "UG": {
@@ -614,9 +554,9 @@
       "country": "UG",
       "category": "Environment",
       "categoryJa": "環境",
-      "importanceScore": 65,
-      "titleJa": "ウガンダの漁業コミュニティ、暴力と殺害を引き起こした保全プロジェクトの責任追及を待つ",
-      "summary": "LEAF II保全プロジェクトによる暴力や殺害事件から3年が経過したが、被害を受けたウガンダのコミュニティはいまだに正義と説明責任を果たされるのを待っている。"
+      "importanceScore": 70,
+      "titleJa": "ウガンダの漁業コミュニティ、暴力と殺害を伴った保護区事業の責任追及を待つ",
+      "summary": "LEAF II保全プロジェクトによる暴力や殺害事件から3年が経過したが、影響を受けたウガンダのコミュニティはいまだに正義と説明責任を求め続けている。"
     }
   },
   "SN": {
@@ -634,9 +574,9 @@
       "country": "SN",
       "category": "Politics",
       "categoryJa": "政治",
-      "importanceScore": 60,
-      "titleJa": "セネガルで司法改革が下級審では進展するも、最高幹部層で停滞",
-      "summary": "セネガルでファイェ政権発足から2年半が経過したが、政府の最高レベルにおける司法改革は依然として停滞したままである。"
+      "importanceScore": 65,
+      "titleJa": "セネガル、下級審では司法改革が進むも最高段階で停滞",
+      "summary": "セネガルでファイェ大統領の政権発足から2年半が経過したが、政府最高レベルでの司法改革は停滞したままとなっている。"
     }
   },
   "NE": {
@@ -655,8 +595,8 @@
       "category": "Society",
       "categoryJa": "社会",
       "importanceScore": 60,
-      "titleJa": "ニジェールの女性たち、法廷にたどり着く前に権利を剥奪される",
-      "summary": "ニジェールの女性たちは、土地や相続、親権を巡る紛争において、法廷に達するはるか前に家族や地域社会からの障壁に直面している。"
+      "titleJa": "ニジェールの女性たち、裁判所にたどり着く前に権利を奪われる",
+      "summary": "ニジェールの女性は、土地や相続、親権を巡る紛争解決において、家庭や地域社会の中で法廷にたどり着く前から多くの障壁に直面している。"
     }
   },
   "CM": {
@@ -674,9 +614,9 @@
       "country": "CM",
       "category": "Conflict",
       "categoryJa": "紛争",
-      "importanceScore": 70,
-      "titleJa": "10年に及ぶ紛争の中、カメルーンで避難生活を送りながら成長する子どもたち",
-      "summary": "カメルーンの英語圏紛争により避難民となったブエアの子どもたちは、家族を支えるための市場での労働と学業の両立を強いられている。"
+      "importanceScore": 75,
+      "titleJa": "10年の紛争を経て、カメルーンで避難生活を送りながら成長する子どもたち",
+      "summary": "カメルーンの英語圏紛争により避難民となったブエアの子どもたちは、家族を支えるための市場取引と学業の両立を強いられている。"
     }
   },
   "MZ": {
@@ -695,8 +635,8 @@
       "category": "Politics",
       "categoryJa": "政治",
       "importanceScore": 65,
-      "titleJa": "モザンビーク、通信ネットワークへのアクセスを制限しかねない大統領令に市民社会が疑問視",
-      "summary": "モザンビークの通信に関する政令に対し、政治的緊張が高まる中での表現の自由や情報アクセスへの制限を懸念する声が上がっている。"
+      "titleJa": "モザンビーク、通信網へのアクセスを制限しかねない政令に市民社会が懸念",
+      "summary": "モザンビークの通信に関する政令は、政治的緊張が高まる中での表現の自由や情報への権利を制限する恐れがあるとして懸念視されている。"
     }
   },
   "MG": {
@@ -716,27 +656,47 @@
       "categoryJa": "環境",
       "importanceScore": 60,
       "titleJa": "マダガスカル、海洋保護区の設定を通じて生物多様性の支持を目指す",
-      "summary": "生物多様性条約COP17において、マダガスカルは「30x30」世界目標への貢献と自然遺産の保護に向けた強いコミットメントを表明した。"
+      "summary": "生物多様性条約第17回締約国会議（COP17）において、マダガスカルは30x30目標と自然遺産保護への強いコミットメントを表明した。"
+    }
+  },
+  "EE": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "43271e43d8fc91f6be6d8d20bf7a5829",
+      "title": "Estonia's border shutdown with Russia poses dilemma for families  ",
+      "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T22:03:24.000Z",
+      "description": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+      "source": "BBC – Europe",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+      "region": "Europe",
+      "country": "EE",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 65,
+      "titleJa": "エストニアのロシア国境閉鎖、家族にジレンマをもたらす",
+      "summary": "エストニアは国家安全保障上の懸念から、ロシアとの道路および歩行者用の国境検問所を少なくとも6ヶ月間閉鎖しました。"
     }
   },
   "GB": {
     "count": 3,
     "hasCritical": false,
     "topArticle": {
-      "id": "774ee2588ccf9e5740cd1d289ce71f76",
-      "title": "King relishes 'politically charged' deployments, Palace aide says",
-      "url": "https://www.bbc.co.uk/news/articles/c8n5vvr906dvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-05T22:04:44.000Z",
-      "description": "The monarch faced questions on the UK's involvement in the slave trade during his Caribbean tour.",
-      "source": "BBC – Latin America & Caribbean",
-      "sourceUrl": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
-      "region": "Latin America",
+      "id": "8b1d6a4ca3a551747a98616bc714e59d",
+      "title": "PM says no evidence of Russia's 'shadow fleet' in Channel - but analysis shows more than 100 tankers",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6e0lre85zo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-01T16:25:14.000Z",
+      "description": "More than 100 UK-sanctioned oil tankers linked to Russia have passed through the Channel since Andy Burnham became prime minister in July.",
+      "source": "BBC – Europe",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+      "region": "Europe",
       "country": "GB",
       "category": "Politics",
       "categoryJa": "政治",
-      "importanceScore": 65,
-      "titleJa": "国王は「政治色を帯びた」任務を楽しんでいる、宮殿側近が語る",
-      "summary": "カリブ海歴訪中に奴隷貿易への英国の関与について質問を受けた英国王について、宮殿側近がその姿勢を明かした。"
+      "importanceScore": 70,
+      "titleJa": "英仏海峡にロシアの「影の船団」の証拠なしと首相、しかし分析では100隻超のタンカー",
+      "summary": "アンディ・バーナム氏が首相に就任して以降、イギリスの制裁対象となったロシア関連の石油タンカー100隻以上が英仏海峡を通過していることが分かっています。"
     }
   },
   "SV": {
@@ -756,7 +716,7 @@
       "categoryJa": "政治",
       "importanceScore": 75,
       "titleJa": "エルサルバドルでギャング容疑者560人超の大規模裁判が開始",
-      "summary": "エルサルバドルで、長期間起訴や証拠提示なしで拘束されていた560人以上のギャング容疑者に対する大規模な裁判が始まった。"
+      "summary": "エルサルバドルでギャングとされた560人以上の大規模な裁判が始まった。多くの被告が無実のまま長年拘禁されていると指摘されている。"
     }
   },
   "HT": {
@@ -776,7 +736,7 @@
       "categoryJa": "紛争",
       "importanceScore": 70,
       "titleJa": "ハイチ治安部隊、悪名高いギャングの拠点を急襲",
-      "summary": "ハイチの治安部隊が、身代金目的の誘拐で悪名高いギャングが支配するグランド・ラヴィーヌ地区を急襲した。"
+      "summary": "ハイチの治安部隊が身代金目的の誘拐で知られるギャングの拠点であるグラン・ラヴィーヌ地区を急襲し、治安回復を図っている。"
     }
   },
   "GT": {
@@ -796,7 +756,7 @@
       "categoryJa": "政治",
       "importanceScore": 65,
       "titleJa": "グアテマラ、治安上の懸念から警察官144人を解任",
-      "summary": "グアテマラは、元反汚職検察官の殺害事件を受けた警察組織の再編の一環として、警察官144人を解任した。"
+      "summary": "グアテマラは元汚職捜査官の殺害事件を受けて警察組織の再編を進めており、治安上の懸念から144人の警察官を解任した。"
     }
   },
   "PE": {
@@ -814,9 +774,9 @@
       "country": "PE",
       "category": "Society",
       "categoryJa": "社会",
-      "importanceScore": 45,
-      "titleJa": "ローマ教皇レオを歓迎するペルーの都市",
-      "summary": "肺がんの手術から数週間後、ラテンアメリカを訪問中のローマ教皇レオがペルーを訪れ、現地で温かく迎えられている。"
+      "importanceScore": 55,
+      "titleJa": "ローマ教皇を温かく迎えたペルーの都市",
+      "summary": "肺がんの手術から数週間後、ラテンアメリカを訪問中のローマ教皇レオがペルーを訪れ、現地住民から熱烈な歓迎を受けている。"
     }
   },
   "SD": {
@@ -834,9 +794,9 @@
       "country": "SD",
       "category": "Sports",
       "categoryJa": "スポーツ",
-      "importanceScore": 55,
-      "titleJa": "ビニシウスJr.、BBCの報道がきっかけで義足を受け取ったスーダンの少年へメッセージ",
-      "summary": "BBCの報道を機に義足を手に入れたスーダンの両脚切断の少年ザヘル君に対し、憧れのサッカー選手ビニシウスJr.がメッセージを送った。"
+      "importanceScore": 60,
+      "titleJa": "ヴィニシウス選手、BBCの報道をきっかけに義足を受け取ったスーダンの少年にメッセージ",
+      "summary": "BBCの報道をきっかけに支援が広がり義足を手に入れたスーダンの両脚切断の少年ザヘル君に対し、憧れのサッカー選手ヴィニシウスJrがメッセージを送った。"
     }
   },
   "MX": {
@@ -855,8 +815,8 @@
       "category": "Conflict",
       "categoryJa": "紛争",
       "importanceScore": 75,
-      "titleJa": "動画：軍が住宅を急襲し、メキシコの麻薬王を拘束する瞬間",
-      "summary": "長年逃亡を続けていたメキシコの麻薬王「エル・チャポ・イシドロ」を軍が拘束した際の、緊迫したボディカム映像が公開された。"
+      "titleJa": "動画：部隊が自宅を急襲し、メキシコの麻薬王を逮捕する瞬間",
+      "summary": "長年逃亡を続けていた麻薬密売組織のボス「エル・チャポ・イシドロ」を治安部隊が拘束した瞬間の、公開されたばかりのボディカム映像。"
     }
   },
   "VE": {
@@ -876,7 +836,7 @@
       "categoryJa": "政治",
       "importanceScore": 85,
       "titleJa": "ベネズエラ、野党指導者マリア・コリナ・マチャド氏の帰国を歓迎",
-      "summary": "数か月に及ぶ潜伏と亡命生活を経て、ノーベル賞受賞者であるマチャド氏がカラカスに帰還し、国民の間で期待と将来への議論が高まっています。"
+      "summary": "数か月に及ぶ隠れ家生活と亡命を経て、ノーベル賞受賞者であるマリア・コリナ・マチャド氏がカラカスに帰還し、国民の間に大きな期待と政治的未来への問いをもたらしています。"
     }
   },
   "EC": {
@@ -895,8 +855,8 @@
       "category": "Society",
       "categoryJa": "社会",
       "importanceScore": 70,
-      "titleJa": "新自由主義モデルと国家の暴力に立ち向かうエクアドルの若者たち",
-      "summary": "エクアドルの学生数千人が、ノボア大統領の雇用計画に反対し、公共医療や教育予算の拡充、治安改善を求めてデモを行いました。"
+      "titleJa": "ネオリベラルモデルと国家の暴力に立ち向かうエクアドルの若者たち",
+      "summary": "エクアドルの学生数千人が、暫定雇用計画に反対し、公共医療や教育予算の確保、治安改善を求めて街頭デモを行っています。"
     }
   },
   "DO": {
@@ -915,8 +875,8 @@
       "category": "Environment",
       "categoryJa": "環境",
       "importanceScore": 60,
-      "titleJa": "ビーチの向こう側：深海底採掘をめぐるドミニカ共和国と世界的な議論",
-      "summary": "ドミニカ共和国は、科学の発展と国際海底機構による規制枠組みの策定完了を求めており、深海底採掘の是非が議論されています。"
+      "titleJa": "ビーチの向こう側：ドミニカ共和国と深海底採掘をめぐる世界的な議論",
+      "summary": "ドミニカ共和国は、科学の発展と国際海底機関による規制枠組みの策定完了を求めており、深海底採掘に関する国際的議論に参加しています。"
     }
   },
   "BR": {
@@ -934,9 +894,9 @@
       "country": "BR",
       "category": "Politics",
       "categoryJa": "政治",
-      "importanceScore": 65,
-      "titleJa": "ブラジル報道陣が報じるフラビオ・ボルソナロ氏を巡るスキャンダルと疑惑",
-      "summary": "前大統領の長男であるフラビオ氏が自身の執務室における横領容疑に関連付けられており、選挙戦を通じてその経歴がさらに追及されています。"
+      "importanceScore": 70,
+      "titleJa": "ブラジル報道が伝えるフラヴィオ・ボルソナロ氏を取り巻くスキャンダルと容疑",
+      "summary": "前大統領の長男フラヴィオ氏が自身の執務室における横領容疑に関連付けられており、選挙戦を通じてその経歴にさらなる疑念が持たれています。"
     }
   },
   "PH": {
@@ -955,8 +915,8 @@
       "category": "Politics",
       "categoryJa": "政治",
       "importanceScore": 70,
-      "titleJa": "ドゥテルテ前比大統領の弁護団、暗殺団の告発を「神話」と否定",
-      "summary": "フィリピンの前大統領の弁護団が、かつて市長を務めた都市における暗殺団の存在そのものに疑問を呈し、告発を退けた。"
+      "titleJa": "ドゥテルテ前大統領の弁護団、暗殺団の告発を「民話」として否定",
+      "summary": "フィリピンの前大統領の弁護団が、かつて市長を務めた都市における暗殺団の存在を疑問視しています。"
     }
   },
   "PK": {
@@ -976,7 +936,7 @@
       "categoryJa": "経済",
       "importanceScore": 60,
       "titleJa": "パキスタン、報復措置としてネットフリックスにインドコンテンツのブロックを要求",
-      "summary": "インドでの論争を受けた措置で、パキスタン政府がネットフリックスに対しインド関連コンテンツのブロックを求めている。"
+      "summary": "インドでの論争を受け、パキスタンがネットフリックスに対しインド製コンテンツのブロックを求めました。"
     }
   },
   "LA": {
@@ -994,9 +954,9 @@
       "country": "LA",
       "category": "Economy",
       "categoryJa": "経済",
-      "importanceScore": 50,
-      "titleJa": "WTO加盟国、ラオスのLDC（後発開発途上国）からの卒業を祝福",
-      "summary": "WTOは後発開発途上国小委員会を開催し、11月24日にLDCステータスを卒業したラオス人民民主共和国を加盟国や開発パートナーが祝福し、支援策を協議した。"
+      "importanceScore": 40,
+      "titleJa": "WTO加盟国、ラオスの後発開発途上国（LDC）からの卒業を祝福",
+      "summary": "WTO加盟国と開発パートナーは、ラオス人民民主共和国の後発開発途上国からの卒業を祝い、卒業に伴う支援策について協議を行った。"
     }
   },
   "KZ": {
@@ -1015,8 +975,8 @@
       "category": "Economy",
       "categoryJa": "経済",
       "importanceScore": 50,
-      "titleJa": "カザフスタンでサービス国内規制の規律が発効",
-      "summary": "カザフスタンは国内承認手続きの完了に伴い、GATSに基づくサービス国内規制の規律が法的に発効し、スケジュールに組み込まれたことをWTOに通知した。"
+      "titleJa": "カザフスタン、サービス国内規制の規律を発効",
+      "summary": "カザフスタンはWTOに対し、サービス国内規制に関する規律が国内手続を経て法的な効力を持ち、GATSのスケジュールに組み込まれたことを通知した。"
     }
   }
 }
