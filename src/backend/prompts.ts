@@ -41,8 +41,11 @@ export function buildSummaryPrompt(articles: Article[], type: 'world' | 'regiona
     ).join('\n');
 
     // Output length used to swing 2x day to day (2026-12-03 was half the usual),
-    // so the amounts below are explicit. The template is in Japanese with valid
-    // bold markup: Gemini copies it literally, and the old "** 概要:**" (space
+    // so the amounts below are explicit. But they are upper bounds with a
+    // "no padding" rule: "exactly 5 topics / 4-6 perspectives" made Gemini
+    // stuff unrelated stories under one heading and build a topic from a
+    // single source (all WTO). The template is in Japanese with valid bold
+    // markup: Gemini copies it literally, and the old "** 概要:**" (space
     // after **) rendered as raw asterisks and the headings came out in English.
     const [y, m, d] = date.split('-');
     const heading = type === 'world'
@@ -57,13 +60,15 @@ Input Data:
 ${articlesText}
 
 Requirements:
-1. Select exactly 5 major topics.
+1. Select the 5 most important topics (4 if there are not 5 strong ones). A topic is ONE story or tightly connected set of events; never group unrelated stories under a broad heading, and the heading must describe only what the topic's articles actually cover.
 2. For each topic:
    - Write a Japanese overview (概要) of 3-4 sentences covering what happened, the background, and why it matters.
-   - List 4-6 distinct perspectives from different media sources (各国の視点), preferring sources from different countries/regions. Each description is 1-2 Japanese sentences on that outlet's angle.
-3. Add a "その他の主なニュース" section at the bottom with about 10 other stories, one line each in Japanese, each with its link.
+   - List up to 5 perspectives (各国の視点), aiming for 3-5. Include ONLY articles that directly cover the same story; never pad with loosely related articles. Prefer different outlets and countries/regions; do not build a topic whose perspectives all come from a single source. Each description is 1-2 Japanese sentences on that outlet's angle.
+   - Cover a spread of regions across the topics, including Africa, Latin America and Asia when they have significant stories, not just the US/Europe/Middle East.
+3. Add a "その他の主なニュース" section at the bottom with about 10 other notable stories not used above, one line each in Japanese, each with its link.
 4. **IMPORTANT**: For perspective links, you MUST use the provided Link URL exactly.
-5. Write ALL headings and text in Japanese (source names and original article titles stay as given).
+5. Accuracy: state only facts present in the input data; do not add details (dates, places, outcomes such as extraditions) that the input does not say. Write people, places, organizations and terms in their standard Japanese forms (e.g. Fort Hood = フォートフッド, Paris Saint-Germain = パリ・サンジェルマン, assault-style rifle = アサルトライフル型の銃); if unsure, keep the original spelling.
+   Write ALL headings and text in Japanese (source names and original article titles stay as given).
 6. In the format below, <...> marks a placeholder: replace it including the angle brackets. Follow the format exactly, including the markdown. Bold is written as **text** with no spaces inside the asterisks.
 
 Format:

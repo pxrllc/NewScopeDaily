@@ -165,7 +165,7 @@ async function judgeSummary(all: Article[], on: Run, off: Run) {
     const [A, B] = s ? [off.summary, on.summary] : [on.summary, off.summary];
     const input = all.map(a => `- [${a.source}] ${a.title} (${a.country}) Link: ${a.url} : ${a.description}`).join('\n');
     const prompt = `You are a strict news editor. Two AI drafts (A and B) of a Japanese daily world-news digest were written from the same input articles.
-Requirements given to the AI: pick 5 major topics, a 3-4 sentence Japanese overview per topic, 4-6 distinct perspectives from different sources with markdown links using the EXACT provided URLs, about 10 other stories under "その他の主なニュース", all headings in Japanese.
+Requirements given to the AI: pick 4-5 single-story topics (no padding), a 3-4 sentence Japanese overview per topic, up to 5 directly related perspectives from different sources with markdown links using the EXACT provided URLs, about 10 other stories under "その他の主なニュース", all headings in Japanese.
 
 Evaluate: topic selection (are they really the biggest stories?), factual faithfulness to the input (no hallucination), quality of the "perspectives" (genuinely different angles?), Japanese quality, format/link compliance.
 Return ONLY JSON: {"winner": "A" | "B" | "tie", "margin": "slight" | "clear" | "large", "scoreA": 1-10, "scoreB": 1-10, "reason": "3-5 sentences in Japanese", "errorsA": "Japanese", "errorsB": "Japanese"}
