@@ -40,6 +40,15 @@ export function buildSummaryPrompt(articles: Article[], type: 'world' | 'regiona
         `- [${a.source}] ${a.title} (${a.country}) Link: ${a.url} : ${a.description}`
     ).join('\n');
 
+    // Output length used to swing 2x day to day (2026-12-03 was half the usual),
+    // so the amounts below are explicit. The template is in Japanese with valid
+    // bold markup: Gemini copies it literally, and the old "** 概要:**" (space
+    // after **) rendered as raw asterisks and the headings came out in English.
+    const [y, m, d] = date.split('-');
+    const heading = type === 'world'
+        ? `${y}年${Number(m)}月${Number(d)}日 世界のニュース`
+        : `${y}年${Number(m)}月${Number(d)}日 地域ニュース：${focusRegion}`;
+
     return `
 You are a news editor acting as a bridge between the world and Japan.
 ${context}
@@ -48,30 +57,32 @@ Input Data:
 ${articlesText}
 
 Requirements:
-1. Select 4-5 major topics.
+1. Select exactly 5 major topics.
 2. For each topic:
-   - Provide a Japanese overview (概要).
-   - List distinct perspectives from different media sources (各国の視点).
-   - Use strict markdown format as shown below.
-3. Add a "Global Headlines" section at the bottom for other brief mentions.
-4. **IMPORTANT**: For "Perspective" links, you MUST use the provided Link URL. Format: **[Source Name]**: "[Title](URL)" - [Brief Japanese description...]
+   - Write a Japanese overview (概要) of 3-4 sentences covering what happened, the background, and why it matters.
+   - List 4-6 distinct perspectives from different media sources (各国の視点), preferring sources from different countries/regions. Each description is 1-2 Japanese sentences on that outlet's angle.
+3. Add a "その他の主なニュース" section at the bottom with about 10 other stories, one line each in Japanese, each with its link.
+4. **IMPORTANT**: For perspective links, you MUST use the provided Link URL exactly.
+5. Write ALL headings and text in Japanese (source names and original article titles stay as given).
+6. Follow the format below exactly, including the markdown. Bold is written as **text** with no spaces inside the asterisks.
 
 Format:
-#[Title: YYYY - MM - DD World News / Regional Focus]
+# ${heading}
 
-## Top Topics
+## トップトピック
 
-### 1.[Topic Heading in Japanese]
-** 概要:**
-[Japanese summary]
+### 1. [トピックの見出し]
+**概要:**
+[概要 3-4文]
 
-** 各国の視点:**
-- ** [Source Name] **: "[Title](URL)" - [Brief Japanese description of their angle]
+**各国の視点:**
+- **[Source Name]**: "[Original Title](URL)" - [その媒体の切り口 1-2文]
 
-...
+(### 2. ～ ### 5. も同じ形式)
 
 ---
-** Global Headlines **
--[Bulleted list of minor stories]
-            `;
+
+## その他の主なニュース
+- **[Source Name]**: "[Original Title](URL)" - [1文の説明]
+`;
 }
