@@ -115,7 +115,10 @@ export class GeminiClient {
             await this.delay(5000);
             const md = await this.generateWithRetry(prompt, true);
             // Gemini occasionally garbles the fixed labels (e.g. "各国的視点", 2026-12-03).
-            const fixedLabels = md.replace(/^\*\*各国.?視点[:：]\*\*/gm, '**各国の視点:**');
+            // Same for the section heading ("その上の主なニュース", 2026-12-04).
+            const fixedLabels = md
+                .replace(/^\*\*各国.?視点[:：]\*\*/gm, '**各国の視点:**')
+                .replace(/^## その.?主なニュース\s*$/gm, '## その他の主なニュース');
             return linkifySummary(fixedLabels, articles);
         } catch (error) {
             console.error('Error generating summary:', error);
