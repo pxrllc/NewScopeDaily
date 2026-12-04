@@ -91,6 +91,7 @@ GitHub Actions では `secrets.GEMINI_API_KEY` を使用。
 
 - スケジュール: `17 15 * * *` (UTC) = JST 0:17。GitHub は毎時0分（特に UTC 0:00）の予定実行を大きく遅らせたり落としたりするため、分を半端にしている。GitHub の遅延で開始が JST 0時をまたぐと日付が欠ける／重複するため、この時刻にしている
 - 予備の実行: JST 9:23 (`23 0 * * *`)・10:41 (`41 1 * * *`)。予定実行はその日（JST）の `feed.json` が既にあれば処理をスキップするので、Gemini の処理は1日1回だけ。手動実行（workflow_dispatch）は常に処理する
+- PC 側の予備: GitHub の予定実行が数日止まることがある（2026-12）ため、保守担当の Windows PC のタスクスケジューラ（タスク名 `NewsScopeDaily ensure update`、JST 9:50・11:30）が `scripts/ensure-daily-update.ps1` を実行する。公開中の `available-dates.json` に今日の日付がなく、実行中の run もなければ `gh workflow run` で起動する。ログは `logs/local-trigger.log`（gitignore 済み）。登録は `scripts/register-daily-task.ps1`
 - `npm run batch` 実行後、`peaceiris/actions-gh-pages@v3` でデプロイ
 - ログと生成データを `main` ブランチにコミット（`[skip ci]` 付き）
 - `permissions: contents: write` が必要
