@@ -1,29 +1,45 @@
 {
-  "generated_at": "2026-12-04T22:31:34.770Z",
+  "generated_at": "2026-12-05T22:20:10.634Z",
   "version": "1.0",
   "articles": [
     {
-      "id": "a1230d838031e68ba0df8a8b0ed6b490",
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-04T18:19:52.000Z",
-      "description": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+      "id": "fcf082ca26e55cf70cb17ef5ca68973d",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-05T21:48:29.000Z",
+      "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
       "source": "BBC – World News",
       "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "region": "International & World",
-      "country": "RU",
-      "category": "Disaster",
-      "categoryJa": "災害",
+      "country": "US",
+      "category": "Politics",
+      "categoryJa": "政治",
       "importanceScore": 75,
-      "titleJa": "ロシアの核施設で爆発、5人が死亡と当局発表",
-      "summary": "ロシアの核兵器開発・研究施設で爆発事故が発生し、5人が死亡しました。緊急当局は周辺への脅威はないとしています。"
+      "titleJa": "米軍、フォート・フード銃撃犯を銃殺刑で執行",
+      "summary": "米軍による死刑執行は1961年以来初であり、長年の法廷闘争の末に行われました。"
     },
     {
-      "id": "14f7fb940bdf4ff0e18bb366a643550f",
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-04T21:13:36.000Z",
-      "description": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "id": "45e0735674813a491d5aae22ea848f57",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-05T22:02:07.000Z",
+      "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "source": "BBC – World News",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "region": "International & World",
+      "country": "PK",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 80,
+      "titleJa": "パキスタンの鉱山襲撃、外国人3人含む8人死亡",
+      "summary": "バルチスタン州のレコ・ディク鉱山プロジェクトが武装勢力に襲撃され、多数の人質も取られました。"
+    },
+    {
+      "id": "6f10f98daff35e2c2f011756592d7c17",
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-05T10:04:08.000Z",
+      "description": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
       "source": "BBC – World News",
       "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "region": "International & World",
@@ -31,94 +47,110 @@
       "category": "Politics",
       "categoryJa": "政治",
       "importanceScore": 70,
-      "titleJa": "トランプ氏、議会尋問の翌日にエヌビディアCEOジェンスン・ファン氏を擁護",
-      "summary": "トランプ米大統領は半導体を「世界で最も強力な武器」と呼び、エヌビディアのファンCEOは保護されなければならないと主張しました。"
+      "titleJa": "トランプ氏の新報道官マイク・ウォルツ氏とは",
+      "summary": "トランプ政権で1月に就任予定の新報道官マイク・ウォルツ氏の経歴や背景に迫ります。"
     },
     {
-      "id": "5cc186f2b3add56ec35918d0c22449e0",
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-04T22:26:29.000Z",
-      "description": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+      "id": "ee9c9750e0716b24e0b39d7d82fb1cc5",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-05T20:46:13.000Z",
+      "description": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
       "source": "BBC – World News",
       "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "region": "International & World",
       "country": "US",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 75,
+      "titleJa": "ルイージ・マンギオーネ被告の弁護人、最高25年の刑を求める",
+      "summary": "2024年の保険会社CEO殺害に関する連邦罪で有罪を認めたルイージ・マンギオーネ被告について弁護団が主張しました。"
+    },
+    {
+      "id": "ccc509790115f5288aa0e8bc3ebd18aa",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-05T19:04:15.000Z",
+      "description": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "source": "BBC – World News",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "region": "International & World",
+      "country": "XX",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 85,
+      "titleJa": "ホルムズ海峡で米戦闘機が墜落、パイロットは救助される",
+      "summary": "ホルムズ海峡で米戦闘機が墜落し、トランプ大統領によればパイロットは無事に救助されたとのことです。"
+    },
+    {
+      "id": "c075def5af2db639a844ffee13078ffd",
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-05T18:55:01.000Z",
+      "description": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+      "source": "BBC – World News",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "region": "International & World",
+      "country": "LB",
       "category": "Politics",
       "categoryJa": "政治",
+      "importanceScore": 75,
+      "titleJa": "ヒズボラ、存続防衛に向けた政治運動の立ち上げを表明",
+      "summary": "レバノンのヒズボラ支持者による抗議活動が数日間続いた後、政治的緊張の高まりを示す動きが出ています。"
+    },
+    {
+      "id": "b881d4dcd09df9a6b7e2744ad63603c9",
+      "title": "Trump renames California forest after film star John Wayne",
+      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-05T16:59:38.000Z",
+      "description": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
+      "source": "BBC – World News",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "region": "International & World",
+      "country": "US",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 50,
+      "titleJa": "トランプ氏、カリフォルニアの森林を映画スターのジョン・ウェインにちなみ改名",
+      "summary": "サンバーナーディーノ国立森林公園が、近隣空港から名前が外された俳優ジョン・ウェインの名前に改称されました。"
+    },
+    {
+      "id": "744fa2ce6212d7290b87a34cc14a425a",
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-05T20:16:36.000Z",
+      "description": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+      "source": "BBC – World News",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "region": "International & World",
+      "country": "GR",
+      "category": "Society",
+      "categoryJa": "社会",
       "importanceScore": 65,
-      "titleJa": "元トランプ補佐官のジョン・ボルトン氏、機密情報取扱違反で禁錮刑",
-      "summary": "トランプ政権の元国家安全保障担当補佐官ボルトン氏が、機密性の高い会議の日記を共有した罪で禁錮6ヶ月の実刑判決を受けました。"
+      "titleJa": "ギリシャの税務サイト、サイバー攻撃で一時オフラインに",
+      "summary": "政府システムを標的としたハッキングについて、ギリシャ当局が被害の範囲と出所を調査しています。"
     },
     {
-      "id": "f2c4ea8063dc6a55dccedb20cfe429be",
-      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-      "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-04T19:02:19.000Z",
-      "description": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
+      "id": "33f7a6619df30f77b0fc8b4b5eaf764f",
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-05T06:05:38.000Z",
+      "description": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
       "source": "BBC – World News",
       "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "region": "International & World",
-      "country": "HK",
-      "category": "Society",
-      "categoryJa": "社会",
-      "importanceScore": 60,
-      "titleJa": "元夫とその家族に多額の金銭を費やした女性、残虐に殺害される",
-      "summary": "香港を震撼させた著名な殺人事件。アビー・チョイさんの悲惨な事件の背景と、元夫一族による犯行の詳細が報じられています。"
-    },
-    {
-      "id": "599fa50626fd58a9bb7bd0c488eeb08d",
-      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-04T18:34:47.000Z",
-      "description": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
-      "source": "BBC – World News",
-      "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "region": "International & World",
-      "country": "GB",
-      "category": "Politics",
-      "categoryJa": "政治",
-      "importanceScore": 72,
-      "titleJa": "英仏、ロシアによる首脳電話会談のリーク主張を「新たな低俗なやり方」と非難",
-      "summary": "英仏両政府は、モスクワによる両国首脳の会談内容のリーク主張や大使の呼び出しを強く非難し、反発を強めています。"
-    },
-    {
-      "id": "642f81549a56f888544c3c4dba2ce03f",
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-04T21:14:42.000Z",
-      "description": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-      "source": "BBC – World News",
-      "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "region": "International & World",
-      "country": "US",
-      "category": "Economy",
-      "categoryJa": "経済",
-      "importanceScore": 68,
-      "titleJa": "AIへの懸念が続き、エヌビディア株が急落し米国市場も下落",
-      "summary": "テクノロジーおよびAI分野を巡る複数の懸念材料が投資家心理を冷え込ませ、主要なAI関連株や米国市場全体の株価を押し下げました。"
-    },
-    {
-      "id": "c1e1507c6d168d987f334049f29c67a9",
-      "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
-      "url": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-04T14:55:25.000Z",
-      "description": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest.",
-      "source": "BBC – World News",
-      "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "region": "International & World",
-      "country": "BW",
-      "category": "Society",
-      "categoryJa": "社会",
-      "importanceScore": 40,
-      "titleJa": "ボツワナ産の巨大ダイヤ「スター・オブ・ボツワナ」、カットと競売前に世界ツアーへ",
-      "summary": "地下約160キロ以上で形成された1,098カラットの巨大ダイヤモンドが、切断および競売にかけられる前に世界ツアーを実施します。"
+      "country": "CN",
+      "category": "Disaster",
+      "categoryJa": "災害",
+      "importanceScore": 85,
+      "titleJa": "中国の高速道路トンネルで火災、26人死亡と国営メディア",
+      "summary": "中国南部の省にある高速道路のトンネル内でトラックが炎上し、多くの犠牲者が出たと報じられています。"
     },
     {
       "id": "f7cb80ea98ec4dbe37ea999f3925d112",
-      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
       "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-04T20:54:46.000Z",
+      "published_at": "2026-12-05T15:55:50.000Z",
       "description": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
       "source": "BBC – World News",
       "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -126,64 +158,32 @@
       "country": "CU",
       "category": "Politics",
       "categoryJa": "政治",
-      "importanceScore": 60,
-      "titleJa": "キューバ、チラシを撒いた飛行機による領空侵犯を非難",
-      "summary": "首都ハバナで発生した事件について、キューバのディアスカネル大統領は「明白な反革命的挑発行為である」と強く非難しました。"
+      "importanceScore": 70,
+      "titleJa": "キューバ、ビラを撒いた飛行機による「領空侵犯」を非難",
+      "summary": "首都ハバナで発生した事件について、ディアス・カネル大統領は明白な反革命的挑発行為であると非難しました。"
     },
     {
-      "id": "ad5fff230a5f0e1d4ba398baede0a980",
-      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-04T14:59:42.000Z",
-      "description": "Economists had expected the economy to add 90,000 in the month.",
-      "source": "BBC – World News",
-      "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "region": "International & World",
-      "country": "US",
-      "category": "Economy",
-      "categoryJa": "経済",
-      "importanceScore": 75,
-      "titleJa": "米国の11月雇用者数が予想外に6,000人減少、FRBの利下げ判断を前に",
-      "summary": "エコノミストらは9万人の雇用増を予想していましたが、11月の米雇用者数は予想に反して減少を記録しました。"
-    },
-    {
-      "id": "71e14b97e3321b532295097dc33c1423",
-      "title": "Trump posthumously pardons jazz legend Billie Holiday",
-      "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-04T21:55:57.000Z",
-      "description": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
-      "source": "BBC – World News",
-      "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "region": "International & World",
-      "country": "US",
-      "category": "Politics",
-      "categoryJa": "政治",
-      "importanceScore": 55,
-      "titleJa": "トランプ氏、ジャズの伝説的歌手ビリー・ホリデイを死後恩赦",
-      "summary": "ジャズ歌手ビリー・ホリデイが麻薬所持で有罪判決を受けてから約80年を経て、トランプ氏が死後の恩赦を決定しました。"
-    },
-    {
-      "id": "0dc342e1baf29680d792deccba6a2c72",
-      "title": "Christine Lagarde elected to head WEF in Davos, as ECB stint wraps up",
-      "url": "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-top-1022-rdf",
-      "published_at": "2026-12-04T20:03:00.000Z",
-      "description": "The World Economic Forum has announced Christine Lagarde as its choice to head the group, if her current employer, the ECB, agrees. The lawyer-turned-politician has often ranked among the world's most powerful women.",
+      "id": "f8b258dc79643ea34988ffbcd7b3f5b7",
+      "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
+      "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-top-1022-rdf",
+      "published_at": "2026-12-05T20:01:00.000Z",
+      "description": "Five Pakistanis, two Australians and one South African were killed when militants seized a mining project in Balochistan province. A Pakistani soldier also died in a firefight as security forces killed all seven gunmen.",
       "source": "DW – Top Stories",
       "sourceUrl": "https://rss.dw.com/rdf/rss-en-top",
       "region": "International & World",
-      "country": "CH",
-      "category": "Economy",
-      "categoryJa": "経済",
+      "country": "PK",
+      "category": "Conflict",
+      "categoryJa": "紛争",
       "importanceScore": 75,
-      "titleJa": "ラガルドECB総裁、ダボスの世界経済フォーラムのトップに選出",
-      "summary": "欧州中央銀行（ECB）の任期が終了するクリスティーヌ・ラガルド氏が、世界経済フォーラム（WEF）の新トップに指名された。ECBの同意が前提となる。"
+      "titleJa": "パキスタン：鉱山襲撃で外国人3人を含む8人が死亡",
+      "summary": "パキスタンのバローチスタン州で武装勢力が鉱山開発地を襲撃し、外国人やパキスタン人ら計8人が死亡しました。治安部隊との銃撃戦で銃撃犯7人も全員死亡しました。"
     },
     {
-      "id": "dc7fe06822033ed48bad68545c5e6f7c",
-      "title": "US Supreme Court refuses to halt Nidal Hasan's firing squad execution",
-      "url": "https://www.dw.com/en/us-supreme-court-refuses-to-halt-nidal-hasan-s-firing-squad-execution/a-80125184?maca=en-rss-en-top-1022-rdf",
-      "published_at": "2026-12-04T19:54:00.000Z",
-      "description": "A federal appeals court overturned a ruling pausing the execution of the ex-Army major convicted of killing 13 people at Fort Hood in 2009. Hasan appealed to the US Supreme Court for a temporary stay but did not succeed.",
+      "id": "be8c69704753274340d94eaca13fd9d3",
+      "title": "US military executes Fort Hood shooter by firing squad",
+      "url": "https://www.dw.com/en/us-military-executes-fort-hood-shooter-by-firing-squad/a-80151053?maca=en-rss-en-top-1022-rdf",
+      "published_at": "2026-12-05T19:26:00.000Z",
+      "description": "Nidal Hasan killed 13 people and injured over 30 more in a 2009 shooting. His execution, which he had repeatedly appealed, marked the first time the US military has carried out a death sentence in over 60 years.",
       "source": "DW – Top Stories",
       "sourceUrl": "https://rss.dw.com/rdf/rss-en-top",
       "region": "International & World",
@@ -191,159 +191,303 @@
       "category": "Politics",
       "categoryJa": "政治",
       "importanceScore": 80,
-      "titleJa": "米最高裁、ニダル・ハサンの銃殺刑執行停止を拒否",
-      "summary": "2009年のフォート・フッド銃撃事件で13人を殺害した元陸軍少佐の死刑執行について、米連邦控訴裁が一時停止の判決を覆し、最高裁もこれを支持した。"
+      "titleJa": "米軍、フォート・フッド銃撃事件の犯人を銃殺刑で処刑",
+      "summary": "2009年に13人を殺害したニダル・ハサン元少佐の死刑が執行されました。米軍による死刑執行は60年以上ぶりとなります。"
     },
     {
-      "id": "d43e50a2bbcfdd6ea56ff168b8551f31",
-      "title": "Ex-Trump adviser John Bolton receives 6-month prison sentence",
-      "url": "https://www.dw.com/en/ex-trump-adviser-john-bolton-receives-6-month-prison-sentence/a-80146641?maca=en-rss-en-top-1022-rdf",
-      "published_at": "2026-12-04T18:42:00.000Z",
-      "description": "John Bolton, one of President Donald Trump's national security advisers during his first term, has been sentenced to six months in prison.",
+      "id": "82c900dfaf520d18d660fab9a211b824",
+      "title": "Yemen: Saudi coalition launches operation against Houthis",
+      "url": "https://www.dw.com/en/yemen-saudi-coalition-launches-operation-against-houthis/a-80150972?maca=en-rss-en-top-1022-rdf",
+      "published_at": "2026-12-05T18:17:00.000Z",
+      "description": "Hostilities in Yemen continue to escalate as Saudi-led forces announce operation against the Iran-backed Houthis, who in turn have threatened to target key Riyadh landmarks.",
       "source": "DW – Top Stories",
       "sourceUrl": "https://rss.dw.com/rdf/rss-en-top",
       "region": "International & World",
-      "country": "US",
-      "category": "Politics",
-      "categoryJa": "政治",
-      "importanceScore": 70,
-      "titleJa": "トランプ前政権の元補佐官ジョン・ボルトン氏に禁錮6月の実刑判決",
-      "summary": "トランプ米大統領の第1次政権で国家安全保障担当大統領補佐官を務めたジョン・ボルトン氏が、禁錮6月の実刑判決を受けた。"
+      "country": "YE",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 85,
+      "titleJa": "イエメン：サウジ主導連合軍、フーシ派に対する作戦を開始",
+      "summary": "イエメンをめぐる敵対行為が激化する中、サウジ主導の連合軍がイラン支援を受けるフーシ派への作戦開始を発表しました。フーシ派も反発を強めています。"
     },
     {
-      "id": "e87c2b63e754bf14fcd4de8349b85147",
-      "title": "Crete: Protests as more and more refugees arrive from Libya",
-      "url": "https://www.dw.com/en/crete-protests-as-more-and-more-refugees-arrive-from-libya/a-80144661?maca=en-rss-en-top-1022-rdf",
-      "published_at": "2026-12-04T18:33:00.000Z",
-      "description": "Crete has increasingly become a hub for migration out of Libya. Politicians and residents are at odds over the establishment of new reception centers on the island.",
+      "id": "f05b0bd119dbfae63b6540e301a8eee1",
+      "title": "Armenia's draft equality law leaves queer citizens skeptical",
+      "url": "https://www.dw.com/en/armenia-s-draft-equality-law-leaves-queer-citizens-skeptical/a-80135231?maca=en-rss-en-top-1022-rdf",
+      "published_at": "2026-12-05T14:44:00.000Z",
+      "description": "Armenia’s draft equality law includes sexual orientation for the first time. While PM Pashinyan says it aims to curb EU asylum claims, queer Armenians warn that without enforcement, little will change.",
       "source": "DW – Top Stories",
       "sourceUrl": "https://rss.dw.com/rdf/rss-en-top",
       "region": "International & World",
-      "country": "GR",
+      "country": "AM",
       "category": "Society",
       "categoryJa": "社会",
-      "importanceScore": 65,
-      "titleJa": "ギリシャ・クレタ島：リビアからの難民急増で抗議活動",
-      "summary": "リビアからの移民の拠点となっているクレタ島で、新たな難民受け入れ施設の設置をめぐり、政治家と住民の間で対立が深まり抗議活動が起きている。"
+      "importanceScore": 60,
+      "titleJa": "アルメニアの平等法案、性的マイノリティ市民の間で広がる懐疑的な見方",
+      "summary": "アルメニアの平等法案に初めて性的指向が盛り込まれましたが、実効的な執行が伴わなければ何も変わらないと当事者からは懐疑的な声が上がっています。"
     },
     {
-      "id": "09cf1263e85583861a1d76683af9bc27",
-      "title": "Ukraine: UK, France dismiss call transcript as 'nonsense'",
-      "url": "https://www.dw.com/en/ukraine-uk-france-dismiss-call-transcript-as-nonsense/live-80140321?maca=en-rss-en-top-1022-rdf",
-      "published_at": "2026-12-04T18:02:00.000Z",
-      "description": "As Ukraine's allies meet in Paris, Britain and France have dismissed an apparent transcript of an alleged call between Prime Minister Andy Burnham and President Emmanuel Macron as a Russian \"smoke screen.\" DW has more.",
+      "id": "c8e62183513b676a7230e0b5bc4fbd70",
+      "title": "'Act now' on AI weapons threat, warns UK spy chief",
+      "url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-top-1022-rdf",
+      "published_at": "2026-12-05T13:45:00.000Z",
+      "description": "The head of MI6, Blaise Metreweli, told a security forum in Qatar that the world should expect a \"period of broad, complex cyber disruption ahead.\"",
+      "source": "DW – Top Stories",
+      "sourceUrl": "https://rss.dw.com/rdf/rss-en-top",
+      "region": "International & World",
+      "country": "QA",
+      "category": "Science",
+      "categoryJa": "科学",
+      "importanceScore": 70,
+      "titleJa": "「AI兵器の脅威に今すぐ行動を」英情報機関トップが警告",
+      "summary": "英MI6のトップがカタールの安全保障フォーラムで講演し、世界は広範囲かつ複雑なサイバー混乱の時期に備えるべきだと警告しました。"
+    },
+    {
+      "id": "638aadfa34b10921d984a1a15266a54a",
+      "title": "Ukraine: Recent attacks by Russia could amount to war crimes, EU says",
+      "url": "https://www.dw.com/en/ukraine-recent-attacks-by-russia-could-amount-to-war-crimes-eu-says/live-80149246?maca=en-rss-en-top-1022-rdf",
+      "published_at": "2026-12-05T12:46:00.000Z",
+      "description": "Russia's attacks on Ukrainian civilian targets could amount to war crimes, the EU's top diplomat said. Meanwhile, Russia has seen 1.6 million troops killed or injured since invading Ukraine, according to UK intelligence.",
       "source": "DW – Top Stories",
       "sourceUrl": "https://rss.dw.com/rdf/rss-en-top",
       "region": "International & World",
       "country": "UA",
       "category": "Conflict",
       "categoryJa": "紛争",
-      "importanceScore": 85,
-      "titleJa": "ウクライナ：英仏、会談の通話記録を「ナンセンス」と一蹴",
-      "summary": "パリでウクライナの同盟国が会合を開く中、英仏両国は英首相とマクロン仏大統領の alleged 通話記録をロシアの偽情報によるものとして一蹴した。"
+      "importanceScore": 90,
+      "titleJa": "ウクライナ：ロシアの相次ぐ攻撃は戦争犯罪に相当する可能性＝EU",
+      "summary": "EUの外交最高責任者は、ロシアによる民間人への攻撃は戦争犯罪に相当する可能性があると指摘しました。英情報機関によるとロシア軍の死傷者も急増しています。"
     },
     {
-      "id": "bb70295db7637a8274b477eb9d08fa56",
-      "title": "Cuba: Plane drops 'independence' leaflets over Havana",
-      "url": "https://www.dw.com/en/cuba-plane-drops-independence-leaflets-over-havana/a-80145361?maca=en-rss-en-top-1022-rdf",
-      "published_at": "2026-12-04T17:38:00.000Z",
-      "description": "The pamphlets, entitled \"The Declaration of Independence of the Cuban People,\" called for freedom of expression, religious freedom and a free press. Shortly after, a military jet flew over Havana.",
+      "id": "3b97369f9da62f6187064120b216b908",
+      "title": "AI and economic stagnation reshape employment prospects for youths",
+      "url": "https://www.dw.com/en/ai-and-economic-stagnation-reshape-employment-prospects-for-youths/a-80117686?maca=en-rss-en-top-1022-rdf",
+      "published_at": "2026-12-05T12:11:00.000Z",
+      "description": "As millions of youths struggle to find a foothold in work and education prospects, advocates say targeted training, better entry-level opportunities and stronger support for entrepreneurs can help bridge the gap.",
       "source": "DW – Top Stories",
       "sourceUrl": "https://rss.dw.com/rdf/rss-en-top",
       "region": "International & World",
-      "country": "CU",
+      "country": "XX",
+      "category": "Economy",
+      "categoryJa": "経済",
+      "importanceScore": 65,
+      "titleJa": "AIと景気停滞が若者の雇用見通しを再構築",
+      "summary": "多くの若者が仕事や教育の確保に苦しむ中、専門家は的を絞った訓練や起業家支援の強化がそのギャップを埋めるのに役立つと訴えています。"
+    },
+    {
+      "id": "4e1e0cc8cf1bc98af6a7946e27ebf1da",
+      "title": "Barrow seeking third term in Gambia's presidential election",
+      "url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-top-1022-rdf",
+      "published_at": "2026-12-05T10:56:00.000Z",
+      "description": "Polls show incumbent Adama Barrow is on course for a third election victory, despite rising voter concern about inflation and the country's unstable electricity supply.",
+      "source": "DW – Top Stories",
+      "sourceUrl": "https://rss.dw.com/rdf/rss-en-top",
+      "region": "International & World",
+      "country": "GM",
       "category": "Politics",
       "categoryJa": "政治",
-      "importanceScore": 60,
-      "titleJa": "キューバ：ハバナ上空から「独立」を訴えるチラシが投下される",
-      "summary": "ハバナ上空を飛行する軍用機から「キューバ国民独立宣言」と称するビラが投下され、表現や信仰、報道の自由が求められた直後、軍用機が飛行した。"
+      "importanceScore": 65,
+      "titleJa": "ガンビア大統領選、現職のバロウ氏が3選を目指す",
+      "summary": "インフレや電力不足への懸念が高まる中、世論調査では現職のアダマ・バロウ大統領が選挙で3度目の勝利を収める道を進んでいると示されています。"
     },
     {
-      "id": "66f3c72a4ab9735eb2ced809910572cb",
-      "title": "Protests, clashes in Lebanon as Hezbollah calls 'day of rage'",
-      "url": "https://www.dw.com/en/protests-clashes-in-lebanon-as-hezbollah-calls-day-of-rage/a-80144708?maca=en-rss-en-top-1022-rdf",
-      "published_at": "2026-12-04T17:30:00.000Z",
-      "description": "Iran-backed Hezbollah is upset after explosives were seized and members arrested. Protesters gathered outside mosques across the country, while police and demonstrators clashed in the south of Beirut, a Hezbollah hub.",
-      "source": "DW – Top Stories",
-      "sourceUrl": "https://rss.dw.com/rdf/rss-en-top",
-      "region": "International & World",
-      "country": "LB",
-      "category": "Conflict",
-      "categoryJa": "紛争",
-      "importanceScore": 80,
-      "titleJa": "レバノンで抗議と衝突、ヒズボラが「怒りの日」を宣言",
-      "summary": "爆発物が押収されメンバーが逮捕されたことを受け、親イランのヒズボラが反発。各地で抗議集会が開かれ、首都ベイルート南部では警察とデモ隊が衝突した。"
-    },
-    {
-      "id": "57318fa99433d5155f2948cba920a2d8",
-      "title": "Polar bear triplets born at Danish wildlife park",
-      "url": "https://www.dw.com/en/polar-bear-triplets-born-at-danish-wildlife-park/a-80144391?maca=en-rss-en-top-1022-rdf",
-      "published_at": "2026-12-04T15:53:00.000Z",
-      "description": "Offering a boost to European polar bear breeding efforts, a rare set of triplets has been born at a Danish wildlife park as the Arctic species faces growing threats from climate change.",
-      "source": "DW – Top Stories",
-      "sourceUrl": "https://rss.dw.com/rdf/rss-en-top",
-      "region": "International & World",
-      "country": "DK",
-      "category": "Environment",
-      "categoryJa": "環境",
-      "importanceScore": 50,
-      "titleJa": "デンマークの野生動物公園でホッキョクグマの三つ子が誕生",
-      "summary": "気候変動の脅威に直面する北極圏の希少種ホッキョクグマの繁殖プログラムにおいて、デンマークの野生動物公園で珍しい三つ子が誕生し期待が寄せられている。"
-    },
-    {
-      "id": "b57c4240d127ef28d71ca778c26d1d3c",
-      "title": "Sweden forms new government under Prime Minister Ulf Kristersson",
-      "url": "https://www.dw.com/en/sweden-forms-new-government-under-prime-minister-ulf-kristersson/a-80142310?maca=en-rss-en-top-1022-rdf",
-      "published_at": "2026-12-04T14:43:00.000Z",
-      "description": "Sweden's Ulf Kristersson has begun his second term as prime minister, leading a four-party minority government after months of negotiations. Supporting Ukraine and tackling gang crime remain key priorities.",
-      "source": "DW – Top Stories",
-      "sourceUrl": "https://rss.dw.com/rdf/rss-en-top",
-      "region": "International & World",
-      "country": "SE",
-      "category": "Politics",
-      "categoryJa": "政治",
-      "importanceScore": 70,
-      "titleJa": "スウェーデン、クリステルション首相の下で新内閣が発足",
-      "summary": "数か月に及ぶ交渉を経て、ウルフ・クリステルション氏が4党による少数派政権を率いて2期目の首相に就任。ウクライナ支援と治安対策を最優先課題とする。"
-    },
-    {
-      "id": "a23e0688b01d9e62d45dfd98022dccf1",
-      "title": "Why more Sri Lankans choose Germany for vocational training",
-      "url": "https://www.dw.com/en/why-more-sri-lankans-choose-germany-for-vocational-training/a-80141340?maca=en-rss-en-top-1022-rdf",
-      "published_at": "2026-12-04T13:14:00.000Z",
-      "description": "Germany's shortage of skilled workers is creating new opportunities for young Sri Lankans through vocational training programs that combine education with paid work.",
+      "id": "88867b7f03bae69d64461389acfc874c",
+      "title": "The far-right AfD has a pathway to power in Saxony-Anhalt",
+      "url": "https://www.dw.com/en/the-far-right-afd-has-a-pathway-to-power-in-saxony-anhalt/a-80145120?maca=en-rss-en-top-1022-rdf",
+      "published_at": "2026-12-05T10:23:00.000Z",
+      "description": "Ulrich Siegmund, of the far-right Alternative for Germany party, is hoping to be elected head of government in the small state of Saxony-Anhalt on Tuesday. But Siegmund doesn't have all the necessary votes — yet.",
       "source": "DW – Top Stories",
       "sourceUrl": "https://rss.dw.com/rdf/rss-en-top",
       "region": "International & World",
       "country": "DE",
-      "category": "Economy",
-      "categoryJa": "経済",
-      "importanceScore": 55,
-      "titleJa": "スリランカの若者がドイツの職業訓練を選ぶ理由",
-      "summary": "ドイツの人手不足を背景に、教育と有給の仕事が一体となった職業訓練プログラムを通じて、多くのスリランカの若者たちに新たな機会が生まれている。"
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 70,
+      "titleJa": "極政党「AfD」、ザクセン＝アンハルト州での政権掌握への道筋",
+      "summary": "ドイツの極右政党「AfD」の州代表がザクセン＝アンハルト州の政府首班選挙への立候補を予定していますが、現時点では必要な票がすべて揃っていません。"
     },
     {
-      "id": "dc0dde23b25810ec25aaa0c8a41b9d6f",
-      "title": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/how-gukesh-dommaraju-is-inspiring-indias-next-chess?traffic_source=rss",
-      "published_at": "2026-12-04T21:50:58.000Z",
-      "description": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
-      "source": "Al Jazeera – All",
-      "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
-      "region": "Middle East",
-      "country": "IN",
+      "id": "4ca3e8a29fa61e7fceca303692c4cc98",
+      "title": "Germany news: Wadephul urges Pakistan, China to help end Ukraine war",
+      "url": "https://www.dw.com/en/germany-news-wadephul-urges-pakistan-china-to-help-end-ukraine-war/live-80147897?maca=en-rss-en-top-1022-rdf",
+      "published_at": "2026-12-05T08:31:00.000Z",
+      "description": "Ahead of an Asia trip, Foreign Minister Wadephul has called on Pakistan and China to help end Russia's war on Ukraine. Canadian Premier Mark Carney is the winner of the 2027 Charlemagne Prize. Follow DW.",
+      "source": "DW – Top Stories",
+      "sourceUrl": "https://rss.dw.com/rdf/rss-en-top",
+      "region": "International & World",
+      "country": "DE",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 70,
+      "titleJa": "ドイツニュース：ヴァーデフール氏、ウクライナ戦争終結へパキスタンと中国に協力を要請",
+      "summary": "ドイツのヴァーデフール外相はアジア歴訪を前に、ロシアによるウクライナ戦争の終結に向けてパキスタンと中国に協力を呼びかけました。"
+    },
+    {
+      "id": "53a86cf36a067ac9a0edbecfebf18935",
+      "title": "US military executes Fort Hood shooter Nidal Hasan by firing squad",
+      "url": "https://www.euronews.com/video/2026/12/05/us-military-executes-fort-hood-shooter-nidal-hasan-by-firing-squad",
+      "published_at": "2026-12-05T20:40:07.000Z",
+      "description": "Former US Army Major Nidal Hasan has been executed at Fort Hood, more than 17 years after killing 13 people in a shooting at the Texas military base.",
+      "source": "Euronews – World",
+      "sourceUrl": "https://www.euronews.com/rss",
+      "region": "International & World",
+      "country": "US",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 75,
+      "titleJa": "米軍、フォートフッド銃撃犯のニダル・ハサン元少佐を銃殺刑に処す",
+      "summary": "テキサス州の軍基地で13人を殺害した事件から17年以上が経過し、元米陸軍少佐のニダル・ハサンが死刑執行されました。"
+    },
+    {
+      "id": "ae529434eef01f61975924d7b70d8b6b",
+      "title": "Hezbollah vows to continue protests 'indefinitely' as tensions with Lebanese government escalate",
+      "url": "https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca",
+      "published_at": "2026-12-05T20:24:09.000Z",
+      "description": "Hezbollah has refused to disarm until Israel withdraws from areas it occupies in southern Lebanon, some of which have been levelled by detonations.",
+      "source": "Euronews – World",
+      "sourceUrl": "https://www.euronews.com/rss",
+      "region": "International & World",
+      "country": "LB",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 80,
+      "titleJa": "ヒズボラ、レバノン政府との緊張激化の中で抗議活動の「無期限」継続を誓約",
+      "summary": "イスラエルが南部から撤退するまで武装解除を拒否するヒズボラと、レバノン政府との間で緊張が高まっています。"
+    },
+    {
+      "id": "fda856ba7bc429133c2970b540d42499",
+      "title": "Doha Forum: Al-Sharaa describes a new Syria, Turkey urges new regional security, Russia's new \"grand strategy\"",
+      "url": "https://www.euronews.com/2026/12/05/al-sharaa-says-syria-is-an-investment-opportunity-as-turkey-urges-new-regional-security-ow",
+      "published_at": "2026-12-05T20:21:20.000Z",
+      "description": "Addressing the Doha Forum in Qatar, Syria's president presented his country as an emerging destination for investment and energy transit, while Turkey called for greater regional security cooperation and Russia reaffirmed its opposition to Ukraine joining NATO.",
+      "source": "Euronews – World",
+      "sourceUrl": "https://www.euronews.com/rss",
+      "region": "International & World",
+      "country": "QA",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 70,
+      "titleJa": "ドーハ・フォーラム：シリア大統領が新シリアを語り、トルコやロシアも動向示す",
+      "summary": "カタールで開催されたドーハ・フォーラムで、シリア大統領が新体制をアピールし、各国が地域安全保障や外交戦略について議論しました。"
+    },
+    {
+      "id": "85e064e10ca19a370aaabe8684ab5f21",
+      "title": "UK spy chief describes a new era of 'unpeace', in rare speech at Doha Forum",
+      "url": "https://www.euronews.com/2026/12/05/uk-spy-chief-describes-a-new-era-of-unpeace-in-rare-speech-at-doha-forum",
+      "published_at": "2026-12-05T19:50:40.000Z",
+      "description": "The head of MI6 warns that humans must control AI which is fuelling conflict, says \"we must talk\" to China and quotes Persian Rumi to Iran: \"There is a field. I'll meet you there.\"",
+      "source": "Euronews – World",
+      "sourceUrl": "https://www.euronews.com/rss",
+      "region": "International & World",
+      "country": "QA",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 65,
+      "titleJa": "英MI6長官、ドーハ・フォーラムの講演で新たな「非平和の時代」を警告",
+      "summary": "英国の諜報機関トップがAIが紛争を激化させる新たな時代について警告し、中国やイランとの対話の重要性を訴えました。"
+    },
+    {
+      "id": "47090d3ce6adbf4d0dd3e6cea5b427c3",
+      "title": "War has made Iran 'stronger', foreign minister claims in defiant speech at Doha Forum",
+      "url": "https://www.euronews.com/2026/12/05/war-has-made-iran-stronger-foreign-minister-claims-in-defiant-speech-at-doha-forum",
+      "published_at": "2026-12-05T17:55:21.000Z",
+      "description": "Iran's foreign minister warned that tensions with Washington could spiral out of control, saying Tehran was prepared for further fighting but remained open to talks. He also addressed Iran's nuclear programme, Gulf security and the war in Lebanon.",
+      "source": "Euronews – World",
+      "sourceUrl": "https://www.euronews.com/rss",
+      "region": "International & World",
+      "country": "IR",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 75,
+      "titleJa": "戦争によってイランは「より強くなった」、外相がドーハ・フォーラムで主張",
+      "summary": "イラン外相がドーハ・フォーラムで演説し、米国との緊張継続に備える一方で対話への扉は開かれていると述べました。"
+    },
+    {
+      "id": "ca38315f85439075fba024fa173f1346",
+      "title": "Latest news bulletin | December 5th, 2026 – Evening",
+      "url": "https://www.euronews.com/video/2026/12/05/latest-news-bulletin-december-5th-2026-evening",
+      "published_at": "2026-12-05T17:00:26.000Z",
+      "description": "Catch up with the most important stories from around Europe and beyond this December 5th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "source": "Euronews – World",
+      "sourceUrl": "https://www.euronews.com/rss",
+      "region": "International & World",
+      "country": "XX",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 40,
+      "titleJa": "最新ニュース速報：2026年12月5日（夕方）",
+      "summary": "2026年12月5日時点の欧州および世界各地の主要なニュースやビジネス、エンターテインメントの話題をお届けします。"
+    },
+    {
+      "id": "29aa0b8fc8b9def881ccb75dbb9887ab",
+      "title": "Japan Leads the Way on Day One of the Tokyo Grand Slam",
+      "url": "https://www.euronews.com/2026/12/05/japan-leads-the-way-on-day-one-of-the-tokyo-grand-slam",
+      "published_at": "2026-12-05T15:00:20.000Z",
+      "description": "Japan dominated the opening day of the Tokyo Grand Slam, claiming five gold medals. Olympic champion Diyora Keldiyorova defeated Uta Abe to secure gold for Uzbekistan, while junior world champion Daniiar Melisov stunned the home crowd with his maiden Grand Slam title for Kyrgyzstan.",
+      "source": "Euronews – World",
+      "sourceUrl": "https://www.euronews.com/rss",
+      "region": "International & World",
+      "country": "JP",
       "category": "Sports",
       "categoryJa": "スポーツ",
       "importanceScore": 60,
-      "titleJa": "グケシュ・ドマラジュがインドの次なるチェス・スーパーヒーローにいかにインスピレーションを与えているか",
-      "summary": "チェスの若き王者グケシュ・ドマラジュが、インド国内で次世代のチェス選手たちに大きな影響を与えている様子を描いています。"
+      "titleJa": "東京グランドスラム初日、日本勢が圧倒的な強さでリード",
+      "summary": "東京グランドスラムの初日、日本勢が5つの金メダルを獲得して圧倒。ウズベキスタンやキルギスの選手も健闘を見せました。"
     },
     {
-      "id": "c8f35c25256f83a46f973fff6e12a0a5",
-      "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
-      "published_at": "2026-12-04T21:35:44.000Z",
-      "description": "Former National Security Adviser John Bolton was sentenced to six months in prison after he pleaded guilty.",
+      "id": "685f30b6512e41aec7042fc7ae29657a",
+      "title": "Canadian PM to receive Charlemagne Prize for strengthening EU ties",
+      "url": "https://www.euronews.com/2026/12/05/canadian-pm-to-receive-charlemagne-prize-for-strengthening-eu-ties",
+      "published_at": "2026-12-05T13:49:23.000Z",
+      "description": "Named after the Frankish ruler Charlemagne, the annual award recognises individuals who have made significant contributions to European unity and cooperation.",
+      "source": "Euronews – World",
+      "sourceUrl": "https://www.euronews.com/rss",
+      "region": "International & World",
+      "country": "CA",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 65,
+      "titleJa": "カナダ首相、EUとの関係強化功績によりカール大帝賞を受賞へ",
+      "summary": "欧州の団結と協力に貢献した人物に贈られるカール大帝賞に、カナダ首相が選ばれました。"
+    },
+    {
+      "id": "9280e6665b2d880ca6faccb9ae832b31",
+      "title": "An EU leader with no English? Spain's Feijóo divides opinion online",
+      "url": "https://www.euronews.com/2026/12/05/an-eu-leader-with-no-english-spains-feijoo-divides-opinion-online",
+      "published_at": "2026-12-05T13:39:06.000Z",
+      "description": "Alberto Núñez Feijóo, poised to become Spain's next prime minister, has admitted he doesn't speak English. Online commentators are divided: some call it embarrassing or unfair; others say interpreters and the global reach of Spanish make it a non-issue.",
+      "source": "Euronews – World",
+      "sourceUrl": "https://www.euronews.com/rss",
+      "region": "International & World",
+      "country": "ES",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 55,
+      "titleJa": "英語を話さないEU指導者？スペインのフェイホー氏を巡りオンラインで意見が分かれる",
+      "summary": "次期首相候補のスペインのフェイホー氏が英語を話さないことを巡り、ネット上で批判と擁護の意見が分かれています。"
+    },
+    {
+      "id": "04bf57fdec1336853688d0902c0d2b5a",
+      "title": "Uzbekistan’s ruling party adopts new name, leadership and programme",
+      "url": "https://www.euronews.com/2026/12/05/uzbekistans-ruling-party-adopts-new-name-leadership-and-programme",
+      "published_at": "2026-12-05T13:09:30.000Z",
+      "description": "Uzbekistan’s Liberal Democratic Party has rebranded as “New Uzbekistan”, elected Saida Mirziyoyeva as its chair and adopted a political programme aimed at broadening its electoral base.",
+      "source": "Euronews – World",
+      "sourceUrl": "https://www.euronews.com/rss",
+      "region": "International & World",
+      "country": "UZ",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 60,
+      "titleJa": "ウズベキスタンの与党、新名称・新リーダー・新プログラムを採択",
+      "summary": "ウズベキスタン自由民主党が「新ウズベキスタン」へ改称し、新党首の選出や新たな政治プログラムの採択を行いました。"
+    },
+    {
+      "id": "7605bb524aa0ed3cc96732af8b650c3d",
+      "title": "Who is Mike Waltz, Donald Trump’s new White House press secretary?",
+      "url": "https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary?traffic_source=rss",
+      "published_at": "2026-12-05T21:46:35.000Z",
+      "description": "The US ambassador to the UN takes on a new role as the public face of the Trump administration.",
       "source": "Al Jazeera – All",
       "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
       "region": "Middle East",
@@ -351,136 +495,152 @@
       "category": "Politics",
       "categoryJa": "政治",
       "importanceScore": 85,
-      "titleJa": "トランプ前政権の元顧問ジョン・ボルトン氏に禁錮6月の実刑判決",
-      "summary": "トランプ政権の元大統領補佐官ジョン・ボルトン氏が、有罪答弁を経て禁錮6月の実刑判決を言い渡されました。"
+      "titleJa": "ドナルド・トランプの新ホワイトハウス報道官、マイク・ウォルツとは何者か？",
+      "summary": "国連大使を務めたマイク・ウォルツ氏が、トランプ政権の新しい広報担当として重要な役割を担うことになりました。"
     },
     {
-      "id": "8f4ac78bb9af62fc1096b033cf752022",
-      "title": "Daughter of Uzbekistan’s president elected governing party leader",
-      "url": "https://www.aljazeera.com/news/2026/12/4/daughter-of-uzbekistans-president-elected-governing-party-leader?traffic_source=rss",
-      "published_at": "2026-12-04T21:33:05.000Z",
-      "description": "Party says Saida Mirziyoyeva 'unanimously' elected by delegates but does not mention if there were other candidates.",
+      "id": "15e2d5ea0587e7f2e692f51be6849620",
+      "title": "Pro-Palestine marchers rally in Rome amid worries over anti-Semitism law",
+      "url": "https://www.aljazeera.com/news/2026/12/5/pro-palestine-marchers-rally-in-rome-amid-worries-over-anti-semitism-law?traffic_source=rss",
+      "published_at": "2026-12-05T21:44:31.000Z",
+      "description": "More than 1,000 demonstrators marched in Rome, waving Palestinian flags and opposing Italy's new anti-Semitism law.",
       "source": "Al Jazeera – All",
       "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
       "region": "Middle East",
-      "country": "UZ",
-      "category": "Politics",
-      "categoryJa": "政治",
-      "importanceScore": 70,
-      "titleJa": "ウズベキスタン大統領の令嬢が与党の党首に選出",
-      "summary": "ウズベキスタンのミルジヨエフ大統領の娘であるサイダ・ミルジヨエ-ワ氏が、与党の党首に全会一致で選出されました。"
-    },
-    {
-      "id": "2fa344d9588d13d4bba7ad3da00049a3",
-      "title": "Mystery planes over Havana: What happened and why is Cuba concerned?",
-      "url": "https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned?traffic_source=rss",
-      "published_at": "2026-12-04T21:31:42.000Z",
-      "description": "Witnesses describe small planes over Havana distributing demands for liberties as Cuban leadership condemns the action.",
-      "source": "Al Jazeera – All",
-      "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
-      "region": "Middle East",
-      "country": "CU",
-      "category": "Politics",
-      "categoryJa": "政治",
-      "importanceScore": 75,
-      "titleJa": "ハバナ上空の謎の飛行機：何が起き、なぜキューバは懸念しているのか",
-      "summary": "キューバの首都ハバナ上空で自由を求めるチラシをまく小型機が目撃され、政府が強く非難しています。"
-    },
-    {
-      "id": "12cff8c798776c4ff49f07792656dc44",
-      "title": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss",
-      "published_at": "2026-12-04T21:30:18.000Z",
-      "description": "Formula One champion Lewis Hamilton urges urgent humanitarian action in Gaza amid flooding and harsh winter conditions.",
-      "source": "Al Jazeera – All",
-      "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
-      "region": "Middle East",
-      "country": "PS",
-      "category": "Disaster",
-      "categoryJa": "災害",
-      "importanceScore": 80,
-      "titleJa": "ルイス・ハミルトン、ガザ地区での緊急の国際的洪水救援活動を訴える",
-      "summary": "F1王者のルイス・ハミルトンが、厳しい冬の気候と洪水に見舞われているガザ地区への早急な人道支援を求めています。"
-    },
-    {
-      "id": "835a01dd8a318345cbe6209390abb9fc",
-      "title": "Nearly 30 million Americans are without health insurance in 2026: CDC",
-      "url": "https://www.aljazeera.com/news/2026/12/4/nearly-30-million-americans-are-without-health-insurance-in-2026-cdc?traffic_source=rss",
-      "published_at": "2026-12-04T21:27:47.000Z",
-      "description": "CDC data show a decline in health insurance coverage as expiring subsidies, rising costs put insurance out of reach.",
-      "source": "Al Jazeera – All",
-      "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
-      "region": "Middle East",
-      "country": "US",
-      "category": "Society",
-      "categoryJa": "社会",
-      "importanceScore": 75,
-      "titleJa": "2026年、約3000万人のアメリカ人が無保険状態に：CDC発表",
-      "summary": "CDCのデータによると、補助金の期限切れやコスト上昇により、医療保険加入者が減少していることが明らかになりました。"
-    },
-    {
-      "id": "97cc42f001ed0c3ffa25cf38a39afca7",
-      "title": "Colombia arrests three linked to bombing attacks on media outlets",
-      "url": "https://www.aljazeera.com/news/2026/12/4/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets?traffic_source=rss",
-      "published_at": "2026-12-04T21:12:19.000Z",
-      "description": "Authorities say they foiled six planned attacks as violence resurges a decade after a historic peace deal.",
-      "source": "Al Jazeera – All",
-      "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
-      "region": "Middle East",
-      "country": "CO",
-      "category": "Conflict",
-      "categoryJa": "紛争",
-      "importanceScore": 70,
-      "titleJa": "コロンビア、メディア施設への爆破テロ未遂に関連して3人を逮捕",
-      "summary": "コロンビア当局は、歴史的和平合意から10年を経て暴力が再発する中、メディアを標的とした6件のテロ計画を阻止しました。"
-    },
-    {
-      "id": "2ecc4cff863bca906d32651ff7cd5c9d",
-      "title": "Activists open spoof Ray-Ban store to demand Meta glasses ban",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/activists-open-spoof-ray-ban-store-to-demand-meta-glasses-ban?traffic_source=rss",
-      "published_at": "2026-12-04T21:05:05.000Z",
-      "description": "Activist group Everyone Hates Elon took Al Jazeera inside its spoof Ray-Ban store, calling for a ban on Meta glasses.",
-      "source": "Al Jazeera – All",
-      "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
-      "region": "Middle East",
-      "country": "US",
+      "country": "IT",
       "category": "Society",
       "categoryJa": "社会",
       "importanceScore": 65,
-      "titleJa": "活動家らがメタ製スマートグラスの禁止を求め偽レイバン店舗をオープン",
-      "summary": "活動家グループが、プライバシー上の懸念があるメタ製スマートグラスの販売禁止を訴えるため、偽のレイバン店舗を開設しました。"
+      "titleJa": "ローマでパレスチナ支持デモ、反ユダヤ主義法への懸念高まる",
+      "summary": "イタリアの新しい反ユダヤ主義法に反対し、パレスチナの旗を掲げた1,000人以上のデモ参加者がローマで集会を行いました。"
     },
     {
-      "id": "30f409b7119c539569522c9681c94255",
-      "title": "Is Hezbollah losing its ability to get what it wants in Lebanon?",
-      "url": "https://www.aljazeera.com/news/2026/12/4/is-hezbollah-losing-its-ability-to-get-what-it-wants-in-lebanon?traffic_source=rss",
-      "published_at": "2026-12-04T21:04:24.000Z",
-      "description": "The government’s willingness to challenge Hezbollah is growing, but enforcing its decisions remains a test.",
+      "id": "0747a164b9cd16c971cd9e59a2e609c6",
+      "title": "Al Mayadeen correspondent struck by rubber bullets live on air",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/al-mayadeen-correspondent-struck-by-rubber-bullets-live-on-air?traffic_source=rss",
+      "published_at": "2026-12-05T21:37:14.000Z",
+      "description": "Al Mayadeen correspondent Abbas Sabbagh was struck by rubber bullets while reporting live from Hezbollah protests",
       "source": "Al Jazeera – All",
       "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
       "region": "Middle East",
       "country": "LB",
-      "category": "Politics",
-      "categoryJa": "政治",
+      "category": "Conflict",
+      "categoryJa": "紛争",
       "importanceScore": 75,
-      "titleJa": "ヒズボラはレバノンで影響力を失いつつあるのか？",
-      "summary": "レバノン政府がヒズボラに対抗する姿勢を強めているものの、その決定を実際に強制できるかは依然として課題となっています。"
+      "titleJa": "アル・マヤディーンの特派員、生放送中にゴム弾を受ける",
+      "summary": "ヒズボラ関連の抗議活動を生中継中だったアル・マヤディーンの特派員アッバス・サッバグ氏がゴム弾に被弾しました。"
     },
     {
-      "id": "722e41e6f8632bae84301e41b28f1b78",
-      "title": "Trump joins TSMC groundbreaking for Arizona chip campus",
-      "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus?traffic_source=rss",
-      "published_at": "2026-12-04T21:02:42.000Z",
-      "description": "TSMC announces $100bn investment boost, expanding Arizona operations to counter AI-driven semiconductor demand surges.",
+      "id": "691e207087555b17e574e5c92791fa18",
+      "title": "Iran’s national identity in the face of the US-Israeli War",
+      "url": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss",
+      "published_at": "2026-12-05T21:11:39.000Z",
+      "description": "Marc Lamont Hill speaks with professor Hamid Dabashi about Iranian national unity during the US-Israeli war.",
+      "source": "Al Jazeera – All",
+      "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
+      "region": "Middle East",
+      "country": "IR",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 80,
+      "titleJa": "米・イスラエル戦争に直面するイランの国家アイデンティティ",
+      "summary": "米・イスラエル戦争の最中におけるイランの国家結束について、マーク・ラモント・ヒル氏がハミッド・ダバシ教授と議論します。"
+    },
+    {
+      "id": "862c7ca0f345676bb07fac29a08fc9e3",
+      "title": "Man United fans block team bus, delaying Coventry match",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/man-united-fans-block-team-bus-delaying-coventry-match?traffic_source=rss",
+      "published_at": "2026-12-05T20:52:02.000Z",
+      "description": "Man United fans blocked the team’s bus from leaving the training ground, delaying their match against Coventry City.",
+      "source": "Al Jazeera – All",
+      "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
+      "region": "Middle East",
+      "country": "GB",
+      "category": "Sports",
+      "categoryJa": "スポーツ",
+      "importanceScore": 50,
+      "titleJa": "マンUファンがチームバスを阻止、コベントリー戦の開始が遅れる",
+      "summary": "マンチェスター・ユナイテッドのファンが練習場からのチームバスの出庫を阻止し、コベントリー・シティ戦の開始が遅れました。"
+    },
+    {
+      "id": "8fc8da380b99b36033ea31e57771ca15",
+      "title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
+      "published_at": "2026-12-05T20:34:40.000Z",
+      "description": "US Army executes Nidal Hasan by firing squad at Fort Hood",
       "source": "Al Jazeera – All",
       "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
       "region": "Middle East",
       "country": "US",
-      "category": "Economy",
-      "categoryJa": "経済",
-      "importanceScore": 85,
-      "titleJa": "トランプ氏、アリゾナ州のTSMC半導体新キャンパスの起工式に参加",
-      "summary": "TSMCはAI需要の急増に対応するため、アリゾナ州での事業拡大に向け1000億ドルの投資追加を発表しました。"
+      "category": "Crime",
+      "categoryJa": "Crime",
+      "importanceScore": 70,
+      "titleJa": "米陸軍、フォートフッド基地でニダル・ハサン元少佐を銃殺刑に処す",
+      "summary": "米陸軍はフォートフッド基地において、ニダル・ハサン受刑者に対する銃殺刑を執行したと発表しました。"
+    },
+    {
+      "id": "7d6a0152fdcc3b9759436631f4f6bc52",
+      "title": "Protesters carry ‘coffins’ in march against UK immigration reforms",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/protesters-carry-coffins-in-march-against-uk-immigration-reforms?traffic_source=rss",
+      "published_at": "2026-12-05T20:34:22.000Z",
+      "description": "Protesters marched in London against UK immigration reforms due to take effect in January.",
+      "source": "Al Jazeera – All",
+      "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
+      "region": "Middle East",
+      "country": "GB",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 60,
+      "titleJa": "英国の移民改革に反対し、「棺」を担いで行進するデモ隊",
+      "summary": "1月に施行予定の英国の移民改革に反対するため、抗議者らがロンドンで「棺」を掲げてデモ行進を行いました。"
+    },
+    {
+      "id": "d470d2cc4228c751e919593621e4d399",
+      "title": "Hezbollah supporters block roads in protest over disarmament",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss",
+      "published_at": "2026-12-05T20:31:14.000Z",
+      "description": "Hezbollah supporters block roads in protest over disarmament",
+      "source": "Al Jazeera – All",
+      "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
+      "region": "Middle East",
+      "country": "LB",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 75,
+      "titleJa": "ヒズボラ支持者、武装解除に抗議して道路を封鎖",
+      "summary": "ヒズボラの武装解除の動きに抗議するため、支持者らが各地で道路を封鎖し、緊張が高まっています。"
+    },
+    {
+      "id": "15f41ec88721597e993036c59b7c4754",
+      "title": "Is Iran’s influence weakening in Iraq?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss",
+      "published_at": "2026-12-05T20:06:41.000Z",
+      "description": "Drive for state control of oil and arms rises tension with Tehran.",
+      "source": "Al Jazeera – All",
+      "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
+      "region": "Middle East",
+      "country": "IQ",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 70,
+      "titleJa": "イラクにおけるイランの影響力は弱まっているのか？",
+      "summary": "石油と兵器に対する国家管理の推進により、テヘランとの間で緊張関係が高まっています。"
+    },
+    {
+      "id": "c1f5c37b4609c12c8b29c068b217aa2a",
+      "title": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
+      "url": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss",
+      "published_at": "2026-12-05T19:56:43.000Z",
+      "description": "Student List members tell Palestinian ambassador they will advocate a policy classifying Israel’s Gaza war as genocide.",
+      "source": "Al Jazeera – All",
+      "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
+      "region": "Middle East",
+      "country": "RS",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 75,
+      "titleJa": "セルビアの次期政権、イスラエルへの武器輸出停止へ＝学生運動組織",
+      "summary": "学生リストのメンバーはパレスチナ大使に対し、イスラエルのガザ戦争をジェノサイドと認定する政策を支持すると述べました。"
     },
     {
       "id": "5c268a5a246f30731e6a2a50af57211e",
@@ -494,9 +654,9 @@
       "country": "YE",
       "category": "Conflict",
       "categoryJa": "紛争",
-      "importanceScore": 80,
-      "titleJa": "サウジでの演習中にシリア軍海軍司令官が死亡、フーシ派が攻撃を主張",
-      "summary": "シリア当局者は、サウジ基地を攻撃したとするイエメンのフーシ派の空爆により司令官らが死亡したとロイター通信に明らかにした。"
+      "importanceScore": 85,
+      "titleJa": "サウジでの演習中にシリア軍高官が死亡、フーシ派が攻撃を主張",
+      "summary": "シリア当局によると、フーシ派によるサウジ基地への攻撃でシリア軍高官が死亡した。フーシ派はサウジの2つの基地を攻撃したと主張している。"
     },
     {
       "id": "543ebb3d5bd76ef1673689c06a20ebeb",
@@ -511,8 +671,8 @@
       "category": "Politics",
       "categoryJa": "政治",
       "importanceScore": 75,
-      "titleJa": "イスラエルの新政権樹立に向けた連立協議、最後通牒で暗礁に乗り上げる",
-      "summary": "ナフタリ・ベネット氏はアラブ系政党の支持に依存する政権には参加しないと表明し、超正統派政党の参加には厳しい条件を提示した。"
+      "titleJa": "イスラエルの新政権樹立、最後通告で難航",
+      "summary": "ナフタリ・ベネット氏はアラブ政党の支援に依存する政府には参加しないと表明し、超正統派政党にも厳しい条件を突きつけた。"
     },
     {
       "id": "831d3e48b37dc676a543a61ce32d3a64",
@@ -527,8 +687,8 @@
       "category": "Disaster",
       "categoryJa": "災害",
       "importanceScore": 70,
-      "titleJa": "ガザで大雨による洪水被害、男児が溺死し数千人が避難",
-      "summary": "1ヶ月で2度目の激しい雨と強風に見舞われたガザで、農業用ため池で男児が溺死し、洪水により数千人が家を追われた。"
+      "titleJa": "ガザ地区で大雨による洪水、少年が溺死し数千人が避難",
+      "summary": "ガザ地区で激しい雨と強風により大規模な洪水が発生し、農業用のため池で少年が溺死、数千人が家を追われた。"
     },
     {
       "id": "f7f05d4c7da42b45f532c9b1209071c0",
@@ -539,12 +699,12 @@
       "source": "BBC – Middle East",
       "sourceUrl": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
       "region": "Middle East",
-      "country": "XX",
+      "country": "IR",
       "category": "Conflict",
       "categoryJa": "紛争",
-      "importanceScore": 75,
-      "titleJa": "EU部隊、アラビア海でロシア疑惑の「影の船団」の船舶に立ち入り検査",
-      "summary": "BBCベリファイによる海運データの分析により、当該タンカーがイランとも長年の関係を持っていることが明らかになった。"
+      "importanceScore": 80,
+      "titleJa": "EU軍、アラビア海でロシアの「影の船団」とされる船舶に立ち入り検査",
+      "summary": "EUの部隊がアラビア海でロシア関連の疑いがあるタンカーに乗り込んだ。BBCの検証で、同船はイランとも長年のつながりがあることが判明。"
     },
     {
       "id": "39c5e8afb00bd3fee359d8bb97c3220b",
@@ -558,9 +718,9 @@
       "country": "LB",
       "category": "Conflict",
       "categoryJa": "紛争",
-      "importanceScore": 85,
-      "titleJa": "国連、レバノン紛争でイスラエルとヒズボラが戦争犯罪の可能性と指摘",
-      "summary": "イスラエルは国連人権高等弁務官事務所のメッセージは「テロは報われる」というものだと反発し、報告書を偏向していると非難した。"
+      "importanceScore": 88,
+      "titleJa": "国連、イスラエルとヒズボラがレバノン紛争で戦争犯罪の可能性を指摘",
+      "summary": "国連人権高等弁務官事務所の報告書に対し、イスラエルは偏向しているとして反発。「テロには報酬が出るというメッセージだ」と批判した。"
     },
     {
       "id": "85a5f9d5336235dde7df4d0027beff2f",
@@ -574,9 +734,9 @@
       "country": "PS",
       "category": "Conflict",
       "categoryJa": "紛争",
-      "importanceScore": 75,
-      "titleJa": "イスラエルの過激派がヨルダン川西岸の教会に放火、米国使節は「嫌悪すべき行為」と非難",
-      "summary": "2つの教会が被害を受け、そのうち1つは激しく損傷した。現場には「聖戦」という落書きが残されていた。"
+      "importanceScore": 82,
+      "titleJa": "ヨルダン川西岸でイスラエル過激派が教会に放火、米国特使が非難",
+      "summary": "ヨルダン川西岸地区で2つの教会が放火され損傷した。現場には「聖戦」などの落書きが残され、米国特使が「嫌悪すべき行為」と非難した。"
     },
     {
       "id": "e56b0dc3dcd61d12e4e2606588a4ac4d",
@@ -590,9 +750,9 @@
       "country": "PS",
       "category": "Conflict",
       "categoryJa": "紛争",
-      "importanceScore": 70,
-      "titleJa": "イスラエル過激派によって放火されたヨルダン川西岸の教会の内部",
-      "summary": "ヨルダン川西岸で2つの教会が放火による被害を受け、現場には「宗教戦争」を意味する落書きが残された。"
+      "importanceScore": 80,
+      "titleJa": "イスラエル過激派に放火されたヨルダン川西岸の教会の内部",
+      "summary": "イスラエル人の過激派による放火で被害を受けたヨルダン川西岸地区の教会内部の様子。現場には「宗教戦争」を意味する落書きが残された。"
     },
     {
       "id": "13b0ba75607b817ba89b059888a628a7",
@@ -606,9 +766,9 @@
       "country": "PS",
       "category": "Society",
       "categoryJa": "社会",
-      "importanceScore": 65,
-      "titleJa": "パレスチナ人をヨルダン川西岸の入植者による攻撃から守る退役イスラエル将軍たち",
-      "summary": "今年、入植者による暴力が急増したことを受け、彼らはオリーブの収穫を行うパレスチナ人への攻撃を阻止しようと活動している。"
+      "importanceScore": 72,
+      "titleJa": "入植者の攻撃からパレスチナ人を守るイスラエル軍の退役将軍たち",
+      "summary": "西岸地区で入植者の暴力が急増する中、オリーブ収穫を行うパレスチナ人を保護し、襲撃を防ぐ活動を続ける退役将軍たちの姿を追う。"
     },
     {
       "id": "723c3010def5bee245da419894aa0901",
@@ -622,9 +782,9 @@
       "country": "IL",
       "category": "Politics",
       "categoryJa": "政治",
-      "importanceScore": 70,
-      "titleJa": "新しいイスラエル政府は再出発のチャンス、UNRWAトップがBBCに語る",
-      "summary": "クリスチャン・サンダース氏は、国際安定化部隊のガザ投入を認めるパイロット事業について、適切に行われれば機能する可能性があると述べた。"
+      "importanceScore": 74,
+      "titleJa": "新イスラエル政権は関係リセットの好機、UNRWAトップがBBCに語る",
+      "summary": "UNRWAのクリスチャン・サンダース氏は、ガザへの国際安定化部隊の派遣計画について、適切に実行されれば機能する可能性があるとの見解を示した。"
     },
     {
       "id": "60d2bc454b3b3e12cfbf95173ffc2a8d",
@@ -638,9 +798,73 @@
       "country": "LB",
       "category": "Politics",
       "categoryJa": "政治",
-      "importanceScore": 75,
-      "titleJa": "レバノン、化学兵器攻撃に関連して指名手配中のシリアの元将軍を逮捕",
-      "summary": "バッサム・アル・ハッサン氏はシリアの化学兵器プログラムを統括し、失脚したアサド大統領の側近を務めていた。"
+      "importanceScore": 78,
+      "titleJa": "レバノン、化学兵器攻撃に関与の疑いがあるシリアの元将軍を逮捕",
+      "summary": "レバノン当局が、シリアの化学兵器プログラムを統括しアサド前大統領の側近だったバッサム・アル・ハッサン元将軍を逮捕した。"
+    },
+    {
+      "id": "23a3b8ff6251d0f05cb4649bfbc56a91",
+      "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
+      "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-05T01:42:21.000Z",
+      "description": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.",
+      "source": "BBC – Africa",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+      "region": "Africa",
+      "country": "ZA",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 65,
+      "titleJa": "「不公平だ」：変化を求めて投票した南アフリカ国民、ANCの政権復帰に不満",
+      "summary": "南アフリカのハウテン州で最多得票を得たDAがANCによって政権から排除され、変化を望んだ有権者の間で不満が高まっています。"
+    },
+    {
+      "id": "8867b73c28c299c00c17237226387b7d",
+      "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-04T16:52:39.000Z",
+      "description": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
+      "source": "BBC – Africa",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+      "region": "Africa",
+      "country": "MA",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 50,
+      "titleJa": "アディダスから国連まで：モザイクアートをめぐりモロッコとアルジェリアが対立する理由",
+      "summary": "国連機関がゼリージュタイルをアルジェリアの遺産と認定したことをめぐり、モロッコとの間で激しい論争を引き起こしています。"
+    },
+    {
+      "id": "a392e3d6fd224abc1246d7016b355d5c",
+      "title": "Young Africans increasingly keen to study and work in China, report shows",
+      "url": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-04T09:59:28.000Z",
+      "description": "Economic and educational opportunities remain key drivers of migration in several African countries.",
+      "source": "BBC – Africa",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+      "region": "Africa",
+      "country": "CN",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 55,
+      "titleJa": "中国での学習や就労を希望するアフリカの若者が増加傾向、報告書で判明",
+      "summary": "経済的および教育的な機会が、アフリカ諸国からの移民や留学生を引き付ける主要な原動力となり続けています。"
+    },
+    {
+      "id": "c1e1507c6d168d987f334049f29c67a9",
+      "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
+      "url": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-04T14:55:25.000Z",
+      "description": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest.",
+      "source": "BBC – Africa",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+      "region": "Africa",
+      "country": "BW",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 40,
+      "titleJa": "ボツワナ産の巨大ダイヤ「ボツワナ・スター」、カット・競売前の世界ツアーへ",
+      "summary": "地下約160キロ以上で形成された1098カラットの世界最大級のダイヤモンドが、世界ツアーを行います。"
     },
     {
       "id": "14286bc7188c3ef9b880cc289cdc9ceb",
@@ -654,9 +878,9 @@
       "country": "ET",
       "category": "Politics",
       "categoryJa": "政治",
-      "importanceScore": 75,
+      "importanceScore": 60,
       "titleJa": "エチオピア、アビー首相の大統領就任案を支持",
-      "summary": "エチオピアでアビー首相が大統領に就任する統治機構改革の計画が支持されている。新体制では来年4月に就任し、任期は6年となる見込み。"
+      "summary": "制度変更により、アビー首相は来年4月に6年の任期で大統領に就任し、一度の再選が可能になります。"
     },
     {
       "id": "890f82e3e4b650c3288aeab943e7c9cd",
@@ -671,8 +895,8 @@
       "category": "Society",
       "categoryJa": "社会",
       "importanceScore": 70,
-      "titleJa": "セネガルからヨーロッパを目指した親族7人がボートで全員死亡",
-      "summary": "西アフリカからスペイン領カナリア諸島へ向かう移民が急増しており、危険な大西洋横断ルートで多くの命が失われている実態が浮き彫りになっている。"
+      "titleJa": "「親族7人がセネガルから欧州へボートで密航し、全員死亡した」",
+      "summary": "スペイン内務省によると、11月に西アフリカからカナリア諸島へボートで渡った移民が過去最高の1万5000人を超えました。"
     },
     {
       "id": "e91ab344eaf5acbb09e6d99577794b90",
@@ -686,25 +910,9 @@
       "country": "NG",
       "category": "Economy",
       "categoryJa": "経済",
-      "importanceScore": 65,
-      "titleJa": "ナイジェリア議会、雇用への脅威を理由に中国系企業の監査を要求",
-      "summary": "ナイジェリアの議会が、国内の雇用に対する脅威や偽造品・粗悪品のリスクを懸念し、中国系企業の監査を行うよう求めている。"
-    },
-    {
-      "id": "aa32f911d7fe6ed0696c0a2d808360ad",
-      "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
-      "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-03T13:56:25.000Z",
-      "description": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
-      "source": "BBC – Africa",
-      "sourceUrl": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
-      "region": "Africa",
-      "country": "BW",
-      "category": "Environment",
-      "categoryJa": "環境",
-      "importanceScore": 65,
-      "titleJa": "ボツワナ、給水ポンプの故障で40頭以上のゾウが死亡した事故を調査",
-      "summary": "世界最多のゾウが生息するボツワナで、給水ポンプの故障により40頭以上のゾウが死亡し、当局が調査を進めている。"
+      "importanceScore": 55,
+      "titleJa": "ナイジェリア議会、地元雇用の脅威となる中国系企業への監査を要請",
+      "summary": "議会は、偽造品や粗悪品の流通リスクに加え、国内の雇用に対する脅威についても懸念を表明しました。"
     },
     {
       "id": "86343b71e13d60cd25ca4de8c2d4af42",
@@ -719,8 +927,8 @@
       "category": "Economy",
       "categoryJa": "経済",
       "importanceScore": 60,
-      "titleJa": "マラウイ、燃料不足と価格高騰でドライバーが数日間の行列",
-      "summary": "マラウイでは外国為替の不足などにより長年燃料不足が続いており、ドライバーが給油のために数日間も待機する事態となっている。"
+      "titleJa": "マラウイ、燃料不足でドライバーが長蛇の列 価格が高騰",
+      "summary": "マラウイでは深刻な外貨不足に関連し、長年燃料不足が繰り返されており、価格が高騰しています。"
     },
     {
       "id": "870c768c07ad5ee881b7411a1123f768",
@@ -734,9 +942,9 @@
       "country": "DZ",
       "category": "Society",
       "categoryJa": "社会",
-      "importanceScore": 50,
-      "titleJa": "アルジェリアで子供の早朝礼拝を奨励するキャンペーンが波紋を呼ぶ",
-      "summary": "アルジェリアの一部説教師が、早朝の礼拝に参加する子供たちに賞品を提供するなどして参加を促しており、社会的な議論を呼んでいる。"
+      "importanceScore": 45,
+      "titleJa": "アルジェリアで子供たちに早朝の礼拝を呼びかけるキャンペーンが物議を醸す理由",
+      "summary": "アルジェリアの一部説教師が、早朝の礼拝に参加した子供たちに賞品を提供するなどし、議論を呼んでいます。"
     },
     {
       "id": "549251a8b41bbb3dfad9d1fe53ecda86",
@@ -750,57 +958,9 @@
       "country": "BF",
       "category": "Society",
       "categoryJa": "社会",
-      "importanceScore": 45,
-      "titleJa": "「黄金郷のようだった」：コンテンツクリエイターがブルキナファソを訪れる理由",
-      "summary": "渡航警戒情報が出されているにもかかわらず、世界中から多くのコンテンツクリエイターがブルキナファソを訪れ、その背景に関心が集まっている。"
-    },
-    {
-      "id": "f6a5c019bb3d0ee99875d81ba7b58cab",
-      "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
-      "url": "https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-30T05:46:03.000Z",
-      "description": "Young West African migrants are taking a deadly gamble on the Atlantic crossing which can take up to two weeks.",
-      "source": "BBC – Africa",
-      "sourceUrl": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
-      "region": "Africa",
-      "country": "ES",
-      "category": "Society",
-      "categoryJa": "社会",
-      "importanceScore": 70,
-      "titleJa": "「二度と戻らない、命を落としかけた」カナリア諸島の危険な渡航生還者",
-      "summary": "西アフリカの若い移民たちが、最大2週間におよぶ命がけの大西洋横断と、カナリア諸島への危険な密航の現実について語っている。"
-    },
-    {
-      "id": "62a4a32968dea8c7096a193b3c146455",
-      "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
-      "url": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T00:58:01.000Z",
-      "description": "The 44-year-old politician has gained a youthful following for his fierce criticism of President William Ruto.",
-      "source": "BBC – Africa",
-      "sourceUrl": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
-      "region": "Africa",
-      "country": "KE",
-      "category": "Politics",
-      "categoryJa": "政治",
-      "importanceScore": 65,
-      "titleJa": "ケニアの新進政治家は人気を大統領選出馬につなげられるか",
-      "summary": "現職大統領への激しい批判で若者層を中心に支持を集める44歳の政治家が、その人気を大統領選への立候補に結びつけられるか注目されている。"
-    },
-    {
-      "id": "f842af358a91c44b4ed960d3e3885f80",
-      "title": "Nigeria's acting legend who was loved across Africa and beyond",
-      "url": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-28T01:20:35.000Z",
-      "description": "Before becoming a household name in the Nigerian film industry, Edochie built a career in broadcasting.",
-      "source": "BBC – Africa",
-      "sourceUrl": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
-      "region": "Africa",
-      "country": "NG",
-      "category": "Entertainment",
-      "categoryJa": "エンタメ",
-      "importanceScore": 55,
-      "titleJa": "アフリカ全土で愛されたナイジェリアの伝説的俳優",
-      "summary": "ナイジェリアの映画界で国民的スターとなる前は、放送業界でキャリアを築き、アフリカ内外で広く愛された故エドチーの功績を振り返る。"
+      "importanceScore": 50,
+      "titleJa": "「まるでエルドラドのように見せかけた」：コンテンツクリエイターがブルキナファソを訪れる理由",
+      "summary": "渡航警戒情報が出ているにもかかわらず、世界中から多くのコンテンツクリエイターがブルキナファソに引き寄せられています。"
     },
     {
       "id": "ba2c8f0126c9bb536451122194005eaf",
@@ -815,8 +975,8 @@
       "category": "Environment",
       "categoryJa": "環境",
       "importanceScore": 65,
-      "titleJa": "ウガンダの漁業コミュニティ、暴力と殺害を引き起こした保全プロジェクトの責任追及を待つ",
-      "summary": "LEAF IIプロジェクトによる暴力や殺害から3年が経過したが、被害を受けたウガンダのコミュニティはいまだに正義と説明責任を求め続けている。"
+      "titleJa": "ウガンダの漁業コミュニティ、暴力と殺害を引き起こした保全プロジェクトの責任追及を待ち望む",
+      "summary": "保全プロジェクト「LEAF II」により被害を受けたウガンダのコミュニティが、3年を経てもなお正義と責任追及を求めて声を上げ続けている。"
     },
     {
       "id": "568f8fd58b0c18360fb120b763fb9700",
@@ -831,8 +991,8 @@
       "category": "Politics",
       "categoryJa": "政治",
       "importanceScore": 60,
-      "titleJa": "セネガル、下級審では司法改革が進むも最高段階で停滞",
-      "summary": "セネガルでファイェ大統領の政権発足から2年半が経過したが、最高レベルの政府機関における司法改革は依然として停滞したままである。"
+      "titleJa": "セネガルで司法改革が下級審で進むも、最高レベルで停滞",
+      "summary": "セネガルで新政権発足から2年半が経過したが、最高水準の政府機関における司法改革は停滞したままとなっている。"
     },
     {
       "id": "7c14438250b59142e97fc5b250c95f66",
@@ -844,11 +1004,11 @@
       "sourceUrl": "https://globalvoices.org/-/world/sub-saharan-africa/feed/",
       "region": "Africa",
       "country": "TZ",
-      "category": "Politics",
-      "categoryJa": "政治",
+      "category": "Society",
+      "categoryJa": "社会",
       "importanceScore": 70,
       "titleJa": "タンザニアで声なき人々の代弁者は誰なのか",
-      "summary": "タンザニアでは法律で表現の自由が保障されているものの、政府を批判する人々は逮捕や威嚇、さらには拉致疑惑に直面している。"
+      "summary": "タンザニアでは法律で表現の自由が保障されているものの、政府批判をする人々は逮捕や脅迫、さらには拉致の危険に直面している。"
     },
     {
       "id": "8393bd5cbeabd4af665851453e795706",
@@ -863,8 +1023,8 @@
       "category": "Society",
       "categoryJa": "社会",
       "importanceScore": 65,
-      "titleJa": "ナイジェリア、貧困ゆえに収監され遅い司法に忘れられた人々をネットの寄付者が救う",
-      "summary": "ナイジェリアの矯正施設では、大半の収容者が有罪判決を受けないまま長期の裁判待ち状態にある実態が浮き彫りになっている。"
+      "titleJa": "貧困ゆえに投獄され、ナイジェリアの遅い裁判で忘れ去られた人々をオンラインの善意の支援者が救う",
+      "summary": "ナイジェリアでは多くの未決囚が裁判を待つ状態にある。貧困層が不当に長期拘留される中、ネット上の支援によって救済される事例が出ている。"
     },
     {
       "id": "a1412b73e7bc63a07ddc5b7b99787800",
@@ -880,7 +1040,7 @@
       "categoryJa": "社会",
       "importanceScore": 60,
       "titleJa": "ニジェールの女性たち、法廷にたどり着く前に権利を奪われる",
-      "summary": "ニジェールの女性は、土地や相続、親権を巡る紛争において、法廷にたどり着くはるか前に家族や地域社会からの障壁に直面している。"
+      "summary": "ニジェールの女性は土地や相続、親権を巡る紛争において、家庭や地域社会の段階から多くの障壁に直面し、法的救済へのアクセスが制限されている。"
     },
     {
       "id": "5cfaed8a1ca21ebf6a4072076f7995b1",
@@ -896,7 +1056,7 @@
       "categoryJa": "紛争",
       "importanceScore": 70,
       "titleJa": "10年に及ぶ紛争の中、カメルーンで避難生活を送りながら成長する子どもたち",
-      "summary": "カメルーンの英語圏紛争で避難民となった子どもたちは、家族を支えるために市場での商売と学業を両立させているが、教育や未来が脅かされている。"
+      "summary": "カメルーンの英語圏紛争により避難民となった子どもたちは、生活のために物売りの手伝いをしつつ勉学との両立を迫られている。"
     },
     {
       "id": "a77373941ac0a17fe30b18b236276c62",
@@ -910,9 +1070,9 @@
       "country": "XX",
       "category": "Environment",
       "categoryJa": "環境",
-      "importanceScore": 65,
-      "titleJa": "国際刑事裁判所での「エコサイド（環境破壊罪）」認定に向けた継続的な取り組み",
-      "summary": "各国は、すでに起きている環境破壊を処罰し防止するための法的枠組みを国際刑事裁判所に構築するよう求めている。"
+      "importanceScore": 75,
+      "titleJa": "国際刑事裁判所における「生態系破壊（エコサイド）」の罪の認定に向けた継続的な取り組み",
+      "summary": "一部の国々は、地球規模ですでに起きている環境破壊を処罰・防止するための国際的なインフラ構築を国際刑事裁判所に強く求めている。"
     },
     {
       "id": "b103a5e774c060af01d78601a60832a8",
@@ -927,8 +1087,8 @@
       "category": "Politics",
       "categoryJa": "政治",
       "importanceScore": 65,
-      "titleJa": "モザンビーク、通信網へのアクセスを遮断しかねない政令に市民社会が疑問視",
-      "summary": "モザンビークの新しい通信政令は、政治的緊張が高まる中での表現の自由や情報アクセスなどの基本的人権を制限する懸念がある。"
+      "titleJa": "モザンビーク、通信網へのアクセスを遮断しかねない政令に市民社会が懸念を表明",
+      "summary": "モザンビークの通信に関する新政令は、政治的緊張が高まる中での表現の自由や情報アクセスなどの基本的人権を制限する恐れがある。"
     },
     {
       "id": "a338ba853300fc2c4640e2db153b4f37",
@@ -943,8 +1103,8 @@
       "category": "Environment",
       "categoryJa": "環境",
       "importanceScore": 60,
-      "titleJa": "マダガスカル、海洋保護区の設定を通じて生物多様性の支持を目指す",
-      "summary": "生物多様性条約第17回締約国会議（COP17）において、マダガスカルは「30x30目標」と自然遺産の保全へのコミットメントを再確認した。"
+      "titleJa": "マダガスカル、海洋エリアの保護を通じて生物多様性の支援を目指す",
+      "summary": "生物多様性条約第17回締約国会議（COP17）において、マダガスカルは「30x30目標」および自然遺産保護へのコミットメントを表明した。"
     },
     {
       "id": "5ba4e667cbbe46547f4cb0b330cc310b",
@@ -959,15 +1119,15 @@
       "category": "Society",
       "categoryJa": "社会",
       "importanceScore": 60,
-      "titleJa": "AI時代の木の下での学習：モザンビークの教育が抱えるパラドックス",
-      "summary": "モザンビークではAI活用の議論が交わされる一方で、何千もの生徒がいまだに基本的なインフラやネット環境のない屋外で学んでいる。"
+      "titleJa": "AI時代の木の下での学習：モザンビークにおける教育のパラドックス",
+      "summary": "モザンビークではAIの活用が議論される一方で、何千人もの学生が基礎インフラやネット環境のない屋外で授業を受けている教育的矛盾が存在する。"
     },
     {
-      "id": "715690312bb760d21b3c52fc5b1e47ea",
-      "title": "What we know about deadly accident at Russian nuclear centre",
-      "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-04T14:19:25.000Z",
-      "description": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
+      "id": "a1230d838031e68ba0df8a8b0ed6b490",
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-04T18:19:52.000Z",
+      "description": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
       "source": "BBC – Europe",
       "sourceUrl": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
       "region": "Europe",
@@ -975,8 +1135,24 @@
       "category": "Disaster",
       "categoryJa": "災害",
       "importanceScore": 75,
-      "titleJa": "ロシアの原子力施設で起きた致命的な事故について判明していること",
-      "summary": "ロシア中央部のサロフにある核研究施設で事故が発生し、5人が死亡しました。地元の非常事態当局が明らかにしました。"
+      "titleJa": "ロシアの核研究施設で爆発、5人が死亡",
+      "summary": "ロシアの核兵器開発・研究施設で爆発が発生し5人が死亡しました。当局は周辺への脅威はないとしています。"
+    },
+    {
+      "id": "599fa50626fd58a9bb7bd0c488eeb08d",
+      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-04T18:34:47.000Z",
+      "description": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+      "source": "BBC – Europe",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+      "region": "Europe",
+      "country": "RU",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 70,
+      "titleJa": "英仏、ロシアによる偽の首脳電話主張を「新たな低劣さ」と強く非難",
+      "summary": "英仏両政府は、首脳間の偽の通話記録を巡るロシアの主張や大使の召喚について、強く非難しました。"
     },
     {
       "id": "9a7fccd0267bcca7e6409181cff0e6c5",
@@ -990,9 +1166,25 @@
       "country": "RU",
       "category": "Politics",
       "categoryJa": "政治",
+      "importanceScore": 65,
+      "titleJa": "なぜロシアは偽の英仏首脳会談を大々的に取り上げるのか？",
+      "summary": "英仏が否定した偽の通話トランスクリプトを巡り、クレムリンが激しい反応を示している背景について解説します。"
+    },
+    {
+      "id": "7a7aee96797a6d6a2f8406291b616694",
+      "title": "Remains of another 21 infants found at former mother-and-baby home",
+      "url": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-04T13:37:02.000Z",
+      "description": "A total of 130 children's bodies have now been found since the operation started in July 2025.",
+      "source": "BBC – Europe",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+      "region": "Europe",
+      "country": "IE",
+      "category": "Society",
+      "categoryJa": "社会",
       "importanceScore": 60,
-      "titleJa": "ロシアはなぜ偽のバーナム・マクロン会談にここまで騒ぐのか",
-      "summary": "英国とフランスが偽造と一蹴した英仏首脳の偽トランスクリプトに対し、クレムリンが強い怒りを示している背景を報じています。"
+      "titleJa": "元母子施設から新たに乳児21人の遺体を発見",
+      "summary": "アイルランドの元母子施設で調査が行われ、新たに21人の子供の遺体が発見されました。総数は130人に達しています。"
     },
     {
       "id": "f83947770843a284b35f267ca0bab044",
@@ -1007,8 +1199,8 @@
       "category": "Conflict",
       "categoryJa": "紛争",
       "importanceScore": 90,
-      "titleJa": "ロシアがショッピングセンターを爆撃、キーウで相次ぐ致命的攻撃が混乱引き起こす",
-      "summary": "多数のドローンとミサイルが防空網を圧倒し、キーウで流血の惨事と深刻な混乱を引き起こしています。"
+      "titleJa": "ロシアがキーウのショッピングセンターを攻撃、混乱広がる",
+      "summary": "ウクライナの首都キーウで相次ぐロシアのミサイルやドローン攻撃により防空網が圧倒され、多大な被害が出ています。"
     },
     {
       "id": "456706218ad479ab4dd04d43c922d086",
@@ -1023,8 +1215,8 @@
       "category": "Politics",
       "categoryJa": "政治",
       "importanceScore": 65,
-      "titleJa": "ノルウェー、ノーベル平和賞委員会委員長を異例の解任",
-      "summary": "ノルウェーがノーベル平和賞の委員長を更迭しました。委員会の独立性に懸念が生じる可能性が指摘されています。"
+      "titleJa": "ノルウェー、異例の人事でノーベル平和賞委員会委員長を解任",
+      "summary": "ノルウェーでノーベル平和賞委員会の委員長が交代しました。委員会の独立性に懸念の声が上がっています。"
     },
     {
       "id": "6f448c2fee9a7dfa4c225b4f0e25a4a6",
@@ -1039,8 +1231,8 @@
       "category": "Conflict",
       "categoryJa": "紛争",
       "importanceScore": 85,
-      "titleJa": "ルビオ氏、ウクライナ戦争の他国への拡大リスクに警告",
-      "summary": "米国務長官がブリュッセルでのNATO首脳会議で発言し、敵対行為がNATO領土に波及する懸念が高まっていると警告しました。"
+      "titleJa": "ルビオ米国務長官、ウクライナ戦争の他国への拡大リスクに警告",
+      "summary": "ブリュッセルのNATO首脳会議で米長官が発言。敵対行為がNATO領域に波及する懸念が高まっています。"
     },
     {
       "id": "8a261b0a50aad9cc15ac551a6a2a96c9",
@@ -1054,9 +1246,9 @@
       "country": "CL",
       "category": "Society",
       "categoryJa": "社会",
-      "importanceScore": 45,
-      "titleJa": "チリの裁判所、立ち入り禁止の地上絵でポーズを取って拘束されたフランス人アスリートを釈放",
-      "summary": "アタカマ砂漠の考古学エリアで不法侵入の疑いで警察に拘束されていた長距離ランナーのフランス人選手らが釈放されました。"
+      "importanceScore": 40,
+      "titleJa": "チリの裁判所、立ち入り禁止の地上絵で拘束されたフランス人アスリートを釈放",
+      "summary": "アタカマ砂漠の考古学的エリアで不法侵入容疑により拘束されていた長距離ランナーのフランス人選手らが釈放されました。"
     },
     {
       "id": "a5e9fb1bbb4354fe37e732962b831333",
@@ -1071,8 +1263,8 @@
       "category": "Environment",
       "categoryJa": "環境",
       "importanceScore": 70,
-      "titleJa": "空気中のアスベスト：ロシアの攻撃がウクライナで隠れた健康危機の懸念を引き起こす",
-      "summary": "国連の推計によると、ウクライナの屋根の約70%に発がん性物質であるアスベストが含まれており、健康被害が懸念されています。"
+      "titleJa": "大気中のアスベスト：ロシアの攻撃がウクライナで健康危機の懸念を引き起こす",
+      "summary": "ロシア軍の空爆により、発がん性物質であるアスベストを含むウクライナの屋根が破壊され、健康被害が危惧されています。"
     },
     {
       "id": "67c5efe140ddd17362558162056f3ee3",
@@ -1087,40 +1279,8 @@
       "category": "Politics",
       "categoryJa": "政治",
       "importanceScore": 70,
-      "titleJa": "米国、同盟国に安全保障支出の増額を迫る新たな北極圏戦略を検討中",
-      "summary": "BBCが入手した計画の草案によると、米国はカナダや英国などに対し、同地域での防衛費増額を強く求めていく方針です。"
-    },
-    {
-      "id": "3905808e05e81ef02c2c0554f0776a99",
-      "title": "How Genk goalkeepers became envy of Europe",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwr7gl1p8zvyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-03T13:16:31.000Z",
-      "description": "Europe's top clubs all want to know how Genk have become so prolific in producing impressive young goalkeepers.",
-      "source": "BBC – Europe",
-      "sourceUrl": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
-      "region": "Europe",
-      "country": "BE",
-      "category": "Sports",
-      "categoryJa": "スポーツ",
-      "importanceScore": 40,
-      "titleJa": "ヘンクのゴールキーパーが欧州の羨望の的となった理由",
-      "summary": "欧州のトップクラブが、優れた若手GKを次々と輩出しているベルギーのヘンクの育成秘密に注目しています。"
-    },
-    {
-      "id": "483e228cbec4a6bcad6678a50ea7bafd",
-      "title": "What Spain's election means for Europe",
-      "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-30T19:23:04.000Z",
-      "description": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
-      "source": "BBC – Europe",
-      "sourceUrl": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
-      "region": "Europe",
-      "country": "ES",
-      "category": "Politics",
-      "categoryJa": "政治",
-      "importanceScore": 80,
-      "titleJa": "スペインの選挙がヨーロッパにとって意味するもの",
-      "summary": "スペインの選挙は、他国も追随して右派政党を受け入れれば欧州大陸の政治情勢を一変させ得る一連の選挙の一つです。"
+      "titleJa": "米国、同盟国に安全保障費の増額を迫る新たな北極圏戦略を検討",
+      "summary": "米国の新たな北極圏戦略の草案が判明し、カナダや英国など同盟国に対して同地域での防衛費増額を求める方針です。"
     },
     {
       "id": "c483bebcb6449f87a57098bc4f8184ea",
@@ -1136,7 +1296,7 @@
       "categoryJa": "政治",
       "importanceScore": 85,
       "titleJa": "亡命中の野党指導者エドムンド・ゴンサレス氏がベネズエラに帰国",
-      "summary": "2024年の大統領選でマドゥロ氏に対抗し、正当な勝者と見なされているエドムンド・ゴンサレス氏がベネズエラへ帰国した。"
+      "summary": "マドゥロ大統領が勝利を主張した2024年の大統領選で正当な勝者と見なされているエドムンド・ゴンサレス氏がベネズエラに帰国しました。"
     },
     {
       "id": "6eac53ae15cd2fca3751dec106a89b29",
@@ -1150,9 +1310,9 @@
       "country": "MX",
       "category": "Politics",
       "categoryJa": "政治",
-      "importanceScore": 70,
-      "titleJa": "メキシコの観光地の市長ら、汚職捜査で逮捕される",
-      "summary": "メキシコ州において、4人の市長に加え警察署長や議員らが汚職に関する一斉捜査で逮捕された。"
+      "importanceScore": 75,
+      "titleJa": "メキシコの保養地の市長、汚職捜査で逮捕された当局者らに含まれる",
+      "summary": "メキシコ州において、4人の市長をはじめ、警察署長や議員らが汚職に関する捜査で逮捕されました。"
     },
     {
       "id": "dc7055d875cdbbb7ca61a469bff289b6",
@@ -1166,9 +1326,9 @@
       "country": "BO",
       "category": "Politics",
       "categoryJa": "政治",
-      "importanceScore": 75,
-      "titleJa": "ボリビアの前軍司令官、2024年の武装蜂起で有罪判決",
-      "summary": "ボリビアの裁判所は、2024年6月に発生した武装蜂起を主導したとして、フアン・ホセ・スニガ元軍司令官に禁錮15年の判決を言い渡した。"
+      "importanceScore": 70,
+      "titleJa": "ボリビアの前陸軍司令官、2024年の武装蜂起で有罪判決",
+      "summary": "ボリビアの裁判所は、2024年6月の武装蜂起に関与したとして、フアン・ホセ・スニガ元司令官に禁錮15年の判決を言い渡しました。"
     },
     {
       "id": "548f44f163a31634cce684cb6fe015c4",
@@ -1184,7 +1344,7 @@
       "categoryJa": "環境",
       "importanceScore": 80,
       "titleJa": "記録的なエルニーニョ現象により世界の気温が過去最高を更新",
-      "summary": "国連の気象機関によると、今年のエルニーニョ現象は1950年の観測開始以来最強となり、地球の気温を押し上げている。"
+      "summary": "国連の気象機関によると、今年のエルニーニョ現象は1950年の観測開始以来最強となり、世界的な気温上昇を推し進めています。"
     },
     {
       "id": "8841b11e0d9d922a174a0406e538da84",
@@ -1199,8 +1359,8 @@
       "category": "Economy",
       "categoryJa": "経済",
       "importanceScore": 72,
-      "titleJa": "パラグアイの前大統領夫人、ウエノ銀行破綻で資金洗浄の罪で起訴",
-      "summary": "金融危機を引き起こした銀行の破綻をめぐり、収監中のペニャ前大統領の妻であるレティシア・オカンポス氏が資金洗浄で起訴された。"
+      "titleJa": "パラグアイの前大統領夫人、ウエノ銀行破綻後に資金洗浄で起訴",
+      "summary": "金融危機を引き起こした銀行破綻をめぐり、収監中のサンティアゴ・ペニャ前大統領の妻レティシア・オカンポス氏が資金洗浄の共犯として起訴されました。"
     },
     {
       "id": "dfd285d3547523f24654203b68a03315",
@@ -1214,9 +1374,9 @@
       "country": "US",
       "category": "Entertainment",
       "categoryJa": "エンタメ",
-      "importanceScore": 50,
-      "titleJa": "ペドロ・パスカル、亡き母への深い悲しみについて語る",
-      "summary": "人気俳優のペドロ・パスカルが、母親の死による喪失感や、ほぼ一生涯にわたってセラピーを受けてきた苦悩を明かした。"
+      "importanceScore": 60,
+      "titleJa": "ペドロ・パスカル、母親の死に対する悲しみについて語る",
+      "summary": "人気俳優ペドロ・パスカルが、ほぼ生涯にわたって母親の死による喪失感と闘い、セラピーを受けてきた経験について明かしました。"
     },
     {
       "id": "6bc7dd0e7a13473ec8d080503ab2f23d",
@@ -1231,8 +1391,8 @@
       "category": "Society",
       "categoryJa": "社会",
       "importanceScore": 65,
-      "titleJa": "ローマ教皇レオを温かく迎えたペルーの都市",
-      "summary": "肺がんの手術から数週間後、ラテンアメリカ歴訪の一環としてペルーを訪れた教皇レオ14世を、市民らが熱烈に歓迎した。"
+      "titleJa": "ローマ教皇レオを地元の家族として迎え入れたペルーの都市",
+      "summary": "肺がんの手術からわずか数週間後、ラテンアメリカツアーの一環としてペルーを訪れているローマ教皇レオ14世を地元の住民らが歓迎しています。"
     },
     {
       "id": "941d70513cb101f95441e250a840307b",
@@ -1246,9 +1406,9 @@
       "country": "SD",
       "category": "Society",
       "categoryJa": "社会",
-      "importanceScore": 60,
-      "titleJa": "ヴィニシウスJr、BBCの報道をきっかけに義足を受け取ったスーダンの少年にメッセージ",
-      "summary": "BBCの報道で両脚切断の少年の夢を知ったサッカー選手ヴィニシウスJrが、歩行が可能になった少年へ心温まるメッセージを送った。"
+      "importanceScore": 68,
+      "titleJa": "ヴィニシウスJr、BBCの報道をきっかけに義足を受け取ったスーダンの少年へメッセージ",
+      "summary": "両脚を切断したザヘル君は昨年BBCの取材で憧れのサッカー選手について語り、再び歩くという夢を語っていました。これを受け選手本人からメッセージが届きました。"
     },
     {
       "id": "ad6ad07f475bab49ba5efea98dae3250",
@@ -1263,8 +1423,8 @@
       "category": "Society",
       "categoryJa": "社会",
       "importanceScore": 55,
-      "titleJa": "ウィンドラッシュ世代の子どもたちがウルヴァーハンプトンの形成に果たした役割",
-      "summary": "1960年代に育った子どもたちが、親世代とは大きく異なる社会的経験を経て、地域社会にどのような影響を与えたかを振り返る。"
+      "titleJa": "ウィンドラッシュ世代の子どもたちがウルヴァーハンプトンの街の形成にどう貢献したか",
+      "summary": "1960年代に育った子どもたちは、親世代とは全く異なる経験をしていたとパスビル・ラマー氏が当時を振り返ります。"
     },
     {
       "id": "774ee2588ccf9e5740cd1d289ce71f76",
@@ -1278,9 +1438,9 @@
       "country": "GB",
       "category": "Politics",
       "categoryJa": "政治",
-      "importanceScore": 68,
-      "titleJa": "国王は「政治的に敏感な」公務を楽しんでいる、王室側近が明かす",
-      "summary": "カリブ海歴訪中に英国の奴隷貿易への関与について質問を受けるなど、政治的配慮が必要な任務にイギリス国王が挑んでいる姿勢を側近が語った。"
+      "importanceScore": 70,
+      "titleJa": "国王は「政治的に敏感な」外遊を楽しんでいる、宮殿の側近が語る",
+      "summary": "国王はカリブ海歴訪中、英国の奴隷貿易への関与に関する質問に直面しましたが、宮殿の側近は国王がそうした困難な任務を楽しんでいると述べました。"
     },
     {
       "id": "49770faa5ae2d8f579ff0d286df1b57b",
@@ -1311,8 +1471,8 @@
       "category": "Environment",
       "categoryJa": "環境",
       "importanceScore": 70,
-      "titleJa": "COP31は不成功に終わった——小島嶼開発途上国の今後の行方は？",
-      "summary": "期待外れに終わったCOP31を受け、カリブ共同体などの小島嶼国が直面する気候変動の脆弱性と今後の対応について議論されている。"
+      "titleJa": "COP31は不調に終わった―小島嶼開発途上国の今後の道は？",
+      "summary": "COP31が期待外れに終わった中、カリブ共同体（CARICOM）などの小島嶼国は、気候変動への脆弱性からさらなる対策を模索している。"
     },
     {
       "id": "8744027e19a504f5b4c53519dcdd076b",
@@ -1327,8 +1487,8 @@
       "category": "Politics",
       "categoryJa": "政治",
       "importanceScore": 75,
-      "titleJa": "ベネズエラの移行への道のり：司法が果たす極めて重要な役割の物語",
-      "summary": "ベネズエラの民主的移行を成功させるためには、独立した公正な司法制度の確立が不可欠であると指摘している。"
+      "titleJa": "ベネズエラの移行への道のり：司法が果たす極めて重要な役割についての物語",
+      "summary": "ベネズエラの民主的移行の成功には、独立した中立的な司法制度が不可欠であるという議論と現状に焦点を当てる。"
     },
     {
       "id": "1b370dd5be41e036c4605a541de02768",
@@ -1344,7 +1504,7 @@
       "categoryJa": "政治",
       "importanceScore": 80,
       "titleJa": "医療放置がベネズエラの獄中でアルフレド・ディアス氏を死に至らしめた経緯",
-      "summary": "国連報告書により、ベネズエラ政府の弾圧的な体制が依然として続き、拘禁中の医療放棄によって政治家が死亡したことが確認された。"
+      "summary": "国連報告書により、ベネズエラ政府の弾圧体制が継続していることが確認され、拘禁中の政治家に対する医療放置で死亡した事件が浮き彫りになった。"
     },
     {
       "id": "021ae3d821780e8b367bcef361ef89d6",
@@ -1360,7 +1520,7 @@
       "categoryJa": "社会",
       "importanceScore": 70,
       "titleJa": "新自由主義モデルと国家暴力に反対して団結するエクアドルの若者たち",
-      "summary": "エクアドルの学生数千人が、雇用計画に反対し、公共医療や教育資金の拡充、治安改善を求めてデモ行進を行った。"
+      "summary": "エクアドルの学生数千人が、ノボア大統領の雇用計画などに反対してデモ行進を行い、公共医療や教育資金の充実、治安改善を求めている。"
     },
     {
       "id": "86097465028ae4632b2bc315a0f3d3c9",
@@ -1375,8 +1535,8 @@
       "category": "Environment",
       "categoryJa": "環境",
       "importanceScore": 60,
-      "titleJa": "ビーチの向こう側：深海底採掘をめぐるドミニカ共和国と世界的な議論",
-      "summary": "ドミニカ共和国は、科学的進歩と国際海底機構による規制枠組みの策定完了を求めている。"
+      "titleJa": "ビーチの向こう側：ドミニカ共和国と深海底採掘をめぐる世界的議論",
+      "summary": "ドミニカ共和国は、科学的進歩と国際海底機関による規制枠組みの策定完了を求めており、深海底採掘に関する議論に注目している。"
     },
     {
       "id": "e201a56f56005a2b422e27a8d2c57ea7",
@@ -1392,7 +1552,7 @@
       "categoryJa": "政治",
       "importanceScore": 85,
       "titleJa": "ベネズエラ、野党指導者マリア・コリナ・マチャド氏の帰国を歓迎",
-      "summary": "数か月の潜伏と亡命を経てマチャド氏がカラカスに帰還し、大規模な祝賀ムードとともに政治的将来への期待が高まっている。"
+      "summary": "数か月の潜伏と亡命を経て、ベネズエラのマチャド氏がカラカスに帰還。大規模な祝賀が起きた一方で、国の政治的未来について議論を呼んでいる。"
     },
     {
       "id": "70785fd62bc70b21567b36af076157bb",
@@ -1406,9 +1566,9 @@
       "country": "XX",
       "category": "Politics",
       "categoryJa": "政治",
-      "importanceScore": 60,
+      "importanceScore": 65,
       "titleJa": "ネットワーク化された権威主義の次に来るものは何か？",
-      "summary": "巨大IT企業とグローバル・マジョリティの政治主体との多様な関係性および権威主義の影響について考察する。"
+      "summary": "ビッグテックと権威主義の関係性に焦点を当て、世界のマジョリティ地域におけるテック企業と政治アクターの多様な関わり合いを探る。"
     },
     {
       "id": "baa68e39a905e587f67c1a7828743340",
@@ -1423,8 +1583,8 @@
       "category": "Politics",
       "categoryJa": "政治",
       "importanceScore": 70,
-      "titleJa": "ブラジル報道が伝える、フラビオ・ボルソナロ氏を巡るスキャンダルと疑惑",
-      "summary": "前大統領の長男フラビオ氏が自身の執務室における横領容疑に関連付けられており、選挙戦を通じてその経歴がさらに追及されている。"
+      "titleJa": "ブラジル報道が伝えるフラヴィオ・ボルソナロ氏を巡るスキャンダルと疑惑",
+      "summary": "ブラジルの前大統領の長男フラヴィオ氏が自身の事務所における横領疑惑に関連付けられており、選挙戦を通じてその経歴に再び厳しい目が向けられている。"
     },
     {
       "id": "30a31aa5e56d8face6a84f4369e7fe80",
@@ -1439,24 +1599,8 @@
       "category": "Politics",
       "categoryJa": "政治",
       "importanceScore": 65,
-      "titleJa": "メタを「手なずけよう」とするブラジル左派の探求：告発と抵抗の物語",
-      "summary": "ブラジルにおけるメタ社の不適切なコンテンツ管理や統治方針に異議を唱え、説明責任を求める動きについて検証する。"
-    },
-    {
-      "id": "4c240dfd469de9d94d1bc7fa858f0896",
-      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-      "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-04T04:38:48.000Z",
-      "description": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
-      "source": "BBC – Asia",
-      "sourceUrl": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
-      "region": "Asia",
-      "country": "HK",
-      "category": "Society",
-      "categoryJa": "社会",
-      "importanceScore": 65,
-      "titleJa": "香港のインフルエンサー、アビー・チョンさん残虐殺害事件：元夫と元義理の両親を有罪判決",
-      "summary": "香港で起きた著名インフルエンサーの残虐な殺人事件で、裁判所は元夫と元義理の両親に対して有罪判決を下した。事件の残虐性と社会的影響から大きな波紋を呼んだ。"
+      "titleJa": "メタを「手なづけ」ようとするブラジル左派の探求：非難と抵抗の物語",
+      "summary": "ブラジルにおけるメタ社（Meta）の問題あるコンテンツ管理方針や統治手法に異議を唱え、説明責任とオンラインでの協調行動を求める動きを検証する。"
     },
     {
       "id": "3d0a6eb21eac989b81e0b285f65ee5aa",
@@ -1472,23 +1616,7 @@
       "categoryJa": "経済",
       "importanceScore": 60,
       "titleJa": "スターリンク、インドでのサービス開始に向けセキュリティ要件をクリアと発表",
-      "summary": "スペースXの衛星インターネット「スターリンク」が、インドでの事業展開に向けたセキュリティ要件を満たした。今後は最終承認と周波数割り当てを経て、価格や開始日が決定される。"
-    },
-    {
-      "id": "48cfe8820238aecb28d7be2f8126d391",
-      "title": "The Taliban didn't ban the use of women's names - but it's complicated",
-      "url": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-03T22:59:13.000Z",
-      "description": "A claim that women's names had been banned in hospitals in a northern province recently went viral.",
-      "source": "BBC – Asia",
-      "sourceUrl": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
-      "region": "Asia",
-      "country": "AF",
-      "category": "Society",
-      "categoryJa": "社会",
-      "importanceScore": 55,
-      "titleJa": "タリバンが女性の名前の使用を禁止したというのは事実か？複雑な実態",
-      "summary": "北部州の病院で女性の名前の使用が禁止されたという主張がSNSで拡散した。実際の状況は単純ではなく、複雑な背景と実態が存在している。"
+      "summary": "衛星通信サービス「スターリンク」がインドでのセキュリティ要件を満たしたと発表。最終承認と周波数割当を経て価格や発売日が決定する予定。"
     },
     {
       "id": "525f35b27f1eeb2f71ebc7535b631665",
@@ -1503,8 +1631,8 @@
       "category": "Society",
       "categoryJa": "社会",
       "importanceScore": 50,
-      "titleJa": "ベトナム、踏切で意識不明の男性が列車直前に間一髪で救出される",
-      "summary": "ベトナムの線路上で、意識を失ったバイクの運転手が接近する列車のわずか数秒前に引きずり出され、一命を取り留める映像が公開された。"
+      "titleJa": "ベトナム、接近する列車から意識不明の男性を土壇場で救出",
+      "summary": "ベトナムの線路上で、意識を失ったバイクの運転手が列車が通過するわずか数秒前に救出される映像が公開され、話題となっている。"
     },
     {
       "id": "b354937008e183aa21e78ccff2c6882f",
@@ -1518,9 +1646,9 @@
       "country": "AU",
       "category": "Economy",
       "categoryJa": "経済",
-      "importanceScore": 60,
-      "titleJa": "豪スーパー大手のウールワース、偽の割引で顧客を欺いたと裁判所が認定",
-      "summary": "オーストラリアの主要スーパーであるウールワースが、偽りの割引表示で顧客を誤認させたと裁判所が判断。価格つり上げや反競争的行為に対する監視の目が厳しさを増している。"
+      "importanceScore": 65,
+      "titleJa": "豪スーパー大手ウールワース、虚偽の割引で顧客を欺いたと裁判所が判定",
+      "summary": "豪国のスーパー大手ウールワースが偽の割引表示で顧客を誤認させたと裁判所が判断。価格つり上げや反競争的行為への監視が厳しさを増している。"
     },
     {
       "id": "c0b74b3463740e5260312d8b2211c121",
@@ -1532,11 +1660,27 @@
       "sourceUrl": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
       "region": "Asia",
       "country": "US",
-      "category": "Economy",
-      "categoryJa": "経済",
-      "importanceScore": 75,
-      "titleJa": "エヌビディアのジェンスン・フアンCEO、上院公聴会でAIチップの中国密輸を認める発言",
-      "summary": "米議会の公聴会に臨んだエヌビディアのCEOが、AIチップの中国密輸や国家安全保障上の懸念などについて米議員らから厳しい追及を受けた。"
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 80,
+      "titleJa": "ジェンスン・フアン氏、上院公聴会でAIチップの中国密輸を認める発言",
+      "summary": "米議会の公聴会に臨んだNVIDIAのCEOが、AIチップの中国密輸や国家安全保障上の懸念などについて米議員らから激しい追及を受けた。"
+    },
+    {
+      "id": "48cfe8820238aecb28d7be2f8126d391",
+      "title": "The Taliban didn't ban the use of women's names - but it's complicated",
+      "url": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T22:59:13.000Z",
+      "description": "A claim that women's names had been banned in hospitals in a northern province recently went viral.",
+      "source": "BBC – Asia",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
+      "region": "Asia",
+      "country": "AF",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 55,
+      "titleJa": "タリバンによる女性名の使用禁止は事実か、複雑な実態",
+      "summary": "北部州の病院で女性の名前の使用が禁止されたという主張が拡散したが、その実態や背景には複雑な事情があることが報じられている。"
     },
     {
       "id": "f5e9051f304e85e97ed1b18a9fa6e0c7",
@@ -1551,8 +1695,8 @@
       "category": "Society",
       "categoryJa": "社会",
       "importanceScore": 45,
-      "titleJa": "グレース・テーム氏、マードック氏のおいによるレイプ発言を巡る辞任を「正当性の証明」と評価",
-      "summary": "被害者の服装を理由にレイプ発言をしたマードック氏のおいが辞任したことを受け、性暴力被害者の活動家グレース・テーム氏が「正当性が示された」と表明した。"
+      "titleJa": "グレース・テーム氏、マードック氏の親族の性的暴行発言による辞任を「正当化」と評価",
+      "summary": "豪活動家のテーム氏が、自身の服装をめぐる不適切な発言でマードック氏の甥が辞任したことについて、当然の報いであると述べた。"
     },
     {
       "id": "373cea882d850742feceaa1ea3f9d623",
@@ -1567,8 +1711,8 @@
       "category": "Politics",
       "categoryJa": "政治",
       "importanceScore": 70,
-      "titleJa": "モディ首相が進める議会大幅拡大法案、議員らが可決",
-      "summary": "インドの議会において、数十年ぶりとなる大規模な選挙制度改革である議員定数・選挙区画定に関する法案が可決された。"
+      "titleJa": "インド議会、議会の大幅拡大を目指すモディ首相の法案を可決",
+      "summary": "インドの議員らが議会の大幅な定数拡大などを盛り込んだ画期的な選挙区画定法案を可決。数十年来で最も重要な選挙改革の一つとされる。"
     },
     {
       "id": "11cab6cb13f24232c0cf6f1747cfdd1e",
@@ -1583,8 +1727,8 @@
       "category": "Disaster",
       "categoryJa": "災害",
       "importanceScore": 65,
-      "titleJa": "ネパール、8月の洪水によるさらなる数千人の死亡を確認",
-      "summary": "ネパール政府は、行方不明とされていた約4,000人の犠牲者について死亡を確認。これにより遺族らが法的地位の未確定状態から解放されることとなった。"
+      "titleJa": "ネパール、8月の洪水によるさらなる犠牲者数千人を正式確認",
+      "summary": "ネパールで8月の洪水により行方不明とされていた約4,000人の犠牲者の死亡が確認され、遺族らが法的地位の未確定状態から救済されることになった。"
     },
     {
       "id": "146e7fc8db6c8e63ac134bec3c528abc",
@@ -1598,9 +1742,25 @@
       "country": "US",
       "category": "Politics",
       "categoryJa": "政治",
-      "importanceScore": 70,
-      "titleJa": "身の安全への懸念があるにもかかわらず、米国から強制送還の危機に直面するアフガニスタン人",
-      "summary": "米国支援の旧政権を支えた人々を含むアフガニスタン国民が、帰国後の報復を恐れながらも米国からの強制送還に直面している。"
+      "importanceScore": 75,
+      "titleJa": "アフガニスタン人、安全への懸念にもかかわらず米国からの強制送還に直面",
+      "summary": "米国支持の政権下で仕えた元職員らを含む一部のアフガニスタン国籍者が、帰国後の報復を恐れながらも強制送還の危機に直面している。"
+    },
+    {
+      "id": "c1d69d2f67288f155d87a3dc2a851293",
+      "title": "China seeks to regulate relationships between humans and robots",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T18:53:03.000Z",
+      "description": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+      "source": "BBC – Asia",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
+      "region": "Asia",
+      "country": "CN",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 60,
+      "titleJa": "中国、人間とロボットの関係性を規制する動き",
+      "summary": "中国で人間がロボットに恋に落ちるのを防ぎ、「過度な感情的寄り添い」を抑制することを目的とした規制案が検討されている。"
     },
     {
       "id": "b8e5034fe85f129a720c8072411381a2",
@@ -1616,7 +1776,7 @@
       "categoryJa": "経済",
       "importanceScore": 40,
       "titleJa": "ドイツ、途上国の安全な農産物貿易促進へ15万ユーロを拠出",
-      "summary": "ドイツは開発途上国の食料安全性や動植物衛生の強化、国際基準への適合を支援するため、標準貿易開発ファシリティ（STDF）に15万ユーロを拠出する。"
+      "summary": "ドイツは開発途上国の食料安全保障や動植物検疫体制の強化を支援するため、国際機関の基準貿易開発ファシリティ（STDF）に15万ユーロを拠出する。"
     },
     {
       "id": "d84668ff9457e5dcd55e252129ff8077",
@@ -1627,12 +1787,12 @@
       "source": "WTO – Latest News",
       "sourceUrl": "http://www.wto.org/library/rss/latest_news_e.xml",
       "region": "International Organizations",
-      "country": "XX",
+      "country": "CH",
       "category": "Economy",
       "categoryJa": "経済",
-      "importanceScore": 50,
-      "titleJa": "WTO事務局長、次回閣僚会議に向けた交渉の進展を強く要請",
-      "summary": "WTOのオコンジョ＝イウェアラ事務局長は、2028年の第15回閣僚会議（MC15）に向けた成果を出すため、停滞する交渉の勢いを取り戻すよう加盟国に求めた。"
+      "importanceScore": 45,
+      "titleJa": "WTO事務局長、次回閣僚会議に向けた交渉の進展と成果を要請",
+      "summary": "WTOのオコンジョ=イウェアラ事務局長は、2028年の第15回閣僚会議（MC15）に向けた交渉の勢いを取り戻し、具体的な成果を上げるよう加盟国に求めた。"
     },
     {
       "id": "3cae974828397dede8680d772614866a",
@@ -1647,8 +1807,8 @@
       "category": "Economy",
       "categoryJa": "経済",
       "importanceScore": 35,
-      "titleJa": "WTO加盟国、ラオスの後発開発途上国からの卒業を祝福",
-      "summary": "WTOの後発開発途上国（LDC）に関する小委員会で、加盟国はラオスがLDCステータスを卒業したことを祝福し、今後の支援策について協議した。"
+      "titleJa": "WTO加盟国、ラオスの後発開発途上国（LDC）からの卒業を祝福",
+      "summary": "WTOは、ラオスが後発開発途上国（LDC）の地位を卒業したことを祝賀し、卒業に伴う支援措置や今後の対応について協議を行った。"
     },
     {
       "id": "bccff0a0365820def0141918641d1643",
@@ -1659,12 +1819,12 @@
       "source": "WTO – Latest News",
       "sourceUrl": "http://www.wto.org/library/rss/latest_news_e.xml",
       "region": "International Organizations",
-      "country": "XX",
+      "country": "CH",
       "category": "Environment",
       "categoryJa": "環境",
       "importanceScore": 45,
-      "titleJa": "プラスチック対話、MC14後の最初の技術的議論ラウンドを終了",
-      "summary": "WTOのプラスチック汚染に関する対話（DPP）会合が開催され、持続可能な代替品や貿易統計の測定アプローチなどについて技術的議論を行った。"
+      "titleJa": "プラスチック対話、MC14後の第1ラウンドの技術協議を終了",
+      "summary": "WTOのプラスチック汚染に関する対話メンバーらは、持続可能な代替品や貿易フローの測定などに関する2026年最初の技術協議ラウンドを完了した。"
     },
     {
       "id": "39c90267bae68417ec7ac8d0a0667000",
@@ -1675,12 +1835,12 @@
       "source": "WTO – Latest News",
       "sourceUrl": "http://www.wto.org/library/rss/latest_news_e.xml",
       "region": "International Organizations",
-      "country": "XX",
+      "country": "CH",
       "category": "Economy",
       "categoryJa": "経済",
-      "importanceScore": 35,
-      "titleJa": "加盟国、特別・差別待遇に関する交渉の現実的なアプローチを検討",
-      "summary": "WTO加盟国は、G90諸国が提出した国際収支や関税評価に関する2つの提案について、現実的なアプローチを協議するための会合を開催した。"
+      "importanceScore": 40,
+      "titleJa": "加盟国、特別・差別的待遇に関する現実的なアプローチを検討",
+      "summary": "WTO加盟国は、途上国・後発開発途上国グループ（G90）による国際収支や関税評価に関する提案について、実務的なアプローチを協議した。"
     },
     {
       "id": "645c91569045706e847b9b164eae9ead",
@@ -1691,12 +1851,12 @@
       "source": "WTO – Latest News",
       "sourceUrl": "http://www.wto.org/library/rss/latest_news_e.xml",
       "region": "International Organizations",
-      "country": "XX",
+      "country": "CH",
       "category": "Science",
       "categoryJa": "科学",
-      "importanceScore": 40,
-      "titleJa": "合同シンポジウム、保健製品製造のためのエコシステム構築を探る",
-      "summary": "WHO、WIPO、WTOの3機関は、貿易や知財、AIを活用した地域での保健製品製造のエコシステム構築に関する第13回合同技術シンポジウムを開催した。"
+      "importanceScore": 45,
+      "titleJa": "保健製品の製造エコシステムに関する合同シンポジウムを開催",
+      "summary": "WHO、WIPO、WTOの3機関が合同でシンポジウムを開催し、貿易や知的財産、AIを活用した地域での医療品製造のあり方について議論した。"
     },
     {
       "id": "017bc5136ea954995c54b2ba9902f9c2",
@@ -1710,9 +1870,9 @@
       "country": "KZ",
       "category": "Economy",
       "categoryJa": "経済",
-      "importanceScore": 45,
+      "importanceScore": 40,
       "titleJa": "カザフスタン、サービス国内規制の規律が発効",
-      "summary": "カザフスタンはWTOに対し、GATSに基づくサービス国内規制の規律が国内手続きを経て法的な効力を持ち、適用開始されたことを通知した。"
+      "summary": "カザフスタンは、WTOのサービス国内規制に関する規律が国内手続きを経て法的効力を持ち、GATSの譲許表に組み込まれたことを通知した。"
     },
     {
       "id": "1acd0778b4109dfdc0d5949eba6dd756",
@@ -1724,11 +1884,11 @@
       "sourceUrl": "http://www.wto.org/library/rss/latest_news_e.xml",
       "region": "International Organizations",
       "country": "BR",
-      "category": "Conflict",
-      "categoryJa": "紛争",
+      "category": "Politics",
+      "categoryJa": "政治",
       "importanceScore": 50,
       "titleJa": "ブラジル、米国による追加関税を巡り紛争処理小委員会の設置を要請",
-      "summary": "WTO紛争処理機関の会合で、ブラジルは米国の追加関税措置を審査するため、紛争処理小委員会（パネル）の設置を要請した。"
+      "summary": "ブラジルはWTO紛争処理機関の会合で、米国の通商法301条に基づく追加関税措置を審査するため、パネル（小委員会）の設置を正式に要請した。"
     },
     {
       "id": "36776d6085a1cb4e7d35d693951c0098",
@@ -1739,12 +1899,12 @@
       "source": "WTO – Latest News",
       "sourceUrl": "http://www.wto.org/library/rss/latest_news_e.xml",
       "region": "International Organizations",
-      "country": "XX",
+      "country": "CH",
       "category": "Economy",
       "categoryJa": "経済",
-      "importanceScore": 40,
-      "titleJa": "WTO農業委員会、農産物貿易動向と食料安全保障を議論",
-      "summary": "WTO農業委員会は会合を開き、農産物貿易の動向や輸出補助金に関するコミットメントの実施状況、食料安全保障への対応について協議した。"
+      "importanceScore": 45,
+      "titleJa": "WTO農業委員会、農産物貿易の動向や食料安全保障をレビュー",
+      "summary": "WTO農業委員会は、各国の通報義務や農業政策の履行状況を確認し、途上国の食料安全保障ニーズに対応するための取り組みについて協議を行った。"
     },
     {
       "id": "88a5918bf1b5548e98ef0e30fac7d04e",
@@ -1755,12 +1915,12 @@
       "source": "WTO – Latest News",
       "sourceUrl": "http://www.wto.org/library/rss/latest_news_e.xml",
       "region": "International Organizations",
-      "country": "XX",
+      "country": "CH",
       "category": "Economy",
       "categoryJa": "経済",
-      "importanceScore": 35,
-      "titleJa": "加盟国、食料輸出制限の歴史とセーフガードメカニズムについて説明を受ける",
-      "summary": "WTO農業交渉会合において、食料の輸出制限に関する交渉の歴史や途上国向けの特別セーフガードメカニズムについての説明が行われた。"
+      "importanceScore": 40,
+      "titleJa": "加盟国、食料輸出制限の歴史や特別セーフガードメカニズムを議論",
+      "summary": "WTO農業委員会の交渉会合で、食料輸出制限の歴史的経緯や途上国向けの特別セーフガードメカニズム（SSM）に関するテーマ別ブリーフィングが実施された。"
     }
   ]
 }
