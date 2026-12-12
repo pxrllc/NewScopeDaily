@@ -1,0 +1,962 @@
+{
+  "RS": {
+    "count": 3,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "90c33ca80d12e2ebe31029622e2b9b83",
+      "title": "Serbia explosion survivor describes waking to screams as blasts rocked homes",
+      "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-12T15:35:50.000Z",
+      "description": "More than 1,600 people have been injured, and at least 11 killed, in the blasts at the explosives factory, emergency services say.",
+      "source": "BBC – World News",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "region": "International & World",
+      "country": "RS",
+      "category": "Disaster",
+      "categoryJa": "災害",
+      "importanceScore": 85,
+      "titleJa": "セルビアの爆発事故生存者、悲鳴で目覚めた当時を語る",
+      "summary": "セルビアの火薬工場で爆発が発生し、1,600人以上が負傷、少なくとも11人が死亡する惨事となりました。生存者が当時の凄惨な状況を語っています。"
+    }
+  },
+  "PS": {
+    "count": 3,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "643d33767eb1ea973353ecbe8514d773",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-12T12:44:39.000Z",
+      "description": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "source": "BBC – World News",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "region": "International & World",
+      "country": "PS",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 90,
+      "titleJa": "ガザの医師団、イスラエルの空爆で死亡した母親から赤ちゃんの救出に成功",
+      "summary": "ガザ地区での空爆により死亡した母親のお腹から、医師団が赤ちゃんの救出に成功しました。新たなイスラエル首相の就任で期待された楽観ムードも打ち砕かれています。"
+    }
+  },
+  "ES": {
+    "count": 5,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "63141c728886beef36fa115aaafff986",
+      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+      "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-12T13:56:31.000Z",
+      "description": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
+      "source": "BBC – World News",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "region": "International & World",
+      "country": "ES",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 80,
+      "titleJa": "元カタルーニャ州首相、亡命先からスペイン帰国後に再び独立を呼びかけ",
+      "summary": "2017年の独立住民投票後にベルギーへ逃亡していたカタルーニャの元首相がスペインに帰国し、改めて独立を訴えました。今後の政治的動きに注目が集まっています。"
+    }
+  },
+  "US": {
+    "count": 3,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "d17c3e5238fc8723ae2b4bb9aa8e41df",
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-12T03:54:14.000Z",
+      "description": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+      "source": "BBC – World News",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "region": "International & World",
+      "country": "US",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 88,
+      "titleJa": "米上院、政府機関閉鎖を回避するためのつなぎ予算案を可決",
+      "summary": "米上院は政府機関の閉鎖を回避するため、下院を通過した支出法案を可決しました。法案はトランプ大統領のもとへ送られます。"
+    }
+  },
+  "GB": {
+    "count": 7,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "1bbc58f49c98521451cf5bd1097c2e8f",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-12T11:14:55.000Z",
+      "description": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+      "source": "BBC – World News",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "region": "International & World",
+      "country": "GB",
+      "category": "Economy",
+      "categoryJa": "経済",
+      "importanceScore": 75,
+      "titleJa": "ライアンエアーとジェット2、乗客57万人のデータ流出被害に遭う",
+      "summary": "格安航空会社のライアンエアーとジェット2がサイバー攻撃を受け、計57万人の乗客の個人データが流出しました。両社は対応に追われています。"
+    }
+  },
+  "AU": {
+    "count": 2,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "12f6b8a39021de4ae44755722882bec1",
+      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-10T19:28:58.000Z",
+      "description": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
+      "source": "BBC – Asia",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
+      "region": "Asia",
+      "country": "AU",
+      "category": "Economy",
+      "categoryJa": "経済",
+      "importanceScore": 65,
+      "titleJa": "AI企業がオーストラリアに著作権法の変更を要求、アーティストらは猛反発",
+      "summary": "アーティストらは、法改正によって著作権法が弱まり、オーストラリアが「のけ者のような国」になってしまうのではないかと懸念しています。"
+    }
+  },
+  "UA": {
+    "count": 3,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "252296432e4ef6f4a0cb2776badfab48",
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-12T06:02:14.000Z",
+      "description": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+      "source": "BBC – World News",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "region": "International & World",
+      "country": "UA",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 95,
+      "titleJa": "ウクライナとロシア、トランプ氏が後押しするクリスマス・新年の停戦に支持の意向",
+      "summary": "プーチン大統領とゼレンスキー大統領がトランプ氏と個別に会談し、捕虜交換と停戦案について協議。年末年始の停戦支持を表明しました。"
+    }
+  },
+  "ER": {
+    "count": 2,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "94e65916d854b7a35176d2c1017692c7",
+      "title": "Eritreans flee to the mountains as military call-up intensifies",
+      "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T18:56:18.000Z",
+      "description": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+      "source": "BBC – Africa",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+      "region": "Africa",
+      "country": "ER",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 75,
+      "titleJa": "エリトリア、軍の召集強化で人々が山岳地帯へ逃亡",
+      "summary": "中退者や70代をも標的とした軍の強制召集が強化される中、人々が山へと逃げ込んでいる現状を伝えている。"
+    }
+  },
+  "FR": {
+    "count": 4,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "1c31fd8b26d05ca71626705ad7f36a49",
+      "title": "Nationalist gains in Germany and Spain embolden France's Le Pen and RN",
+      "url": "https://www.dw.com/en/nationalist-gains-in-germany-and-spain-embolden-france-s-le-pen-and-rn/a-80173387?maca=en-rss-en-top-1022-rdf",
+      "published_at": "2026-12-12T08:17:00.000Z",
+      "description": "Marine Le Pen, head of the right-populist National Rally party, is topping the polls ahead of France's 2027 presidential election. What has happened to the \"cordon\" that prevented collaboration with the far right?",
+      "source": "DW – Top Stories",
+      "sourceUrl": "https://rss.dw.com/rdf/rss-en-top",
+      "region": "International & World",
+      "country": "FR",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 70,
+      "titleJa": "ドイツとスペインの国粋主義者の勢力拡大に勇気づけられるフランスのルペン氏とRN",
+      "summary": "フランスの極右政党「国民連合（RN）」のマリーヌ・ルペン氏が2027年の大統領選へ向け世論調査で首位に立っています。極右との連携を拒んできた「防壁」が揺らいでいます。"
+    }
+  },
+  "JP": {
+    "count": 3,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "9db8c0df1cba57d65fa9d9e8c2c2cc32",
+      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T14:14:29.000Z",
+      "description": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
+      "source": "BBC – Asia",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
+      "region": "Asia",
+      "country": "JP",
+      "category": "Economy",
+      "categoryJa": "経済",
+      "importanceScore": 70,
+      "titleJa": "旅行ソフト企業「アマデウス」のシステム障害で日本各地の便が欠航",
+      "summary": "航空サービス提供者に関連するシステム障害により、日本の空港で約1万4000人の旅行者が影響を受けました。"
+    }
+  },
+  "DE": {
+    "count": 6,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "75824fa132eba49b5eee069b2d860e02",
+      "title": "What LGBTQ+, migrant and disability communities fear under AfD",
+      "url": "https://www.dw.com/en/what-lgbtq-migrant-and-disability-communities-fear-under-afd/a-80198115?maca=en-rss-en-top-1022-rdf",
+      "published_at": "2026-12-12T15:28:00.000Z",
+      "description": "Migrants and refugees have long been targets of the far-right Alternative for Germany party in Saxony-Anhalt. Now, the AfD's policies may also target children with disabilities and LGBTQ+ communities.",
+      "source": "DW – Top Stories",
+      "sourceUrl": "https://rss.dw.com/rdf/rss-en-top",
+      "region": "International & World",
+      "country": "DE",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 75,
+      "titleJa": "AfD政権下でLGBTQ+、移民、障がい者コミュニティが抱く懸念",
+      "summary": "ドイツの極右政党AfDの政策により、これまで標的となってきた移民や難民に加え、今後は障がいを持つ子どもたちやLGBTQ+コミュニティも影響を受ける懸念が高まっています。"
+    }
+  },
+  "CA": {
+    "count": 4,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "4546d9afe0274e605e362c425df58103",
+      "title": "How Canada's Carney and India's Modi are mending ruptured ties ",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T23:37:14.000Z",
+      "description": "The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade.",
+      "source": "BBC – Asia",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
+      "region": "Asia",
+      "country": "CA",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 75,
+      "titleJa": "カナダのカーニーとインドのモディが断絶した関係を修復する方法",
+      "summary": "インドのモディ首相が10年以上ぶりのカナダ公式訪問を開始し、両首脳は二国間の懸案事項よりも貿易関係を優先して関係修復を図っています。"
+    }
+  },
+  "BE": {
+    "count": 2,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "6c1eeea1937ce0e64c315afee554e96e",
+      "title": "Belgian government collapses as king accepts PM Bart de Wever's resignation",
+      "url": "https://www.euronews.com/2026/12/12/belgian-government-collapses-as-king-accepts-pm-bart-de-wevers-resignation",
+      "published_at": "2026-12-12T14:56:00.000Z",
+      "description": "De Wever has previously offered to quit over the failure to thrash out a new budget with his coalition partners, but Belgium's King Philippe rejected that and the premier gave himself until the end of the year to strike a deal.",
+      "source": "Euronews – World",
+      "sourceUrl": "https://www.euronews.com/rss",
+      "region": "International & World",
+      "country": "BE",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 80,
+      "titleJa": "ベルギー政府が崩壊、国王がデウェーフェル首相の辞表を受理",
+      "summary": "新予算案の合意形成失敗を受け、デウェーフェル首相が辞任を表明しフィリップ国王がこれを受理。ベルギー政府は崩壊し、年末までの政治的混乱が予想される。"
+    }
+  },
+  "LB": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "c38ecec7d099277890feb44be43ee07a",
+      "title": "Why are tensions between Hezbollah and Lebanon’s government escalating?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/why-are-tensions-between-hezbollah-and-lebanons-government-escalating?traffic_source=rss",
+      "published_at": "2026-12-12T15:05:46.000Z",
+      "description": "Rising tensions between Hezbollah and the Lebanese government have sparked protests across Lebanon.",
+      "source": "Al Jazeera – All",
+      "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
+      "region": "Middle East",
+      "country": "LB",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 75,
+      "titleJa": "ヒズボラとレバノン政府間の緊張がエスカレートしている理由とは？",
+      "summary": "ヒズボラとレバノン政府の間の緊張が高まり、レバノン全土で抗議活動を引き起こしている。両者の対立の背景にある要因を分析する。（103文字）"
+    }
+  },
+  "IL": {
+    "count": 5,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "47beb4ec22809ffe6fab6634daf58808",
+      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T00:12:22.000Z",
+      "description": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
+      "source": "BBC – Middle East",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
+      "region": "Middle East",
+      "country": "IL",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 85,
+      "titleJa": "ガディ・アイゼンコットがイスラエルの新首相に - 国をどう変えるか？",
+      "summary": "元軍参謀総長のアイゼンコット氏が、ネタニヤフ氏を失脚させるためイスラエル史上最も多様な連立政権を率いる。"
+    }
+  },
+  "IQ": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "f499f9aa9b8fd5147d3734e6b2f817f6",
+      "title": "Iraq denies it is seeking to buy Russian S-400 air defences",
+      "url": "https://www.aljazeera.com/news/2026/12/12/iraq-denies-it-is-seeking-to-buy-russian-s-400-air-defences?traffic_source=rss",
+      "published_at": "2026-12-12T14:39:43.000Z",
+      "description": "Baghdad says reports 'unfounded' after US President Trump suggests Iraq is 'looking at' buying the systems from Turkiye.",
+      "source": "Al Jazeera – All",
+      "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
+      "region": "Middle East",
+      "country": "IQ",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 70,
+      "titleJa": "イラク、ロシア製S-400防空システムの購入を否定",
+      "summary": "トランプ米大統領がイラクの購入可能性を示唆したことを受け、バグダッド当局は根拠のない報道であると否定した。（99文字）"
+    }
+  },
+  "IR": {
+    "count": 2,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "e51c9833ff5f4287a8b127565f0f63ac",
+      "title": "Iran in public shutdown over flu outbreak and gas shortages",
+      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T12:49:43.000Z",
+      "description": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+      "source": "BBC – Middle East",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
+      "region": "Middle East",
+      "country": "IR",
+      "category": "Economy",
+      "categoryJa": "経済",
+      "importanceScore": 80,
+      "titleJa": "イラン、インフルエンザ流行とガス不足で公共機関が閉鎖",
+      "summary": "イラン指導部は、米国のガスインフラ攻撃により今冬の状況はさらに悪化すると国民に警告し、公共機関が閉鎖された。"
+    }
+  },
+  "SA": {
+    "count": 1,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "1c3c913ace29fff675df6a98ac7877a9",
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T10:33:42.000Z",
+      "description": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+      "source": "BBC – Middle East",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
+      "region": "Middle East",
+      "country": "SA",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 90,
+      "titleJa": "フーシ派の飛翔体がリヤドの高層ビルに直撃、少なくとも13人負傷とサウジ当局",
+      "summary": "イエメンのフーシ派による攻撃でリヤドの高層ビルが被災し、少なくとも13人が負傷。事態の深刻化が懸念されている。"
+    }
+  },
+  "SY": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "252f8e6563b4312f288b096803acaf7a",
+      "title": "Two years after Assad, optimism gives way to realism in Syria",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-08T05:53:15.000Z",
+      "description": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
+      "source": "BBC – Middle East",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
+      "region": "Middle East",
+      "country": "SY",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 70,
+      "titleJa": "アサド政権崩壊から2年、シリアでは楽観論から現実路線へ",
+      "summary": "治安は安定したものの、多くのシリア国民からはアサド政権時代よりも生活が厳しくなったとの声が上がっている。"
+    }
+  },
+  "NG": {
+    "count": 5,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "95e3387f86bb16020a02f3b641990645",
+      "title": "Nigeria says AI has blocked millions of cyber-attacks after passport data breach",
+      "url": "https://www.bbc.co.uk/news/articles/crd61e83yzlwo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T11:28:33.000Z",
+      "description": "Royals and world leaders are among those affected by the breach, which affected six countries.",
+      "source": "BBC – Africa",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+      "region": "Africa",
+      "country": "NG",
+      "category": "Science",
+      "categoryJa": "科学",
+      "importanceScore": 70,
+      "titleJa": "ナイジェリア、パスポートデータ流出後にAIが数百万件のサイバー攻撃を阻止したと発表",
+      "summary": "パスポートデータの流出事件を受け、AIが数百万件のサイバー攻撃を防いだとナイジェリア政府が発表した。"
+    }
+  },
+  "AO": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "ef797da7b2d602a32e3a5e87c6537f63",
+      "title": "Angola's ruling party picks interior minister to succeed Lourenço",
+      "url": "https://www.bbc.co.uk/news/articles/ckz74550qge7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T07:29:54.000Z",
+      "description": "President João Lourenço's is unable to run for a third term due to a presidential term limit.",
+      "source": "BBC – Africa",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+      "region": "Africa",
+      "country": "AO",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 70,
+      "titleJa": "アンゴラの与党、ロレンソ大統領の後継に内相を指名",
+      "summary": "任期満了により3選に出馬できないジョアン・ロレンソ大統領の後継として、与党が内務大臣を指名した。"
+    }
+  },
+  "ZA": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "7307520e72e751c8f0f07c71f1e30db0",
+      "title": "South African teen bypasses airport travel checks to board flight to Hong Kong",
+      "url": "https://www.bbc.co.uk/news/articles/cwm2jrp3383ko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T05:17:04.000Z",
+      "description": "In 2025, a passenger was found with two hand grenades in Ethiopia having boarded a flight from OR Tambo airport.",
+      "source": "BBC – Africa",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+      "region": "Africa",
+      "country": "ZA",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 60,
+      "titleJa": "南アフリカの十代少年、空港の検査をすり抜け香港行き便に搭乗",
+      "summary": "南アフリカの空港でセキュリティチェックを突破し、香港行きの航空機に搭乗した少年の事件について報じる。"
+    }
+  },
+  "CD": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "aa6d37ec58e7d731ecda149a914005c6",
+      "title": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
+      "url": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-10T00:28:17.000Z",
+      "description": "Bridal fashion show on wheels seeks to showcase local talent amid years of conflict in eastern Congo.",
+      "source": "BBC – Africa",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+      "region": "Africa",
+      "country": "CD",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 65,
+      "titleJa": "「ドバイからのドレスはもういらない」コンゴ民主共和国ゴマ、紛争の中で見出す華やかさ",
+      "summary": "長引く紛争の最中、移動式のブライダルファッションショーを通じて地元の人材と活気をアピールする試み。"
+    }
+  },
+  "CF": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "db2c7ac01149791c96a96e83986e1dbe",
+      "title": "'We fear for our lives' - Cuban migrants deported by US to Africa left in limbo",
+      "url": "https://www.bbc.co.uk/news/articles/c6gm3pwewng9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T03:33:02.000Z",
+      "description": "Migrants sent to the Central African Republic tell the BBC they have been stranded without any identity documents.",
+      "source": "BBC – Africa",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+      "region": "Africa",
+      "country": "CF",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 75,
+      "titleJa": "「命の危険を感じる」米国からアフリカへ強制送還されたキューバ人難民が法的地位を失い立ち往生",
+      "summary": "米国から中央アフリカ共和国へ送還されたキューバ人移民が、身分証明書もないまま置き去りにされ不安を訴えている。"
+    }
+  },
+  "ET": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "79c3f82c51e9e0c4606056cf40cbd8b6",
+      "title": "CPHIA 2026: Budgets ultimately determine African health sovereignty",
+      "url": "https://globalvoices.org/2026/12/10/cphia-2026-budgets-ultimately-determine-african-health-sovereignty",
+      "published_at": "2026-12-10T08:29:59.000Z",
+      "description": "CPHIA 2026, held in Addis Ababa from November 23–27 2026, delivered a clear message: Health sovereignty cannot be declared; it must be budgeted.",
+      "source": "Global Voices – Africa (Sub-Saharan)",
+      "sourceUrl": "https://globalvoices.org/-/world/sub-saharan-africa/feed/",
+      "region": "Africa",
+      "country": "ET",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 60,
+      "titleJa": "CPHIA 2026：アフリカの健康主権は最終的に予算で決まる",
+      "summary": "アディスアベバで開催されたCPHIA 2026では、アフリカの健康主権の確立には宣言ではなく具体的な予算措置が不可欠であると強調された。"
+    }
+  },
+  "CN": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "0f2a924df163bd1516668b09a080cd20",
+      "title": "Capital flows while people are sidelined in China–Africa cooperation",
+      "url": "https://globalvoices.org/2026/12/07/capital-flows-while-people-are-sidelined-in-china-africa-cooperation",
+      "published_at": "2026-12-07T08:46:17.000Z",
+      "description": "On December 1, 2026, China announced the extension of its unilateral visa exemption policy through December 31, 2028, for 49 countries, including 35 European countries and not a single African nation included.",
+      "source": "Global Voices – Africa (Sub-Saharan)",
+      "sourceUrl": "https://globalvoices.org/-/world/sub-saharan-africa/feed/",
+      "region": "Africa",
+      "country": "CN",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 55,
+      "titleJa": "中国とアフリカの協力において、資本が動く一方で人々が取り残される現状",
+      "summary": "中国がビザ免除政策の延長を発表した中、欧州諸国が含まれる一方でアフリカ諸国が除外され、協力のあり方に疑問が呈されている。"
+    }
+  },
+  "GH": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "9c5b3f85725757649c23239e65ce388d",
+      "title": "Q&A: Meet Jemima Antwi , Twi Language Activist",
+      "url": "https://globalvoices.org/2026/12/06/qa-meet-jemima-antwi-twi-language-activist",
+      "published_at": "2026-12-06T18:16:36.000Z",
+      "description": "Jemima Antwi, a Ghanaian Asante woman and advocate for African languages and cultural heritage, shares her journey promoting Twi through digital platforms.",
+      "source": "Global Voices – Africa (Sub-Saharan)",
+      "sourceUrl": "https://globalvoices.org/-/world/sub-saharan-africa/feed/",
+      "region": "Africa",
+      "country": "GH",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 40,
+      "titleJa": "Q&A：トゥウィ語の言語活動家、ジェミマ・アントウィ氏に聞く",
+      "summary": "ガーナのアシャンティ出身で、デジタルプラットフォームを活用してアフリカの言語や文化遺産であるトゥウィ語の普及活動を行うジェミマ・アントウィ氏を紹介。"
+    }
+  },
+  "UG": {
+    "count": 1,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "ba2c8f0126c9bb536451122194005eaf",
+      "title": "Ugandan fishing communities wait for accountability over a conservation project that led to violence and killings",
+      "url": "https://globalvoices.org/2026/12/02/ugandan-fishing-communities-wait-for-accountability-over-a-conservation-project-that-led-to-violence-and-killings",
+      "published_at": "2026-12-02T23:18:24.000Z",
+      "description": "The LEAF II project had failed to protect the very people it was supposed to benefit. Three years on, affected communities are still waiting for justice.",
+      "source": "Global Voices – Africa (Sub-Saharan)",
+      "sourceUrl": "https://globalvoices.org/-/world/sub-saharan-africa/feed/",
+      "region": "Africa",
+      "country": "UG",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 65,
+      "titleJa": "暴力と殺害を引き起こした保全プロジェクトを巡り、説明責任を求めるウガンダの漁業コミュニティ",
+      "summary": "LEAF IIプロジェクトによる暴力や殺害から3年が経過した現在も、被害を受けたウガンダのコミュニティは正義と説明責任を待ち続けている。"
+    }
+  },
+  "SN": {
+    "count": 2,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "d0a0d250e20a4f60081a04f6481ab93e",
+      "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+      "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T16:47:57.000Z",
+      "description": "Protesters called on the Senegalese government to put pressure on the EU to make visa procedures transparent and accessible.",
+      "source": "BBC – Europe",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+      "region": "Europe",
+      "country": "SN",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 55,
+      "titleJa": "セネガルのデモ隊、移民船惨事を受けてEUビザの取得要件緩和を要求",
+      "summary": "セネガルの抗議デモ参加者たちが、政府に対しEUへのビザ手続きの透明化とアクセスの改善を働きかけるよう求めた。"
+    }
+  },
+  "TZ": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "7c14438250b59142e97fc5b250c95f66",
+      "title": "Who speaks for the voiceless in Tanzania?",
+      "url": "https://globalvoices.org/2026/11/27/who-speaks-for-the-voiceless-in-tanzania",
+      "published_at": "2026-11-27T07:54:18.000Z",
+      "description": "\"The law guarantees freedom of expression, but people who criticize the government face arrest, intimidation, and, in some cases, alleged abduction.\"",
+      "source": "Global Voices – Africa (Sub-Saharan)",
+      "sourceUrl": "https://globalvoices.org/-/world/sub-saharan-africa/feed/",
+      "region": "Africa",
+      "country": "TZ",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 60,
+      "titleJa": "タンザニアで声なき人々の代弁者は誰なのか",
+      "summary": "法的な表現の自由が保障されているはずのタンザニアで、政府批判を行う人々が逮捕や威嚇、さらには拉致の標的にされている現状を伝える。"
+    }
+  },
+  "NE": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "a1412b73e7bc63a07ddc5b7b99787800",
+      "title": "Nigerien women lose their rights before ever reaching a courtroom",
+      "url": "https://globalvoices.org/2026/11/23/nigerien-women-lose-their-rights-before-ever-reaching-a-courtroom",
+      "published_at": "2026-11-23T06:45:21.000Z",
+      "description": "Long before reaching any courtroom, women face barriers not only within their families and communities, but also in the resolution of disputes, often over land, inheritance, and child custody.",
+      "source": "Global Voices – Africa (Sub-Saharan)",
+      "sourceUrl": "https://globalvoices.org/-/world/sub-saharan-africa/feed/",
+      "region": "Africa",
+      "country": "NE",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 50,
+      "titleJa": "ニジェールの女性たち、法廷にたどり着く前に権利を剥奪される",
+      "summary": "土地や相続、親権を巡る紛争において、ニジェールの女性たちは法廷以前に家庭や地域社会の中で大きな障壁に直面している。"
+    }
+  },
+  "CM": {
+    "count": 1,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "5cfaed8a1ca21ebf6a4072076f7995b1",
+      "title": "Growing up displaced in Cameroon after ten years of conflict",
+      "url": "https://globalvoices.org/2026/11/21/growing-up-displaced-in-cameroon-after-ten-years-of-conflict",
+      "published_at": "2026-11-21T18:02:14.000Z",
+      "description": "In Buea, children displaced by Cameroon’s armed Anglophone conflict are balancing school with market trading to help their families survive, while years of displacement have interrupted their education, relationships, aspirations.",
+      "source": "Global Voices – Africa (Sub-Saharan)",
+      "sourceUrl": "https://globalvoices.org/-/world/sub-saharan-africa/feed/",
+      "region": "Africa",
+      "country": "CM",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 65,
+      "titleJa": "10年に及ぶ紛争後、カメルーンで避難生活を送りながら成長する子どもたち",
+      "summary": "カメルーンの英語圏紛争で避難民となったブエアの子どもたちは、家族を支えるために学校と市場での商売を両立させ、教育や将来の夢が制限されている。"
+    }
+  },
+  "RU": {
+    "count": 3,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "772eb95f8ed9a861a3a02c1d300ce7c5",
+      "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-10T11:20:41.000Z",
+      "description": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
+      "source": "BBC – Europe",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+      "region": "Europe",
+      "country": "RU",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 80,
+      "titleJa": "FBI長官のキャッシュ・パテル氏がモスクワを電撃訪問、米国防総省が認める",
+      "summary": "モスクワで米国の航空機が目撃され憶測を呼ぶ中、トランプ政権の司法長官がFBI長官のロシア訪問の事実を認めた。"
+    }
+  },
+  "DK": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "6e551b06ff8a9dec672165533d5b2c32",
+      "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+      "url": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-10T15:21:37.000Z",
+      "description": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
+      "source": "BBC – Europe",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+      "region": "Europe",
+      "country": "DK",
+      "category": "Entertainment",
+      "categoryJa": "エンタメ",
+      "importanceScore": 30,
+      "titleJa": "「現実版トゥルーマン・ショー」の被験者、テレビのドッキリ企画に怒りと困惑を表明",
+      "summary": "デンマークのコメディアンが、ドキュメンタリーの撮影と聞かされていたが実は手の込んだドッキリ企画だったと明かし、不快感を示した。"
+    }
+  },
+  "CU": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "35908c05da647173422f45de2d6df652",
+      "title": "Cubans' mental health at breaking point as US blockade bites",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T06:03:06.000Z",
+      "description": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
+      "source": "BBC – Latin America & Caribbean",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
+      "region": "Latin America",
+      "country": "CU",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 75,
+      "titleJa": "米国の経済封鎖とエネルギー危機により、キューバ人のメンタルヘルスが限界に",
+      "summary": "米トランプ政権によるキューバへの「最大限の圧力」政策が深刻なエネルギー危機を悪化させ、国民の精神的健康を極限まで追い詰めている。"
+    }
+  },
+  "CO": {
+    "count": 2,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "1488d72d3e30f1ac317db9d7936cd75b",
+      "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+      "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-10T06:07:39.000Z",
+      "description": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
+      "source": "BBC – Latin America & Caribbean",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
+      "region": "Latin America",
+      "country": "CO",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 85,
+      "titleJa": "コロンビア大統領、自身のヘリコプターがドローン攻撃の標的になったと発表、女性1人が死亡",
+      "summary": "住宅にドローンが突入し女性1人が死亡した事件について、アベラルド・デ・ラ・エスプリエジャ大統領はテロ攻撃だと非難し、自身のヘリが標的だったとした。"
+    }
+  },
+  "EC": {
+    "count": 2,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "320d685875578866fd9c54439012f7f7",
+      "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
+      "url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-10T10:18:59.000Z",
+      "description": "Ecuador's government launched a long-running security operation against gangs after murder rates soared.",
+      "source": "BBC – Latin America & Caribbean",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
+      "region": "Latin America",
+      "country": "EC",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 80,
+      "titleJa": "エクアドルの麻薬ギャング、遺体をワニの餌にしていたと当局が発表",
+      "summary": "殺人事件の急増を受け治安作戦を展開しているエクアドル政府は、麻薬ギャングが殺害した人間の遺体をワニに与えていたことを明らかにした。"
+    }
+  },
+  "MX": {
+    "count": 2,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "92b74a62731f8cf0d5f66660bba96010",
+      "title": "Militarised and fractured: 20 years of Mexico's drug war",
+      "url": "https://www.bbc.co.uk/news/articles/ck4gn8yd39qpo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-10T00:27:48.000Z",
+      "description": "Joint Operation Michoacán was meant to crush Mexico’s violent organised crime gangs - but two decades later, the killings continue.",
+      "source": "BBC – Latin America & Caribbean",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
+      "region": "Latin America",
+      "country": "MX",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 82,
+      "titleJa": "軍事化と分裂：メキシコの麻薬戦争20年",
+      "summary": "暴力的な組織犯罪を叩き潰すため開始されたミチョアカン統合作戦から20年が経過した現在も、殺人事件や治安の悪化は止まっていない。"
+    }
+  },
+  "VE": {
+    "count": 4,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "c483bebcb6449f87a57098bc4f8184ea",
+      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+      "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-04T04:22:31.000Z",
+      "description": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
+      "source": "BBC – Latin America & Caribbean",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
+      "region": "Latin America",
+      "country": "VE",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 88,
+      "titleJa": "亡命中の野党指導者エドムンド・ゴンサレス氏がベネズエラに帰国",
+      "summary": "マドゥロ大統領が勝利を主張した2024年の論争的な選挙において、正当な勝者とみなされているエドムンド・ゴンサレス氏がベネズエラへ帰国した。"
+    }
+  },
+  "PE": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "6bc7dd0e7a13473ec8d080503ab2f23d",
+      "title": "The Peruvian city that has embraced Pope Leo as one of its own",
+      "url": "https://www.bbc.co.uk/news/articles/cwg7l8n7dx5mo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-13T18:34:45.000Z",
+      "description": "Pope Leo XIV is in Peru as part of his Latin America tour, just weeks after having surgery for lung cancer.",
+      "source": "BBC – Latin America & Caribbean",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
+      "region": "Latin America",
+      "country": "PE",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 65,
+      "titleJa": "ローマ教皇レオを「我が街の一員」として歓迎したペルーの都市",
+      "summary": "肺がんの手術から数週間後、ラテンアメリカ歴訪の一環としてペルーを訪れているローマ教皇レオ14世を、現地の都市が熱烈に歓迎している。"
+    }
+  },
+  "SD": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "941d70513cb101f95441e250a840307b",
+      "title": "Vinícius Jr sends message to Sudan boy who received prosthetic legs after BBC report sparks appeal",
+      "url": "https://www.bbc.co.uk/news/articles/cqm26mmpp2p1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-11T00:19:42.000Z",
+      "description": "Double amputee Zaher told the BBC last year about his favourite footballer and a dream of being able to walk again.",
+      "source": "BBC – Latin America & Caribbean",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
+      "region": "Latin America",
+      "country": "SD",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 60,
+      "titleJa": "BBCの報道をきっかけに義足を受け取ったスーダンの少年にヴィニシウスJrがメッセージ",
+      "summary": "両脚を切断したザヘル君は昨年BBCで憧れのサッカー選手について語り、再び歩く夢を語っていたが、今回ヴィニシウスJrからメッセージが届いた。"
+    }
+  },
+  "PY": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "b0ece50f41e5f1b90961a443e2946778",
+      "title": "How Ueno Bank’s collapse triggered the downfall of Paraguay’s Peña government",
+      "url": "https://globalvoices.org/2026/12/10/how-ueno-banks-collapse-triggered-the-downfall-of-paraguays-pena-government",
+      "published_at": "2026-12-10T16:30:46.000Z",
+      "description": "Millions of Paraguayans face financial ruin as Ueno Bank’s sudden collapse traps USD 358 million in retirement reserves, triggering mass protests and criminal investigations.",
+      "source": "Global Voices – Americas",
+      "sourceUrl": "https://globalvoices.org/-/world/americas/feed/",
+      "region": "Latin America",
+      "country": "PY",
+      "category": "Economy",
+      "categoryJa": "経済",
+      "importanceScore": 85,
+      "titleJa": "ウエノ銀行の倒産がパラグアイのペーニャ政権崩壊を引き起こした経緯",
+      "summary": "ウエノ銀行の突然の倒産により巨額の年金積立金が凍結され、パラグアイで大規模な抗議デモや刑事捜査へと発展している。"
+    }
+  },
+  "DO": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "86097465028ae4632b2bc315a0f3d3c9",
+      "title": "Beyond the beaches: The Dominican Republic and the global debate over deep-sea mining",
+      "url": "https://globalvoices.org/2026/11/08/beyond-the-beaches-the-dominican-republic-and-the-global-debate-over-deep-sea-mining",
+      "published_at": "2026-11-08T14:12:02.000Z",
+      "description": "The DR wanted science to keep advancing and the International Seabed Authority to finish building the regulatory framework that the UN Convention had mandated it to develop.",
+      "source": "Global Voices – Americas",
+      "sourceUrl": "https://globalvoices.org/-/world/americas/feed/",
+      "region": "Latin America",
+      "country": "DO",
+      "category": "Environment",
+      "categoryJa": "環境",
+      "importanceScore": 65,
+      "titleJa": "ビーチの向こう側：ドミニカ共和国と深海採掘をめぐる世界的な議論",
+      "summary": "ドミニカ共和国は科学の推進を望み、国連が義務付けた国際海底機構の規制枠組み策定の完了を求めている。"
+    }
+  },
+  "BR": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "baa68e39a905e587f67c1a7828743340",
+      "title": "The scandals and suspects surrounding Flávio Bolsonaro, according to the Brazilian press",
+      "url": "https://globalvoices.org/2026/11/04/the-scandals-and-suspects-surrounding-flavio-bolsonaro-according-to-the-brazilian-press",
+      "published_at": "2026-11-04T17:38:28.000Z",
+      "description": "The former president's eldest son, Flávio, had been linked to embezzlement charges in his own cabinet. During the campaign, however, his resume was exposed even further",
+      "source": "Global Voices – Americas",
+      "sourceUrl": "https://globalvoices.org/-/world/americas/feed/",
+      "region": "Latin America",
+      "country": "BR",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 72,
+      "titleJa": "ブラジル報道が伝える、フラビオ・ボルソナロを巡るスキャンダルと疑惑",
+      "summary": "元大統領の長男フラビオ氏が自身の内閣における横領容疑に関与していると報じられ、選挙戦で経歴への厳しい目が向けられている。"
+    }
+  },
+  "KR": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "531a2c8be85ae3f53458d155b823882a",
+      "title": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
+      "url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T23:09:01.000Z",
+      "description": "The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service.",
+      "source": "BBC – Asia",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
+      "region": "Asia",
+      "country": "KR",
+      "category": "Entertainment",
+      "categoryJa": "エンタメ",
+      "importanceScore": 60,
+      "titleJa": "Stray Kids、K-POP界で9年目を迎え「自分たちがとても老けたように感じる」と語る（全員30歳未満だが）",
+      "summary": "8人組グループのStray KidsがBBCのインタビューに応じ、チャート首位獲得から兵役の義務まで、さまざまな話題について語りました。"
+    }
+  },
+  "IN": {
+    "count": 3,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "d7a6e8c87e98584a25474d77fa41e628",
+      "title": "Indian state races to fight spread of deadly Nipah virus",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-10T07:08:53.000Z",
+      "description": "At least five people have died from the virus and nearly 700 have been quarantined in Telangana state.",
+      "source": "BBC – Asia",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
+      "region": "Asia",
+      "country": "IN",
+      "category": "Disaster",
+      "categoryJa": "災害",
+      "importanceScore": 80,
+      "titleJa": "インドの州、致命的なニパウイルスの感染拡大阻止へ奔走",
+      "summary": "テランガーナ州では少なくとも5人がウイルスで死亡し、約700人が隔離されています。"
+    }
+  },
+  "SG": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "5f361f51014886b2374886b13e8fd67a",
+      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+      "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-10T11:25:53.000Z",
+      "description": "The airport is now warning passengers to be on alert for scam calls or emails.",
+      "source": "BBC – Asia",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
+      "region": "Asia",
+      "country": "SG",
+      "category": "Economy",
+      "categoryJa": "経済",
+      "importanceScore": 75,
+      "titleJa": "シンガポールのチャンギ空港のハッキングにより170万人の乗客データが流出",
+      "summary": "空港側は現在、乗客に対して詐欺電話やメールに警戒するよう注意を呼びかけています。"
+    }
+  },
+  "EU": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "eee96886c06a55becd884708b392a80d",
+      "title": "Trade Policy Review: European Union",
+      "url": "https://www.wto.org/english/tratop_e/tpr_e/tpr_eec_08dec26_e.htm",
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "description": "The sixteenth review of the trade policies and practices of the European Union takes place on 8 and 10 December 2026. The basis for the review is a report by the WTO Secretariat and a report by the European Union.",
+      "source": "WTO – Latest News",
+      "sourceUrl": "http://www.wto.org/library/rss/latest_news_e.xml",
+      "region": "International Organizations",
+      "country": "EU",
+      "category": "Economy",
+      "categoryJa": "経済",
+      "importanceScore": 55,
+      "titleJa": "貿易政策レビュー：欧州連合",
+      "summary": "欧州連合（EU）の貿易政策と慣行に関する第16回レビューが2026年12月8日と10日に実施されます。WTO事務局とEUによる報告書がその基礎となります。"
+    }
+  }
+}
