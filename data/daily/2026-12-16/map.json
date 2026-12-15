@@ -1,0 +1,922 @@
+{
+  "UA": {
+    "count": 4,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "3fd50dbe39f6b4c433c96f1337c6679b",
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T17:38:11.000Z",
+      "description": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "source": "BBC – World News",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "region": "International & World",
+      "country": "UA",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 90,
+      "titleJa": "ロシアとウクライナ、戦争最大規模の捕虜交換を開始",
+      "summary": "先月のアブダビでの協議での合意を受け、ロシアとウクライナは火曜日、ベラルーシで戦争開始以来最大規模となる捕虜交換の第一段階を実施した。"
+    }
+  },
+  "US": {
+    "count": 11,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "cc00cce813fd08c31356aa302e29f7b1",
+      "title": "US signs trade deals with Vietnam and India at G20",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T04:05:57.000Z",
+      "description": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
+      "source": "BBC – Asia",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
+      "region": "Asia",
+      "country": "US",
+      "category": "Economy",
+      "categoryJa": "経済",
+      "importanceScore": 85,
+      "titleJa": "米国、G20でベトナムおよびインドと貿易協定を締結",
+      "summary": "トランプ大統領は、これらの協定により米国産品の関税が引き下げられ、農業、防衛、航空宇宙部門が活性化すると述べた。（101文字）"
+    }
+  },
+  "DE": {
+    "count": 4,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "f6b80d505068131d6f9f994fbf301d21",
+      "title": "G20: Germany's Merz says EU is raising pressure on Moscow",
+      "url": "https://www.dw.com/en/g20-germany-s-merz-says-eu-is-raising-pressure-on-moscow/live-80214236?maca=en-rss-en-top-1022-rdf",
+      "published_at": "2026-12-15T17:16:00.000Z",
+      "description": "Ukraine, Europe and the US are available to send their delegates to the UAE or Switzerland for peace talks with Russia \"at any time,\" said German Chancellor Friedrich Merz from the G20 summit in Miami. DW has more.",
+      "source": "DW – Top Stories",
+      "sourceUrl": "https://rss.dw.com/rdf/rss-en-top",
+      "region": "International & World",
+      "country": "DE",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 75,
+      "titleJa": "G20：ドイツのメルツ氏、EUがモスクワへの圧力を強めていると表明",
+      "summary": "ドイツのメルツ首相はG20サミットで、ウクライナや欧米がロシアとの和平交渉に向けいつでも代表団を派遣可能だと述べた。"
+    }
+  },
+  "CD": {
+    "count": 2,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "4b57101c27839f379b39496ee0002caa",
+      "title": "Belgium confirms raids on houses linked to DR Congo president",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T16:49:17.000Z",
+      "description": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
+      "source": "BBC – World News",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "region": "International & World",
+      "country": "CD",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 65,
+      "titleJa": "ベルギー、コンゴ民主共和国大統領に関連する住宅を家宅捜索と確認",
+      "summary": "フェリックス・チセケディ大統領の親族9人が資金洗浄の疑いがかけられており、ベルギー当局が関係先の家宅捜索を行った。弁護側は容疑を否定。"
+    }
+  },
+  "IT": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "33aea21a10ef321965f44e9a3b4214ee",
+      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+      "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T19:32:53.000Z",
+      "description": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
+      "source": "BBC – World News",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "region": "International & World",
+      "country": "IT",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 50,
+      "titleJa": "レオナルド・ダ・ヴィンチの「最後の晩餐」鑑賞が容易になる一方、値上げへ",
+      "summary": "イタリアルネサンスの傑作を所蔵する美術館が、チケット価格を引き上げる一方で1日の入場者数を増やす方針を発表した。"
+    }
+  },
+  "ZA": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "d2733b43c6bf6ef014050beb3678353a",
+      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+      "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T11:32:52.000Z",
+      "description": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
+      "source": "BBC – World News",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "region": "International & World",
+      "country": "ZA",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 75,
+      "titleJa": "南アフリカ最高裁、同意に関する画期的な判決でレイプ法を違憲と判断",
+      "summary": "性暴力の生存者が正義から排除されていた法的抜け穴を塞ぐ、同意に関する歴史的な司法判断が下された。"
+    }
+  },
+  "RS": {
+    "count": 6,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "8f0df9dfcedfd24bedc90b7b4c11a524",
+      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-13T20:59:41.000Z",
+      "description": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+      "source": "BBC – Europe",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+      "region": "Europe",
+      "country": "RS",
+      "category": "Disaster",
+      "categoryJa": "災害",
+      "importanceScore": 85,
+      "titleJa": "セルビアの爆発事故、死者14人に増加　数千人が依然避難生活",
+      "summary": "バリチュで起きた爆発事故で死者は14人に増え、1,700人以上が負傷。原因は依然として不明のままです。"
+    }
+  },
+  "IN": {
+    "count": 5,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "1492d6f024f319b74494548a244443dc",
+      "title": "Hope and anguish as Indian miners remain trapped since Sunday",
+      "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T07:53:41.000Z",
+      "description": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
+      "source": "BBC – Asia",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
+      "region": "Asia",
+      "country": "IN",
+      "category": "Disaster",
+      "categoryJa": "災害",
+      "importanceScore": 80,
+      "titleJa": "日曜から閉じ込められたままのインド人鉱夫たち：希望と苦悩",
+      "summary": "西ベンガル州の炭鉱で日曜日に発生した爆発事故により、50人以上の鉱夫が地下に閉じ込められており、救助活動が続いている。（104文字）"
+    }
+  },
+  "IL": {
+    "count": 9,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "47beb4ec22809ffe6fab6634daf58808",
+      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T00:12:22.000Z",
+      "description": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
+      "source": "BBC – Middle East",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
+      "region": "Middle East",
+      "country": "IL",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 85,
+      "titleJa": "アイゼンコット氏がイスラエルの新首相に、国をどう変えるのか",
+      "summary": "元軍参謀総長であるアイゼンコット氏は、ベンジャミン・ネタニヤフ氏を失脚させるため、イスラエル史上最も多様な連立政権を率いることになった。"
+    }
+  },
+  "KR": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "82473b215502834967c40360c7e3ccdb",
+      "title": "South Korea introduces free native AI chatbots",
+      "url": "https://www.dw.com/en/south-korea-introduces-free-native-ai-chatbots/a-80227535?maca=en-rss-en-top-1022-rdf",
+      "published_at": "2026-12-15T11:09:00.000Z",
+      "description": "Three of the country's top AI firms have announced South Korea-based chatbots to counter the influence of US models. Roughly half of South Korea's 51 million residents have used generative artificial intelligence.",
+      "source": "DW – Top Stories",
+      "sourceUrl": "https://rss.dw.com/rdf/rss-en-top",
+      "region": "International & World",
+      "country": "KR",
+      "category": "Science",
+      "categoryJa": "科学",
+      "importanceScore": 60,
+      "titleJa": "韓国、無料の国産AIチャットボットを導入",
+      "summary": "韓国の主要AI企業3社が米国製モデルに対抗するため国産チャットボットを発表。国民の半数が生成AIを利用している。"
+    }
+  },
+  "RU": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "497622190796f507e25561f211bc7469",
+      "title": "Putin decree prompts state to seize funds from deceased Russians' bank accounts",
+      "url": "https://www.euronews.com/2026/12/15/putin-decree-prompts-state-to-seize-funds-from-deceased-russians-bank-accounts",
+      "published_at": "2026-12-15T19:38:19.000Z",
+      "description": "Russia has found a new way to funnel funds into its battered economy after five years of war by seizing unclaimed funds from accounts and deposits of deceased citizens.",
+      "source": "Euronews – World",
+      "sourceUrl": "https://www.euronews.com/rss",
+      "region": "International & World",
+      "country": "RU",
+      "category": "Economy",
+      "categoryJa": "経済",
+      "importanceScore": 75,
+      "titleJa": "プーチンの大統領令により、国家が死亡したロシア人の銀行口座から資金を押収へ",
+      "summary": "ロシア政府は、5年間の戦争で打撃を受けた経済を立て直すため、死亡した市民の口座にある未請求の資金を押収する新たな措置を導入した。"
+    }
+  },
+  "UZ": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "bf67dfd5f762597b95fa47a203ded065",
+      "title": "Uzbekistan proposes G20 partnership with emerging middle powers and new trade links to Europe ",
+      "url": "https://www.euronews.com/2026/12/15/uzbekistan-proposes-g20-partnership-with-emerging-middle-powers-and-new-trade-links-to-eur",
+      "published_at": "2026-12-15T18:27:18.000Z",
+      "description": "The Central Asian country is making its debut at the Miami summit at Donald Trump's invitation. President Shavkat Mirziyoyev also discussed critical raw materials and green energy projects with EU leaders.",
+      "source": "Euronews – World",
+      "sourceUrl": "https://www.euronews.com/rss",
+      "region": "International & World",
+      "country": "UZ",
+      "category": "Economy",
+      "categoryJa": "経済",
+      "importanceScore": 70,
+      "titleJa": "ウズベキスタン、G20での新興中堅国とのパートナーシップと欧州への新たな貿易路を提案",
+      "summary": "ウズベキスタンはマイアミでのG20サミットに初参加し、EU首脳らと重要鉱物やグリーンエネルギープロジェクトについて協議した。"
+    }
+  },
+  "AZ": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "54b3a24cd071c05500661a9527be0203",
+      "title": "Leaders sign historic Trump Route Accords Declaration to reinforce key Eurasian transit project  ",
+      "url": "https://www.euronews.com/2026/12/15/leaders-sign-historic-trump-route-accords-declaration-to-reinforce-key-eurasian-transit-pr",
+      "published_at": "2026-12-15T18:00:31.000Z",
+      "description": "The United States, Azerbaijan, Armenia, Kazakhstan, Uzbekistan and Turkey adopt a historic Declaration at the G20 Summit, advancing regional peace and trans-Eurasian transit connectivity, in major geopolitical shift.",
+      "source": "Euronews – World",
+      "sourceUrl": "https://www.euronews.com/rss",
+      "region": "International & World",
+      "country": "AZ",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 80,
+      "titleJa": "首脳陣、ユーラシアの交通網強化に向けた歴史的な「トランプ・ルート協定宣言」に署名",
+      "summary": "米国、アゼルバイジャン、アルメニア、カザフスタン、ウズベキスタン、トルコがG20で宣言に署名し、地域和平と交通接続性を推進する。"
+    }
+  },
+  "BR": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "d56fe7ccc5c58daa8ea40b8eb6f8ef8e",
+      "title": "'A loss for all of Brazil': Brazilians mourn Amazon activist Chief Raoni",
+      "url": "https://www.euronews.com/video/2026/12/15/a-loss-for-all-of-brazil-brazilians-mourn-amazon-activist-chief-raoni",
+      "published_at": "2026-12-15T17:36:28.000Z",
+      "description": "Brazilians have paid tribute to Indigenous leader and Amazon conservation activist Chief Raoni, who died aged 94. Residents in Brasília described his death as a loss for the country's cultural heritage and Indigenous communities.",
+      "source": "Euronews – World",
+      "sourceUrl": "https://www.euronews.com/rss",
+      "region": "International & World",
+      "country": "BR",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 65,
+      "titleJa": "「ブラジル全土の損失」：アマゾンの先住民族活動家ラオニ酋長の死去を悼むブラジル国民",
+      "summary": "アマゾンの保全活動に尽力し94歳で亡くなったラオニ酋長に対し、ブラジル国内で追悼の声が相次ぎ、文化遺産の大きな損失と惜しまれている。"
+    }
+  },
+  "EU": {
+    "count": 6,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "2eda4a4bb5ae17ac9ead045217412172",
+      "title": "Europe Tonight: European leaders confront Putin at G20 as Kallas seeks Israel reset",
+      "url": "https://www.euronews.com/2026/12/15/europe-tonight-european-leaders-confront-putin-at-g20-as-kallas-seeks-israel-reset",
+      "published_at": "2026-12-15T17:01:28.000Z",
+      "description": "European leaders confronted Vladimir Putin over Ukraine during a tense G20 video link in Miami, while the EU’s Kaja Kallas visited Jerusalem to reset ties with Israel’s new government. Meanwhile, MEPs in Brussels voted to reverse the bloc’s planned 2035 ban on new combustion engine cars.",
+      "source": "Euronews – World",
+      "sourceUrl": "https://www.euronews.com/rss",
+      "region": "International & World",
+      "country": "EU",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 82,
+      "titleJa": "今夜の欧州：欧州首脳がG20でプーチン氏と対峙、カラス氏はイスラエルとの関係立て直し図る",
+      "summary": "マイアミでのG20で欧州首脳がプーチン氏を批判した一方、EUのカラス氏はイスラエルを訪問し、エンジン車禁止令の撤回なども議論された。"
+    }
+  },
+  "GB": {
+    "count": 5,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "b94d2a5658b8848be114d7d0ea50e74c",
+      "title": "Beijing to Balmoral: Is UK entering a new era with China?",
+      "url": "https://www.bbc.co.uk/news/articles/cje396zeqydeo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T06:10:48.000Z",
+      "description": "Burnham's first meeting with Xi seemed to signal that Britain is ready for a more predictable relationship with Beijing, writes the BBC's Laura Bicker.",
+      "source": "BBC – Asia",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
+      "region": "Asia",
+      "country": "GB",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 75,
+      "titleJa": "北京からバルモラルへ：イギリスは中国との新しい時代に入るのか？",
+      "summary": "バーナムと習近平の初会談は、英国が北京との間でより予測可能な関係を築く準備ができていることを示唆している。（109文字）"
+    }
+  },
+  "FR": {
+    "count": 2,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "2d29ebc9ab417d93d051311e9e9109d2",
+      "title": "'We've lived the same stories,' Gisèle Pelicot tells Joanne Young as they meet for the first time",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkgv6787k1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-14T18:03:33.000Z",
+      "description": "The two women, brought together in Paris by BBC Newsnight, discuss why they spoke out after being drugged and abused by their husbands without their knowledge.",
+      "source": "BBC – Europe",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+      "region": "Europe",
+      "country": "FR",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 75,
+      "titleJa": "「私たちは同じ物語を生きてきた」ジゼル・ペリコ氏がジョアンヌ・ヤング氏と初対面",
+      "summary": "夫から薬物を盛られ虐待された被害を告発した二人の女性がパリで初めて対面し、声を上げた理由を語り合いました。"
+    }
+  },
+  "PS": {
+    "count": 2,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "643d33767eb1ea973353ecbe8514d773",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-12T12:44:39.000Z",
+      "description": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "source": "BBC – Middle East",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
+      "region": "Middle East",
+      "country": "PS",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 80,
+      "titleJa": "ガザの医師、イスラエルの空爆で死亡した母親から胎児を救出",
+      "summary": "イスラエルのガディ・アイゼンコット新首相の誕生で慎重な楽観ムードが漂う中、激しい空爆による犠牲者が出る悲劇が伝えられている。"
+    }
+  },
+  "HT": {
+    "count": 1,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "fcbbb5d48df4417354b61afa6c04c77e",
+      "title": "UN rights chief decries death toll of nearly 300 in Haiti anti-gang drive",
+      "url": "https://www.aljazeera.com/news/2026/12/15/un-rights-chief-decries-death-toll-of-nearly-300-in-haiti-anti-gang-drive?traffic_source=rss",
+      "published_at": "2026-12-15T16:54:51.000Z",
+      "description": "Anti-gang forces, including Salvadoran troops, may be failing to respect international human rights law: UN official.",
+      "source": "Al Jazeera – All",
+      "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
+      "region": "Middle East",
+      "country": "HT",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 70,
+      "titleJa": "ハイチの反ギャング作戦で死者約300人に、国連人権高等弁務官が懸念表明",
+      "summary": "エルサルバドル軍を含む反ギャング部隊が国際人権法を遵守していない可能性があると、国連高官が非難した。"
+    }
+  },
+  "CA": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "1d22030b1af0e06bb8a05c8880d8e529",
+      "title": "Canada, Brazil announce launch of bilateral free trade deal negotiations",
+      "url": "https://www.aljazeera.com/news/2026/12/15/canada-announces-free-trade-deal-negotiations-with-brazil?traffic_source=rss",
+      "published_at": "2026-12-15T16:43:49.000Z",
+      "description": "Canada, Mexico and Brazil also launch new cooperation framework, as regional powers seek to diversify from US.",
+      "source": "Al Jazeera – All",
+      "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
+      "region": "Middle East",
+      "country": "CA",
+      "category": "Economy",
+      "categoryJa": "経済",
+      "importanceScore": 65,
+      "titleJa": "カナダとブラジル、二国間自由貿易協定の交渉開始を発表",
+      "summary": "地域大国が米国への依存脱却を図る中、カナダ、メキシコ、ブラジルが新たな協力枠組みも立ち上げた。"
+    }
+  },
+  "UG": {
+    "count": 2,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "ba2c8f0126c9bb536451122194005eaf",
+      "title": "Ugandan fishing communities wait for accountability over a conservation project that led to violence and killings",
+      "url": "https://globalvoices.org/2026/12/02/ugandan-fishing-communities-wait-for-accountability-over-a-conservation-project-that-led-to-violence-and-killings",
+      "published_at": "2026-12-02T23:18:24.000Z",
+      "description": "The LEAF II project had failed to protect the very people it was supposed to benefit. Three years on, affected communities are still waiting for justice.",
+      "source": "Global Voices – Africa (Sub-Saharan)",
+      "sourceUrl": "https://globalvoices.org/-/world/sub-saharan-africa/feed/",
+      "region": "Africa",
+      "country": "UG",
+      "category": "Environment",
+      "categoryJa": "環境",
+      "importanceScore": 70,
+      "titleJa": "暴力と殺人を引き起こした保全プロジェクト、責任追及を待つウガンダの漁業コミュニティ",
+      "summary": "利益をもたらすはずだったLEAF IIプロジェクトの失敗により被害を受けたウガンダのコミュニティ住民が、3年を経てもなお正義と説明責任の実現を求めて待ち続けている。"
+    }
+  },
+  "ZM": {
+    "count": 2,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "51dd5f539618c25baa9e5a0187438732",
+      "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
+      "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-14T17:53:53.000Z",
+      "description": "Opposition arrests and tensions with the Catholic Church fuel fears for Zambia's democratic future.",
+      "source": "BBC – Africa",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+      "region": "Africa",
+      "country": "ZM",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 70,
+      "titleJa": "ザンビア大統領は民主主義の寵児から「冷酷な独裁者」へ変貌したのか",
+      "summary": "野党の相次ぐ逮捕やカトリック教会との緊張関係により、ザンビアの民主主義の将来に対する懸念が高まっています。"
+    }
+  },
+  "MA": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "bbec7996243ce7e192f6d379d71a2645",
+      "title": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
+      "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-14T22:17:46.000Z",
+      "description": "King Mohammed VI expresses hope that the new Israeli PM, who has Moroccan Jewish roots, would mend ties with the Arab world.",
+      "source": "BBC – Africa",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+      "region": "Africa",
+      "country": "MA",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 75,
+      "titleJa": "モロッコ、イスラエルへの初代大使を任命",
+      "summary": "モロッコの国王モハメッド6世は、イスラエルとの関係修復を期待し、同国への初代大使を任命しました。"
+    }
+  },
+  "NG": {
+    "count": 5,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "17136b5b2d2a16c00f3195baebb0caa9",
+      "title": "Nigeria immigration system breach - could your identity be at risk?",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4erev2rxo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-13T05:33:03.000Z",
+      "description": "The breach has prompted concern among Nigerians and some previous visitors to the country.",
+      "source": "BBC – Africa",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+      "region": "Africa",
+      "country": "NG",
+      "category": "Economy",
+      "categoryJa": "経済",
+      "importanceScore": 65,
+      "titleJa": "ナイジェリアの入国管理システムで情報流出、個人情報の危険は",
+      "summary": "ナイジェリアの移民システムでセキュリティ侵害が発生し、国民や過去の訪問者の間で個人情報流出への懸念が広がっています。"
+    }
+  },
+  "ER": {
+    "count": 1,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "94e65916d854b7a35176d2c1017692c7",
+      "title": "Eritreans flee to the mountains as military call-up intensifies",
+      "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T18:56:18.000Z",
+      "description": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+      "source": "BBC – Africa",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+      "region": "Africa",
+      "country": "ER",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 75,
+      "titleJa": "エリトリア、軍の召集強化で人々が山岳地帯へ逃避",
+      "summary": "エリトリア当局が中高年や学齢期の若者を対象に軍の強制召集を急速に強化しており、多くの人々が山岳地帯へ逃れる事態となっています。"
+    }
+  },
+  "ET": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "79c3f82c51e9e0c4606056cf40cbd8b6",
+      "title": "CPHIA 2026: Budgets ultimately determine African health sovereignty",
+      "url": "https://globalvoices.org/2026/12/10/cphia-2026-budgets-ultimately-determine-african-health-sovereignty",
+      "published_at": "2026-12-10T08:29:59.000Z",
+      "description": "CPHIA 2026, held in Addis Ababa from November 23–27 2026, delivered a clear message: Health sovereignty cannot be declared; it must be budgeted.",
+      "source": "Global Voices – Africa (Sub-Saharan)",
+      "sourceUrl": "https://globalvoices.org/-/world/sub-saharan-africa/feed/",
+      "region": "Africa",
+      "country": "ET",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 60,
+      "titleJa": "CPHIA 2026：アフリカの健康主権は最終的に予算にかかっている",
+      "summary": "アディスアベバで開催されたCPHIA 2026では、アフリカの健康主権を確立するためには宣言だけでなく具体的な予算措置が不可欠であるとのメッセージが発信された。"
+    }
+  },
+  "CN": {
+    "count": 2,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "19dc27642e22e943ec295ce87fd730db",
+      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-14T15:03:43.000Z",
+      "description": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+      "source": "BBC – Asia",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
+      "region": "Asia",
+      "country": "CN",
+      "category": "Disaster",
+      "categoryJa": "災害",
+      "importanceScore": 85,
+      "titleJa": "中国で地震により61人死亡、極寒の中で生存者の捜索続く",
+      "summary": "甘粛省で発生した地震により建物や家屋が倒壊し、数十人が閉じ込められているとみられる中、救助活動が続けられている。（99文字）"
+    }
+  },
+  "GH": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "9c5b3f85725757649c23239e65ce388d",
+      "title": "Q&A: Meet Jemima Antwi , Twi Language Activist",
+      "url": "https://globalvoices.org/2026/12/06/qa-meet-jemima-antwi-twi-language-activist",
+      "published_at": "2026-12-06T18:16:36.000Z",
+      "description": "Jemima Antwi, a Ghanaian Asante woman and advocate for African languages and cultural heritage, shares her journey promoting Twi through digital platforms.",
+      "source": "Global Voices – Africa (Sub-Saharan)",
+      "sourceUrl": "https://globalvoices.org/-/world/sub-saharan-africa/feed/",
+      "region": "Africa",
+      "country": "GH",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 40,
+      "titleJa": "Q&A：トウィ語の言語活動家ジェミマ・アンツイ氏に聞く",
+      "summary": "ガーナのアシャンティ族出身で、デジタルプラットフォームを活用してアフリカの言語や文化遺産であるトウィ語の普及に取り組むジェミマ・アンツイ氏の活動に迫る。"
+    }
+  },
+  "SN": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "568f8fd58b0c18360fb120b763fb9700",
+      "title": "Justice reforms advance in courts, but stall at the top in Senegal",
+      "url": "https://globalvoices.org/2026/11/29/justice-reforms-advance-in-courts-but-stall-at-the-top-in-senegal",
+      "published_at": "2026-11-29T08:44:02.000Z",
+      "description": "Two and a half years after Bassirou Diomaye Faye took power in Senegal, judicial reforms have come to a standstill at the highest levels of government.",
+      "source": "Global Voices – Africa (Sub-Saharan)",
+      "sourceUrl": "https://globalvoices.org/-/world/sub-saharan-africa/feed/",
+      "region": "Africa",
+      "country": "SN",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 55,
+      "titleJa": "セネガル：司法改革は下級審で進むも、最高レベルで停滞",
+      "summary": "ファイェ政権の発足から2年半が経過したセネガルにおいて、司法改革の取り組みが政府の最高中枢で停滞している現状について報じている。"
+    }
+  },
+  "TZ": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "7c14438250b59142e97fc5b250c95f66",
+      "title": "Who speaks for the voiceless in Tanzania?",
+      "url": "https://globalvoices.org/2026/11/27/who-speaks-for-the-voiceless-in-tanzania",
+      "published_at": "2026-11-27T07:54:18.000Z",
+      "description": "\"The law guarantees freedom of expression, but people who criticize the government face arrest, intimidation, and, in some cases, alleged abduction.\"",
+      "source": "Global Voices – Africa (Sub-Saharan)",
+      "sourceUrl": "https://globalvoices.org/-/world/sub-saharan-africa/feed/",
+      "region": "Africa",
+      "country": "TZ",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 65,
+      "titleJa": "タンザニアで声なき人々の代弁者は誰なのか",
+      "summary": "法律で表現の自由が保障されているはずのタンザニアにおいて、政府を批判する人々が逮捕や脅迫、さらには拉致疑惑に直面している現状を浮き彫りにする。"
+    }
+  },
+  "NE": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "a1412b73e7bc63a07ddc5b7b99787800",
+      "title": "Nigerien women lose their rights before ever reaching a courtroom",
+      "url": "https://globalvoices.org/2026/11/23/nigerien-women-lose-their-rights-before-ever-reaching-a-courtroom",
+      "published_at": "2026-11-23T06:45:21.000Z",
+      "description": "Long before reaching any courtroom, women face barriers not only within their families and communities, but also in the resolution of disputes, often over land, inheritance, and child custody.",
+      "source": "Global Voices – Africa (Sub-Saharan)",
+      "sourceUrl": "https://globalvoices.org/-/world/sub-saharan-africa/feed/",
+      "region": "Africa",
+      "country": "NE",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 55,
+      "titleJa": "ニジェールの女性たち、法廷にたどり着く前に権利を奪われる",
+      "summary": "ニジェールの女性は、土地や相続、親権を巡る紛争の解決において、家族や地域社会、そして法廷に至るまでのあらゆる段階で障壁に直面している。"
+    }
+  },
+  "CM": {
+    "count": 1,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "5cfaed8a1ca21ebf6a4072076f7995b1",
+      "title": "Growing up displaced in Cameroon after ten years of conflict",
+      "url": "https://globalvoices.org/2026/11/21/growing-up-displaced-in-cameroon-after-ten-years-of-conflict",
+      "published_at": "2026-11-21T18:02:14.000Z",
+      "description": "In Buea, children displaced by Cameroon’s armed Anglophone conflict are balancing school with market trading to help their families survive, while years of displacement have interrupted their education, relationships, aspirations.",
+      "source": "Global Voices – Africa (Sub-Saharan)",
+      "sourceUrl": "https://globalvoices.org/-/world/sub-saharan-africa/feed/",
+      "region": "Africa",
+      "country": "CM",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 65,
+      "titleJa": "10年に及ぶ紛争後、カメルーンで避難民として成長する子供たち",
+      "summary": "カメルーンの英語圏紛争により家を追われた子どもたちが、家族の生計を支えるために学校と市場での商売を両立させながら、教育や将来の夢を奪われている。"
+    }
+  },
+  "CO": {
+    "count": 1,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "ca1b9c2b5b4eebbe7e6cce8e1112f228",
+      "title": "At least 13 killed in armed attack in Colombia, president says",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-14T18:16:02.000Z",
+      "description": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
+      "source": "BBC – Latin America & Caribbean",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
+      "region": "Latin America",
+      "country": "CO",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 75,
+      "titleJa": "コロンビアで武装襲撃により少なくとも13人が死亡、大統領が発表",
+      "summary": "コロンビアで武装集団による銃撃事件が発生し、少なくとも13人が死亡しました。国内で相次ぐ暴力事件の最新のものです。"
+    }
+  },
+  "CU": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "35908c05da647173422f45de2d6df652",
+      "title": "Cubans' mental health at breaking point as US blockade bites",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T06:03:06.000Z",
+      "description": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
+      "source": "BBC – Latin America & Caribbean",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
+      "region": "Latin America",
+      "country": "CU",
+      "category": "Economy",
+      "categoryJa": "経済",
+      "importanceScore": 70,
+      "titleJa": "米国の経済封鎖によりキューバ人のメンタルヘルスが限界に",
+      "summary": "米国の対キューバ「最大圧力」政策が深刻なエネルギー危機を悪化させ、国民の精神的健康を極限まで追い詰めています。"
+    }
+  },
+  "EC": {
+    "count": 2,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "021ae3d821780e8b367bcef361ef89d6",
+      "title": "Ecuadorian youth unite against neoliberal models and state violence",
+      "url": "https://globalvoices.org/2026/11/12/ecuadorian-youth-unite-against-neoliberal-models-and-state-violence",
+      "published_at": "2026-11-12T14:00:33.000Z",
+      "description": "Thousands of Ecuadorian students have taken to the streets to reject President Noboa’s temporary job plans, demanding permanent solutions for public healthcare, education funding, and rising insecurity.",
+      "source": "Global Voices – Americas",
+      "sourceUrl": "https://globalvoices.org/-/world/americas/feed/",
+      "region": "Latin America",
+      "country": "EC",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 75,
+      "titleJa": "新自由主義モデルと国家の暴力に立ち向かうエクアドルの若者たち",
+      "summary": "エクアドルの学生数千人が、暫定雇用計画に反対し、公衆衛生や教育の充実、治安改善を求めて大規模なデモ行進を行いました。"
+    }
+  },
+  "MX": {
+    "count": 2,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "92b74a62731f8cf0d5f66660bba96010",
+      "title": "Militarised and fractured: 20 years of Mexico's drug war",
+      "url": "https://www.bbc.co.uk/news/articles/ck4gn8yd39qpo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-10T00:27:48.000Z",
+      "description": "Joint Operation Michoacán was meant to crush Mexico’s violent organised crime gangs - but two decades later, the killings continue.",
+      "source": "BBC – Latin America & Caribbean",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
+      "region": "Latin America",
+      "country": "MX",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 70,
+      "titleJa": "軍事化と分裂：メキシコの麻薬戦争20年",
+      "summary": "組織犯罪壊滅を目指した合同作戦から20年が経過した現在も、メキシコでは依然として殺害事件が続いています。"
+    }
+  },
+  "PE": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "6bc7dd0e7a13473ec8d080503ab2f23d",
+      "title": "The Peruvian city that has embraced Pope Leo as one of its own",
+      "url": "https://www.bbc.co.uk/news/articles/cwg7l8n7dx5mo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-13T18:34:45.000Z",
+      "description": "Pope Leo XIV is in Peru as part of his Latin America tour, just weeks after having surgery for lung cancer.",
+      "source": "BBC – Latin America & Caribbean",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
+      "region": "Latin America",
+      "country": "PE",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 55,
+      "titleJa": "ローマ教皇レオを温かく迎えたペルーの都市",
+      "summary": "肺がんの手術から数週間後、ラテンアメリカを巡訪中のローマ教皇レオ14世がペルーを訪問し、現地で歓迎されています。"
+    }
+  },
+  "SD": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "941d70513cb101f95441e250a840307b",
+      "title": "Vinícius Jr sends message to Sudan boy who received prosthetic legs after BBC report sparks appeal",
+      "url": "https://www.bbc.co.uk/news/articles/cqm26mmpp2p1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-11T00:19:42.000Z",
+      "description": "Double amputee Zaher told the BBC last year about his favourite footballer and a dream of being able to walk again.",
+      "source": "BBC – Latin America & Caribbean",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
+      "region": "Latin America",
+      "country": "SD",
+      "category": "Sports",
+      "categoryJa": "スポーツ",
+      "importanceScore": 60,
+      "titleJa": "ヴィニシウス選手、BBCの報道をきっかけに義足を受け取ったスーダンの少年へメッセージ",
+      "summary": "両脚を切断したスーダンの少年ザヘル君に、憧れのサッカー選手であるヴィニシウスから温かいメッセージが送られました。"
+    }
+  },
+  "BO": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "338198a0a5fc5a2cf02abfa8ef5ec5d4",
+      "title": "How corporate control of seeds threatens farmers’ autonomy in Bolivia",
+      "url": "https://globalvoices.org/2026/12/14/how-corporate-control-of-seeds-threatens-farmers-autonomy-in-bolivia",
+      "published_at": "2026-12-14T06:00:48.000Z",
+      "description": "Highlighting the difficulties rural and Indigenous communities face in preserving their crops, researcher Georgina Catacora Vargas challenges the power of the seed industry and the promises of industrial agriculture.",
+      "source": "Global Voices – Americas",
+      "sourceUrl": "https://globalvoices.org/-/world/americas/feed/",
+      "region": "Latin America",
+      "country": "BO",
+      "category": "Economy",
+      "categoryJa": "経済",
+      "importanceScore": 65,
+      "titleJa": "ボリビアの農家における企業の種子支配と自律性の危機",
+      "summary": "ボリビアの農村や先住民族が直面する作物の保全の困難さを浮き彫りにし、研究者が種子産業の権力と慣行的な農業の約束に異議を唱えています。"
+    }
+  },
+  "PY": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "b0ece50f41e5f1b90961a443e2946778",
+      "title": "How Ueno Bank’s collapse triggered the downfall of Paraguay’s Peña government",
+      "url": "https://globalvoices.org/2026/12/10/how-ueno-banks-collapse-triggered-the-downfall-of-paraguays-pena-government",
+      "published_at": "2026-12-10T16:30:46.000Z",
+      "description": "Millions of Paraguayans face financial ruin as Ueno Bank’s sudden collapse traps USD 358 million in retirement reserves, triggering mass protests and criminal investigations.",
+      "source": "Global Voices – Americas",
+      "sourceUrl": "https://globalvoices.org/-/world/americas/feed/",
+      "region": "Latin America",
+      "country": "PY",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 85,
+      "titleJa": "ウエノ銀行の崩壊がパラグアイのペーニャ政権失脚を引き起こした理由",
+      "summary": "ウエノ銀行の突然の破綻により巨額の年金資金が凍結され、大規模な抗議活動と刑事捜査に発展、ペーニャ政権を揺るがしています。"
+    }
+  },
+  "VE": {
+    "count": 3,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "e201a56f56005a2b422e27a8d2c57ea7",
+      "title": "Venezuela welcomes opposition leader María Corina Machado home",
+      "url": "https://globalvoices.org/2026/11/06/venezuela-welcomes-opposition-leader-maria-corina-machado-home",
+      "published_at": "2026-11-06T06:00:36.000Z",
+      "description": "Venezuela’s Nobel laureate María Corina Machado returned to Caracas in a massive celebration after months in hiding and exile, sparking deep hope and sharp questions about the country’s political future.",
+      "source": "Global Voices – Americas",
+      "sourceUrl": "https://globalvoices.org/-/world/americas/feed/",
+      "region": "Latin America",
+      "country": "VE",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 90,
+      "titleJa": "ベネズエラ、野党指導者マリア・コリナ・マチャドの帰国を歓迎",
+      "summary": "隠れ家生活と亡命を経てマリア・コリナ・マチャド氏がカラカスに帰還し、国民の間で政治的未来への大きな希望と議論を生んでいます。"
+    }
+  },
+  "DO": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "86097465028ae4632b2bc315a0f3d3c9",
+      "title": "Beyond the beaches: The Dominican Republic and the global debate over deep-sea mining",
+      "url": "https://globalvoices.org/2026/11/08/beyond-the-beaches-the-dominican-republic-and-the-global-debate-over-deep-sea-mining",
+      "published_at": "2026-11-08T14:12:02.000Z",
+      "description": "The DR wanted science to keep advancing and the International Seabed Authority to finish building the regulatory framework that the UN Convention had mandated it to develop.",
+      "source": "Global Voices – Americas",
+      "sourceUrl": "https://globalvoices.org/-/world/americas/feed/",
+      "region": "Latin America",
+      "country": "DO",
+      "category": "Environment",
+      "categoryJa": "環境",
+      "importanceScore": 65,
+      "titleJa": "ビーチの向こう側：深海採掘をめぐるドミニカ共和国と国際的な議論",
+      "summary": "国連条約が定めた規制枠組みの策定に向け、ドミニカ共和国は国際海底機構による科学的かつ着実な議論の進展を求めています。"
+    }
+  },
+  "MY": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "93bb365958f4b0f7b50afd541d52a9cf",
+      "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
+      "url": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-14T23:08:01.000Z",
+      "description": "Aapple Wong is suing the boy, his parents, school officials and the Malaysian government.",
+      "source": "BBC – Asia",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
+      "region": "Asia",
+      "country": "MY",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 65,
+      "titleJa": "少女を殺害した少年が無罪に、母親が少年側とマレーシア政府を提訴",
+      "summary": "精神障害を理由に無罪となった少年による少女殺害事件をめぐり、被害者の母親が少年やその両親、学校、マレーシア政府を相手取り訴訟を起こした。（114文字）"
+    }
+  },
+  "JP": {
+    "count": 2,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "663b6815d349e3dc3f0a4baebc7e445c",
+      "title": "Japan crime boss sentenced to death for directing 'Luffy' robberies while detained",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2xzx1lx9ro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T02:53:11.000Z",
+      "description": "Yuki Watanabe directed the robberies from behind bars in the Philippines, one of which left a 90-year-old woman dead.",
+      "source": "BBC – Asia",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
+      "region": "Asia",
+      "country": "JP",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 80,
+      "titleJa": "「ルフィ」強盗事件を指示した日本の暴力団幹部に死刑判決",
+      "summary": "フィリピンの拘禁施設から「ルフィ」と称して一連の強盗事件を指示し、90歳の女性を死に追いやった渡辺優樹被告に死刑判決が下された。（108文字）"
+    }
+  },
+  "NO": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "1c195fd8b73f8eb5fb2cbdf2ffe48d2a",
+      "title": "Norway commits NOK 20 million to promote safe trade, food security in developing countries",
+      "url": "https://www.wto.org/english/news_e/news26_e/pres_14dec26_585_e.htm",
+      "published_at": "2026-12-14T00:00:00.000Z",
+      "description": "Norway is committing NOK 20 million (approximately CHF 1.7 million) to the Standards and Trade Development Facility (STDF) for the period 2026-2030 through the Norwegian Agency for Development Cooperation (Norad). The multi-year funding will help developing and least-developed countries strengthen their food safety and animal and plant health systems, so that small-scale producers can reach new markets, consumers can count on safe food, and trade can contribute to food security and sustainable development.",
+      "source": "WTO – Latest News",
+      "sourceUrl": "http://www.wto.org/library/rss/latest_news_e.xml",
+      "region": "International Organizations",
+      "country": "NO",
+      "category": "Economy",
+      "categoryJa": "経済",
+      "importanceScore": 45,
+      "titleJa": "ノルウェー、途上国の安全な貿易と食料安全保障の促進に2000万ノルウェークローネを拠出",
+      "summary": "ノルウェーは、途上国の食品安全性や動植物衛生システムの強化を支援するため、2026年から2030年にかけ基準貿易開発ファシリティ（STDF）に2000万ノルウェークローネを拠出すると発表した。"
+    }
+  },
+  "CH": {
+    "count": 7,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "3a36ec36234cc5d15b186720ad3e4c1f",
+      "title": "Members address WTO reform, ongoing negotiations at year-end General Council",
+      "url": "https://www.wto.org/english/news_e/news26_e/gc_11dec26_586_e.htm",
+      "published_at": "2026-12-11T00:00:00.000Z",
+      "description": "WTO members reviewed progress on WTO reform and ongoing negotiations at the final General Council meeting of 2026, held on 11 and 14-15 December. Members broadly supported moving towards more focused, results-oriented reform discussions in 2027, while acknowledging differences over priorities and approaches. The meeting also addressed dispute settlement reform, preparations for the 15th Ministerial Conference (MC15) and a proposal to incorporate the Investment Facilitation for Development Agreement into the WTO legal framework.",
+      "source": "WTO – Latest News",
+      "sourceUrl": "http://www.wto.org/library/rss/latest_news_e.xml",
+      "region": "International Organizations",
+      "country": "CH",
+      "category": "Economy",
+      "categoryJa": "経済",
+      "importanceScore": 60,
+      "titleJa": "WTO加盟国、年末の一般理事会で改革や継続中の交渉について協議",
+      "summary": "WTO加盟国は2026年最後の一般理事会を開催し、組織改革や紛争解決制度の修正、第15回閣僚会議（MC15）に向けた準備などについて進捗状況を確認し協議を行った。"
+    }
+  }
+}
