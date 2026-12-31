@@ -1,0 +1,842 @@
+{
+  "IN": {
+    "count": 4,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "f1ab0737d2bb81e90b776adbbf1eeac4",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T17:53:40.000Z",
+      "description": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+      "source": "BBC – World News",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "region": "International & World",
+      "country": "IN",
+      "category": "Disaster",
+      "categoryJa": "災害",
+      "importanceScore": 85,
+      "titleJa": "カシミールで雪崩、村が埋もり31人以上死亡、数十人行方不明",
+      "summary": "カシミールの人里離れた渓谷で大規模な雪崩が発生し、少なくとも31人が死亡、数十人が行方不明となった。現在も懸命の捜索・救助活動が続けられている。"
+    }
+  },
+  "IR": {
+    "count": 4,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "5a0cc0706f8228929303af594e4983c3",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T12:33:17.000Z",
+      "description": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "source": "BBC – World News",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "region": "International & World",
+      "country": "IR",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 90,
+      "titleJa": "イランが「準備完了」と警告、トランプ米大統領は大規模攻撃を検討か",
+      "summary": "トランプ米大統領が大規模な戦闘作戦の再開を協議したとの報道を受け、原油価格が6%以上急騰。イラン側はこれに強く反発し、緊張が高まっている。"
+    }
+  },
+  "UA": {
+    "count": 3,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "55aab9096a0e610358a4d2e033f2ffd0",
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T20:15:31.000Z",
+      "description": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.\n\nThe mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy and injured two other people. Ukrainian military officials said on Thursday evening that three people had been killed and 11 injured since the ceasefire went into effect.",
+      "source": "BBC – World News",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "region": "International & World",
+      "country": "UA",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 88,
+      "titleJa": "ロシアとウクライナが多数の捕虜を交換、新年停戦が発効中",
+      "summary": "新年を祝う48時間の停戦が続く中、ロシアとウクライナの間で大規模な捕虜交換が行われた。双方から違反の主張や死傷者の報告も出ているが、停戦はおおむね維持されている。"
+    }
+  },
+  "CU": {
+    "count": 9,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "cb995c8345f25f43d744ba3fb50d9dd3",
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T21:12:28.000Z",
+      "description": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+      "source": "BBC – Latin America & Caribbean",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
+      "region": "Latin America",
+      "country": "CU",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 85,
+      "titleJa": "キューバ人、BBCに語る：生活向上を望むが米国の空爆が役立つか疑問",
+      "summary": "米国のキューバ空爆を受け、ハバナの住民の間では今後の生活や安全に対する不安と疑問が広がっている。"
+    }
+  },
+  "US": {
+    "count": 11,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "998c455c60129642ebc7495729e9fab0",
+      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T07:34:28.000Z",
+      "description": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
+      "source": "BBC – Latin America & Caribbean",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
+      "region": "Latin America",
+      "country": "US",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 90,
+      "titleJa": "トランプ氏、空爆後にキューバと「毎日協議している」と発言",
+      "summary": "米国のキューバ空爆に対し、国連事務総長が「国際法違反」と非難するなど国際的な批判が集まる中での発言。"
+    }
+  },
+  "TR": {
+    "count": 2,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "a7e763740a6818ff617ac6f4235b4a30",
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T19:03:59.000Z",
+      "description": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "source": "BBC – Middle East",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
+      "region": "Middle East",
+      "country": "TR",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 82,
+      "titleJa": "トルコ、イスラエルの暗殺を恐れハマス指導者を保護下へ パレスチナ当局者",
+      "summary": "トルコ当局が、イスラエルによる指導者暗殺計画を示す秘密メッセージを察知し、ハマスの幹部に伝えて保護していたとパレスチナ当局者がBBCに明かした。"
+    }
+  },
+  "SD": {
+    "count": 2,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "6ffe06b511cc796b756d6a7951ca9274",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T10:52:37.000Z",
+      "description": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "source": "BBC – World News",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "region": "International & World",
+      "country": "SD",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 85,
+      "titleJa": "スーダンのホテルへのドローン攻撃でアルジャジーラのカメラマンが死亡",
+      "summary": "スーダンのゲダレフ市にあるホテルがドローン攻撃を受け、アルジャジーラのカメラマンであるアル・タイエブ・ハサン氏が死亡した。市内では複数の爆発が報告されている。"
+    }
+  },
+  "AU": {
+    "count": 5,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "372dd1287151054f042b6afe6f0dd286",
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T01:52:39.000Z",
+      "description": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "source": "BBC – World News",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "region": "International & World",
+      "country": "AU",
+      "category": "Economy",
+      "categoryJa": "経済",
+      "importanceScore": 78,
+      "titleJa": "豪スーパー大手ウールワース、サイバー攻撃による被害額が約6.47億ドルに",
+      "summary": "ハッカーによるシステム不正アクセスを受け、オーストラリアのスーパーマーケット大手ウールワースが今月初めにウェブサイトを一時閉鎖し、巨額の損失を被った。"
+    }
+  },
+  "PK": {
+    "count": 3,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "ca7916b7935421a0ab3ad510e7a9581c",
+      "title": "Pakistan: Dozens killed as Baloch rebels target army post",
+      "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-top-1022-rdf",
+      "published_at": "2026-12-31T21:01:00.000Z",
+      "description": "Pakistan's military said 45 militants and 23 soldiers were killed in two separate ‌clashes ⁠in Balochistan and another province on the border with Afghanistan.",
+      "source": "DW – Top Stories",
+      "sourceUrl": "https://rss.dw.com/rdf/rss-en-top",
+      "region": "International & World",
+      "country": "PK",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 85,
+      "titleJa": "パキスタン：バローチ武装勢力との衝突で兵士や武装勢力ら多数死亡",
+      "summary": "パキスタンのバローチスタン州などで軍と武装勢力の衝突が発生し、兵士23人手と武装勢力45人が死亡した。アフガニスタン国境付近での戦闘が激化している。"
+    }
+  },
+  "DE": {
+    "count": 2,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "f4cca73c7731962f609e37639e24cd18",
+      "title": "Germany news: Revelers and police prep for NYE celebrations",
+      "url": "https://www.dw.com/en/germany-news-revelers-and-police-prep-for-nye-celebrations/live-80324353?maca=en-rss-en-top-1022-rdf",
+      "published_at": "2026-12-31T10:48:00.000Z",
+      "description": "As millions are expected to party into the new year, German police are wary of potential sporadic violence and are increasing their presence in cities. In Essen, a rare set of triplets was born. Follow DW for more.",
+      "source": "DW – Top Stories",
+      "sourceUrl": "https://rss.dw.com/rdf/rss-en-top",
+      "region": "International & World",
+      "country": "DE",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 45,
+      "titleJa": "ドイツニュース：大晦日の祝祭に向け、警備と祝賀ムードが最高潮に",
+      "summary": "新年を迎える大規模な祝祭を前に、ドイツ警察は偶発的な暴力を警戒して都市部の警戒を強化。エッセンでは珍しい三つ子が誕生するおめでたいニュースもあった。"
+    }
+  },
+  "HU": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "e3c31d5510d3b733f2b450c1b557c13c",
+      "title": "Hungary: Man shoots dead 9-year-old Roma girl",
+      "url": "https://www.dw.com/en/hungary-man-shoots-dead-9-year-old-roma-girl/a-80326055?maca=en-rss-en-top-1022-rdf",
+      "published_at": "2026-12-31T13:45:00.000Z",
+      "description": "A man suspected of posting racist threats on social media shot and killed a 9-year-old Roma girl in western Hungary. Prime Minister Peter Magyar has described the ‌attack as \"incomprehensible.\"",
+      "source": "DW – Top Stories",
+      "sourceUrl": "https://rss.dw.com/rdf/rss-en-top",
+      "region": "International & World",
+      "country": "HU",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 70,
+      "titleJa": "ハンガリー：男が9歳のロマの少女を銃撃して殺害",
+      "summary": "ハンガリー西部で、SNSに人種差別的な脅迫を投稿していた疑いのある男が9歳のロマの少女を銃撃して殺害した。首相はこの事件を「理解不能」と強く非難した。"
+    }
+  },
+  "BR": {
+    "count": 4,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "c22c210eec573076496a0dcd1cc8153d",
+      "title": "Brazil bids farewell to the leader who showed Indigenous peoples’ struggle to the world",
+      "url": "https://globalvoices.org/2026/12/23/brazil-bids-farewell-to-the-leader-who-showed-indigenous-peoples-struggle-to-the-world",
+      "published_at": "2026-12-23T20:51:26.000Z",
+      "description": "Raoni was on the front line of the Indigenous struggle for over 70 years, debating with Brazilian and foreign presidents, touring with Sting, and engaging with other Indigenous peoples",
+      "source": "Global Voices – Americas",
+      "sourceUrl": "https://globalvoices.org/-/world/americas/feed/",
+      "region": "Latin America",
+      "country": "BR",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 75,
+      "titleJa": "先住民族の闘いを世界に伝えた指導者にブラジルが別れを告げる",
+      "summary": "70年以上にわたり先住民族の権利擁護の最前線に立ち、国内外の指導者やスティングらと交流しながら闘い続けたラオニ氏が死去。"
+    }
+  },
+  "CO": {
+    "count": 1,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "65821bebde8e76f069902f75169a59f1",
+      "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+      "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
+      "published_at": "2026-12-31T20:34:16.000Z",
+      "description": "President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group.",
+      "source": "Al Jazeera – All",
+      "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
+      "region": "Middle East",
+      "country": "CO",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 70,
+      "titleJa": "コロンビア大統領、新たなドローン攻撃を受け「攻勢強化」を警告",
+      "summary": "コロンビアのデ・ラ・エスプリエラ大統領は、FARC分派組織に関連する武装勢力による新たなドローン攻撃で兵士2人が死亡したと発表した。"
+    }
+  },
+  "TH": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "bb92970fe3ffd71b2d3a280d4ac38f6d",
+      "title": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
+      "published_at": "2026-12-31T19:53:38.000Z",
+      "description": "Devotees in Thailand gathered at Wat Takien temple to take part in a Buddhist New Year ritual, lying in coffins",
+      "source": "Al Jazeera – All",
+      "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
+      "region": "Middle East",
+      "country": "TH",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 40,
+      "titleJa": "タイの信者、2027年に向け棺の中に入る象徴的な生まれ変わり儀式に参加",
+      "summary": "タイのワット・タキエン寺院に集まった信者たちが、仏教の新年行事として棺の中に横たわる儀式に参加した。"
+    }
+  },
+  "PS": {
+    "count": 2,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "73e9af4fc142c34c595bac763555314c",
+      "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
+      "url": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
+      "published_at": "2026-12-31T19:25:01.000Z",
+      "description": "Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity.",
+      "source": "Al Jazeera – All",
+      "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
+      "region": "Middle East",
+      "country": "PS",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 80,
+      "titleJa": "2026年もパレスチナ人権利侵害に「変化なし」と国連が指摘",
+      "summary": "人権事務所によると、パレスチナ人の殺害、立ち退き、土地併合は12月中も処罰されることなく継続された。"
+    }
+  },
+  "AE": {
+    "count": 1,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "94e70b0bc1ce303dca8a663c72c750ec",
+      "title": "Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges",
+      "url": "https://www.bbc.co.uk/news/articles/ckwyydy89njyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T12:21:22.000Z",
+      "description": "The co-pilot is accused of planning to crash the plane, which was flying to Israel with more than 170 people on board.",
+      "source": "BBC – Middle East",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
+      "region": "Middle East",
+      "country": "AE",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 75,
+      "titleJa": "フライドバイの副操縦士、ハイジャックとテロの罪でUAEで裁判へ",
+      "summary": "イスラエル行きで170人以上が搭乗予定だった旅客機の墜落を計画したとして、副操縦士がUAEで裁判にかけられることになった。"
+    }
+  },
+  "LB": {
+    "count": 2,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "0e82ace41198485d8ecb6392e120a5fb",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T17:51:10.000Z",
+      "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "source": "BBC – Middle East",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
+      "region": "Middle East",
+      "country": "LB",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 80,
+      "titleJa": "イスラエルの空爆で死亡したヒズボラ指揮官の葬儀が執り行われる",
+      "summary": "アイゼンコット首相の今月の就任以降、ヒズボラに対する最大規模のイスラエル攻撃となった戦闘で死亡した司令官の葬儀が行われた。"
+    }
+  },
+  "SA": {
+    "count": 1,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "444fcb21f32e9da6a4c51dd2bc86c232",
+      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T12:01:12.000Z",
+      "description": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+      "source": "BBC – Middle East",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
+      "region": "Middle East",
+      "country": "SA",
+      "category": "Conflict",
+      "categoryJa": "紛争",
+      "importanceScore": 85,
+      "titleJa": "リヤドで迎撃されたフーシ派ミサイルの破片により女性2人が死亡",
+      "summary": "サウジアラビアの首都リヤドで、イラン支援の反体制派フーシ派との戦闘に関連し、迎撃ミサイルの破片で初の死者が出た。"
+    }
+  },
+  "IL": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "75a3868a1609f426a382ef13f509ed1a",
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T09:13:58.000Z",
+      "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "source": "BBC – Middle East",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
+      "region": "Middle East",
+      "country": "IL",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 76,
+      "titleJa": "ネタニヤフ支持派のデモ隊とイスラエル警察が衝突、多数が負傷",
+      "summary": "テルアビブの主要高速道路のバリケードを突破した数百人のデモ隊に対し、機動隊がスタングレネードを使用して衝突、多数が負傷した。"
+    }
+  },
+  "SY": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "215a7d4d2feec6278e6458a9cbbd9043",
+      "title": "Ex-Syrian military police chief sentenced to death over Saydnaya prison torture",
+      "url": "https://www.bbc.co.uk/news/articles/cqz00m7vnzl1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T18:54:05.000Z",
+      "description": "Akram al-Abdullah controlled the notorious prison, which Amnesty International called the \"human slaughterhouse\", for three years.",
+      "source": "BBC – Middle East",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
+      "region": "Middle East",
+      "country": "SY",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 81,
+      "titleJa": "元シリア軍憲兵隊長、セイドナヤ刑務所の拷問で死刑判決",
+      "summary": "アムネスティ・インターナショナルが「人間の屠殺場」と呼んだ悪名高い刑務所を3年間統括していた元司令官に死刑判決が下された。"
+    }
+  },
+  "NG": {
+    "count": 6,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "1b0f7d2c16b7d96f135c3d7eb0cc3a22",
+      "title": "Co-pilot who survived Nigeria plane crash dies in hospital ",
+      "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T10:28:38.000Z",
+      "description": "All five crew members are now dead - investigators are trying to determine the cause of the crash.",
+      "source": "BBC – Africa",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+      "region": "Africa",
+      "country": "NG",
+      "category": "Disaster",
+      "categoryJa": "災害",
+      "importanceScore": 65,
+      "titleJa": "ナイジェリアの飛行機事故で生存した副操縦士が病院で死亡",
+      "summary": "ナイジェリアでの飛行機墜落事故で最後まで生存していた副操縦士が病院で死亡し、乗員5人全員が死亡しました。調査当局が事故原因を究明中です。"
+    }
+  },
+  "ZA": {
+    "count": 2,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "0becb43b26a2fa4b8753e800e441da4c",
+      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+      "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T00:02:20.000Z",
+      "description": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
+      "source": "BBC – Africa",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+      "region": "Africa",
+      "country": "ZA",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 45,
+      "titleJa": "「ラブ・イズ・ブラインド南アフリカ」が再燃させる結納金論争",
+      "summary": "伝統文化である結納金の支払いを巡り、女性が所有物のように扱われる懸念があるとして、南アフリカで活発な議論が交わされています。"
+    }
+  },
+  "KE": {
+    "count": 5,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "1a2bf36669fccfdc57cd247a772c6175",
+      "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T00:28:59.000Z",
+      "description": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
+      "source": "BBC – Africa",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+      "region": "Africa",
+      "country": "KE",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 60,
+      "titleJa": "「まるでおじぎのよう」ケニアのがん患者が直面する深刻な経済的負担",
+      "summary": "安価な薬を提供する合意により一部の患者は救われるものの、ケニアのがん患者が直面する巨額の医療費と経済的負担は依然として解消されていません。"
+    }
+  },
+  "SO": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "46a2e7cdb26568688a792e0b33fd189e",
+      "title": "Somalia's national airline is back, but for how long can it stay airborne?",
+      "url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T00:23:56.000Z",
+      "description": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
+      "source": "BBC – Africa",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+      "region": "Africa",
+      "country": "SO",
+      "category": "Economy",
+      "categoryJa": "経済",
+      "importanceScore": 55,
+      "titleJa": "ソマリアの国営航空が復活、しかし存続はいつまで可能か？",
+      "summary": "治安の不安や不十分な航空インフラなど多くの障害が残る中、ソマリアの国営航空会社が運航を再開したものの、その持続可能性が問われています。"
+    }
+  },
+  "ET": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "79c3f82c51e9e0c4606056cf40cbd8b6",
+      "title": "CPHIA 2026: Budgets ultimately determine African health sovereignty",
+      "url": "https://globalvoices.org/2026/12/10/cphia-2026-budgets-ultimately-determine-african-health-sovereignty",
+      "published_at": "2026-12-10T08:29:59.000Z",
+      "description": "CPHIA 2026, held in Addis Ababa from November 23–27 2026, delivered a clear message: Health sovereignty cannot be declared; it must be budgeted.",
+      "source": "Global Voices – Africa (Sub-Saharan)",
+      "sourceUrl": "https://globalvoices.org/-/world/sub-saharan-africa/feed/",
+      "region": "Africa",
+      "country": "ET",
+      "category": "Economy",
+      "categoryJa": "経済",
+      "importanceScore": 55,
+      "titleJa": "CPHIA 2026：アフリカの健康主権を最終的に決定づけるのは予算である",
+      "summary": "アディスアベバで開催されたCPHIA 2026は、「健康主権は宣言するものではなく、予算によって裏付けられなければならない」という明確なメッセージを打ち出した。"
+    }
+  },
+  "CN": {
+    "count": 3,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "940286152de5cb72389a0df56a0bfbf8",
+      "title": "New Dune film to be released in China despite cancellation of premiere",
+      "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T12:51:21.000Z",
+      "description": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
+      "source": "BBC – Asia",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
+      "region": "Asia",
+      "country": "CN",
+      "category": "Entertainment",
+      "categoryJa": "エンタメ",
+      "importanceScore": 65,
+      "titleJa": "映画『DUNE/デューン』新作、中国でのプレミア中止にもかかわらず公開へ",
+      "summary": "衣装デザイナーの発言をめぐりプレミア上映が中止されたと報じられていた新作『DUNE/デューン』映画が、中国で公開されることになりました。"
+    }
+  },
+  "GH": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "9c5b3f85725757649c23239e65ce388d",
+      "title": "Q&A: Meet Jemima Antwi, Twi Language Activist",
+      "url": "https://globalvoices.org/2026/12/06/qa-meet-jemima-antwi-twi-language-activist",
+      "published_at": "2026-12-06T18:16:36.000Z",
+      "description": "Jemima Antwi, a Ghanaian Asante woman and advocate for African languages and cultural heritage, shares her journey promoting Twi through digital platforms.",
+      "source": "Global Voices – Africa (Sub-Saharan)",
+      "sourceUrl": "https://globalvoices.org/-/world/sub-saharan-africa/feed/",
+      "region": "Africa",
+      "country": "GH",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 40,
+      "titleJa": "Q&A：トウィ語の言語活動家、ジェミマ・アントウィ氏に聞く",
+      "summary": "ガーナのアシャンティ出身で、アフリカの言語と文化的遺産の擁護者であるジェミマ・アントウィ氏が、デジタルプラットフォームを通じてトウィ語を広める旅路を語る。"
+    }
+  },
+  "UG": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "ba2c8f0126c9bb536451122194005eaf",
+      "title": "Ugandan fishing communities wait for accountability over a conservation project that led to violence and killings",
+      "url": "https://globalvoices.org/2026/12/02/ugandan-fishing-communities-wait-for-accountability-over-a-conservation-project-that-led-to-violence-and-killings",
+      "published_at": "2026-12-02T23:18:24.000Z",
+      "description": "The LEAF II project had failed to protect the very people it was supposed to benefit. Three years on, affected communities are still waiting for justice.",
+      "source": "Global Voices – Africa (Sub-Saharan)",
+      "sourceUrl": "https://globalvoices.org/-/world/sub-saharan-africa/feed/",
+      "region": "Africa",
+      "country": "UG",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 55,
+      "titleJa": "暴力と殺害を伴った保全プロジェクトを巡り、説明責任を待ち続けるウガンダの漁業コミュニティ",
+      "summary": "LEAF IIプロジェクトは恩恵をもたらすべき人々を守れなかった。3年が経過した今も、被害を受けたコミュニティは正義と説明責任を求め続けている。"
+    }
+  },
+  "FR": {
+    "count": 4,
+    "hasCritical": true,
+    "topArticle": {
+      "id": "f252e4fda9453119fe336f35a1ef62b9",
+      "title": "New UK-funded French task force to target small boat crossings from remote spots",
+      "url": "https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T08:27:38.000Z",
+      "description": "The unit has been created to stop boats in remote areas amid fears that gangs will move operations.",
+      "source": "BBC – Europe",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+      "region": "Europe",
+      "country": "FR",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 70,
+      "titleJa": "イギリスが資金提供する新たなフランスの特別部隊、遠隔地からの小型ボート渡航を阻止へ",
+      "summary": "ギャングの活動拠点移動の懸念に対応するため、遠隔地での小型ボートによる密航を阻止する新部隊が創設された。"
+    }
+  },
+  "FI": {
+    "count": 2,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "8fa8dc50380928cfacbd7c288bf632de",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T16:48:08.000Z",
+      "description": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "source": "BBC – Europe",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+      "region": "Europe",
+      "country": "FI",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 82,
+      "titleJa": "フィンランド、ロシアによる新たな領空侵犯を非難",
+      "summary": "疑わしいミサイル撃墜の数日後、フィンランド国防相はこの領土侵害を深刻に受け止め、調査が開始されたと表明した。"
+    }
+  },
+  "VA": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "1a8a6ea087070303a7c0a20df0bb26bd",
+      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T11:19:52.000Z",
+      "description": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+      "source": "BBC – Europe",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+      "region": "Europe",
+      "country": "VA",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 40,
+      "titleJa": "ローマ教皇、バチカンにチャウチャウの子犬マックスを迎える",
+      "summary": "贈り物として受け取った生後6ヶ月の子犬が、教皇レオと一緒に移動する姿が目撃され話題となっている。"
+    }
+  },
+  "RS": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "a6be905471345a9772a086912d1bd621",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T03:10:33.000Z",
+      "description": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "source": "BBC – Europe",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+      "region": "Europe",
+      "country": "RS",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 75,
+      "titleJa": "セルビアの学生主導運動、大統領選挙での勝利を宣言",
+      "summary": "世論調査機関CRTAの初期データによると、学生リストの候補者ラドミル・サイチッチが得票率83.7%を獲得した。"
+    }
+  },
+  "GB": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "e74afe036ac5dc133d25c7a18e23fa4f",
+      "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
+      "url": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T05:48:49.000Z",
+      "description": "The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to \"smash the gangs\".",
+      "source": "BBC – Europe",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+      "region": "Europe",
+      "country": "GB",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 68,
+      "titleJa": "2026年の小型ボート到着数が減少、その背景にある要因とは？",
+      "summary": "政府は密売組織への対策が功を奏したと主張する一方、野党側は組織壊滅に失敗していると批判を展開している。"
+    }
+  },
+  "DO": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "63282fd920288ea0ee17c4110126fbee",
+      "title": "Shared island, complex history: How Haiti and the Dominican Republic coexist",
+      "url": "https://globalvoices.org/2026/12/24/shared-island-complex-history-how-haiti-and-the-dominican-republic-coexist",
+      "published_at": "2026-12-24T00:00:00.000Z",
+      "description": "Although the relationship between the two countries remains complicated, the day-to-day relationship between ordinary Dominican and Haitian people is built on tolerance, acceptance, cohabitation, and even personal bonds.",
+      "source": "Global Voices – Americas",
+      "sourceUrl": "https://globalvoices.org/-/world/americas/feed/",
+      "region": "Latin America",
+      "country": "DO",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 60,
+      "titleJa": "共有する島、複雑な歴史：ハイチとドミニカ共和国の共生",
+      "summary": "国家間の関係は複雑であるものの、ドミニカ人とハイチ人の一般市民の間では、寛容や受容、個人的な絆に基づいた共生関係が築かれている。"
+    }
+  },
+  "EC": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "b837e143067d3eab47fdb85819a6a86b",
+      "title": "Ecuador led Latin America on food labels; now it's time for the next step",
+      "url": "https://globalvoices.org/2026/12/20/ecuador-led-latin-america-on-food-labels-now-its-time-for-the-next-step",
+      "published_at": "2026-12-20T04:45:53.000Z",
+      "description": "In an interview with Global Voices, PAHO adviser Fabio da Silva Gomes explains why food warnings need to evolve, and how political and economic decisions shape what we eat.",
+      "source": "Global Voices – Americas",
+      "sourceUrl": "https://globalvoices.org/-/world/americas/feed/",
+      "region": "Latin America",
+      "country": "EC",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 65,
+      "titleJa": "食品表示でラテンアメリカをリードしたエクアドル、次のステップへ",
+      "summary": "PAHOの専門家がインタビューで、食品警告表示の進化の必要性や、政治・経済的決定が私たちの食生活を形作る仕組みについて解説する。"
+    }
+  },
+  "BO": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "338198a0a5fc5a2cf02abfa8ef5ec5d4",
+      "title": "How corporate control of seeds threatens farmers’ autonomy in Bolivia",
+      "url": "https://globalvoices.org/2026/12/14/how-corporate-control-of-seeds-threatens-farmers-autonomy-in-bolivia",
+      "published_at": "2026-12-14T06:00:48.000Z",
+      "description": "Highlighting the difficulties rural and Indigenous communities face in preserving their crops, researcher Georgina Catacora Vargas challenges the power of the seed industry and the promises of industrial agriculture.",
+      "source": "Global Voices – Americas",
+      "sourceUrl": "https://globalvoices.org/-/world/americas/feed/",
+      "region": "Latin America",
+      "country": "BO",
+      "category": "Economy",
+      "categoryJa": "経済",
+      "importanceScore": 65,
+      "titleJa": "企業の種子支配がボリビアの農家の自立をどう脅かしているか",
+      "summary": "農村や先住民族の伝統作物の保全が直面する困難を取り上げ、研究者が種子産業の力と工業型農業の約束に異議を唱える。"
+    }
+  },
+  "PY": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "b0ece50f41e5f1b90961a443e2946778",
+      "title": "How Ueno Bank’s collapse triggered the downfall of Paraguay’s Peña government",
+      "url": "https://globalvoices.org/2026/12/10/how-ueno-banks-collapse-triggered-the-downfall-of-paraguays-pena-government",
+      "published_at": "2026-12-10T16:30:46.000Z",
+      "description": "Millions of Paraguayans face financial ruin as Ueno Bank’s sudden collapse traps USD 358 million in retirement reserves, triggering mass protests and criminal investigations.",
+      "source": "Global Voices – Americas",
+      "sourceUrl": "https://globalvoices.org/-/world/americas/feed/",
+      "region": "Latin America",
+      "country": "PY",
+      "category": "Politics",
+      "categoryJa": "政治",
+      "importanceScore": 80,
+      "titleJa": "ウエノ銀行の破綻がパラグアイのペニャ政権崩壊を引き起こした理由",
+      "summary": "突然の銀行破綻により年金準備金3億5,800万ドルが凍結され、大規模な抗議活動や刑事捜査へと発展、ペニャ政権を揺るがしている。"
+    }
+  },
+  "MN": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "709868760749813c23ea7d784839553d",
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T02:07:07.000Z",
+      "description": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "source": "BBC – Asia",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
+      "region": "Asia",
+      "country": "MN",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 50,
+      "titleJa": "11歳の少年がモンゴルの最高仏教指導者に就任",
+      "summary": "2023年にダライ・ラマによってボグド系譜の最新の転生者として公認されていた11歳の少年が、モンゴルの最高仏教指導者となりました。"
+    }
+  },
+  "SG": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "63189cc0c15dc3b65d6a9df48e74ae83",
+      "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T05:02:01.000Z",
+      "description": "A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.",
+      "source": "BBC – Asia",
+      "sourceUrl": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
+      "region": "Asia",
+      "country": "SG",
+      "category": "Society",
+      "categoryJa": "社会",
+      "importanceScore": 50,
+      "titleJa": "シンガポール、娘の頭をなでられた屋台の高齢店主への暴行容疑で男を起訴",
+      "summary": "シンガポールで、麺屋台の高齢店主が娘の頭をなでられたことに激高し暴行を加えたとされる男が起訴されました。事件の動画はSNSで拡散していました。"
+    }
+  },
+  "KR": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "8496f732879f8dbbcc707fa066b5d036",
+      "title": "Republic of Korea gives CHF 61,500 to WTO Global Trust Fund and Chairs Programme",
+      "url": "https://www.wto.org/english/news_e/news26_e/tech_22dec26_591_e.htm",
+      "published_at": "2026-12-22T00:00:00.000Z",
+      "description": "The Republic of Korea has contributed just under CHF 61,500 to the WTO to help build trade capacity in developing economies and least-developed countries (LDCs). The contribution consists of CHF 32,902 to the Global Trust Fund and CHF 28,597 to support academic institutions in developing economies through the WTO Chairs Programme.",
+      "source": "WTO – Latest News",
+      "sourceUrl": "http://www.wto.org/library/rss/latest_news_e.xml",
+      "region": "International Organizations",
+      "country": "KR",
+      "category": "Economy",
+      "categoryJa": "経済",
+      "importanceScore": 40,
+      "titleJa": "韓国、WTOグローバル信託基金とチェアーズ・プログラムに6万1500スイスフランを拠出",
+      "summary": "韓国がWTOの貿易能力構築支援のため、グローバル信託基金と学術機関支援プログラムに合わせて約6万1,500スイスフランを拠出した。"
+    }
+  },
+  "PH": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "191f0c2f25fc9ef1b36c9c62212f52db",
+      "title": "Services domestic regulation disciplines enter into force for the Philippines",
+      "url": "https://www.wto.org/english/news_e/news26_e/jssdr_22dec26_592_e.htm",
+      "published_at": "2026-12-22T00:00:00.000Z",
+      "description": "On 22 December, the WTO disciplines on services domestic regulation took legal effect for the Philippines following the completion of a certification procedure concerning improvements to the Philippines' Schedule of Specific Commitments under the General Agreement on Trade in Services (GATS). These disciplines, which entered into force for a group of WTO members at the 13th WTO Ministerial Conference (MC13) in February 2024, have the potential to reduce global trade costs by USD 127 billion.",
+      "source": "WTO – Latest News",
+      "sourceUrl": "http://www.wto.org/library/rss/latest_news_e.xml",
+      "region": "International Organizations",
+      "country": "PH",
+      "category": "Economy",
+      "categoryJa": "経済",
+      "importanceScore": 45,
+      "titleJa": "フィリピンにおけるサービスの国内規制に関する規律が発効",
+      "summary": "WTOのサービス国内規制に関する規律がフィリピンで法的に発効し、世界の貿易コスト削減が期待される。"
+    }
+  },
+  "NO": {
+    "count": 1,
+    "hasCritical": false,
+    "topArticle": {
+      "id": "1c195fd8b73f8eb5fb2cbdf2ffe48d2a",
+      "title": "Norway commits NOK 20 million to promote safe trade, food security in developing countries",
+      "url": "https://www.wto.org/english/news_e/news26_e/pres_14dec26_585_e.htm",
+      "published_at": "2026-12-14T00:00:00.000Z",
+      "description": "Norway is committing NOK 20 million (approximately CHF 1.7 million) to the Standards and Trade Development Facility (STDF) for the period 2026-2030 through the Norwegian Agency for Development Cooperation (Norad). The multi-year funding will help developing and least-developed countries strengthen their food safety and animal and plant health systems, so that small-scale producers can reach new markets, consumers can count on safe food, and trade can contribute to food security and sustainable development.",
+      "source": "WTO – Latest News",
+      "sourceUrl": "http://www.wto.org/library/rss/latest_news_e.xml",
+      "region": "International Organizations",
+      "country": "NO",
+      "category": "Economy",
+      "categoryJa": "経済",
+      "importanceScore": 45,
+      "titleJa": "ノルウェー、途上国の安全な貿易と食料安全保障の促進に2000万ノルウェークローネを拠出",
+      "summary": "ノルウェーは途上国の食料安全保障や衛生管理体制の強化支援のため、Noradを通じて2000万ノルウェークローネを拠出する。"
+    }
+  }
+}
